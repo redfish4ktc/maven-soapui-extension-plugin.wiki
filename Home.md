@@ -1,4 +1,46 @@
-Welcome to the maven-soapui-extension-plugin wiki!
+Content
+----------
+This plugin adds new features and bug fixes to the eviware maven-soapui-pro-plugin/maven-soapui-plugin and can be used as a drop replacement of these plugins.
+
+It will be deployed in Central thanks to Sonatype OSS Repository Hosting Service.
+
+
+Usage
+----------
+
+In your pom replace
+``` xml
+    <plugins>
+      <plugin>
+        <groupId>eviware</groupId>
+        <artifactId>maven-soapui-pro-plugin</artifactId>
+        <version>4.0.0</version>
+        ...
+      </plugin>
+      ...
+```
+
+with
+``` xml
+    <plugins>
+      <plugin>
+        <groupId>com.github.redfish4ktc.soapui</groupId>
+        <artifactId>maven-soapui-extension-plugin</artifactId>
+        <version>4.0.0.0</version>
+        ...
+      </plugin>
+      ...
+```
+
+**Important note**: the plugin depends on soapui jars, so you must be able to access dependencies from eviware repository.
+This means you need to add eviware repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
+
+
+Roadmap
+----------
+* improve the test goal to manage several soapui projects
+* add a goal for generating war from mock services
+
 
 Change Log
 ----------
