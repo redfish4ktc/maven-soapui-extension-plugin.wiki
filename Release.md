@@ -7,13 +7,6 @@ Follow the procedure:
 * all git operations have been made locally, so we need to push them by executing (at least) 'git push && git push --tags'
 
 
-## Deploy configuration
-
-settings.xml
-* add sonatype servers to the file
-* encrypt password for the servers (see http://maven.apache.org/guides/mini/guide-encryption.html)
-
-
 ## Release tips
 
 **batch-mode** (-B or --batch-mode option)
