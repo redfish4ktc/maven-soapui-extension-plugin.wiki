@@ -1,11 +1,10 @@
-
 We use the maven-release-plugin to release the project and follow https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
 
 ## What to do
 Follow the procedure: 
 * execute 'mvn release:prepare release:perform' 
 * promote the artifact from staging in Sonatype repository (TODO: add info about the use of the plugin, see nexus ref guide)
-* the tag has been create in the local repo, so push it: 
+* all git operations have been made locally, so we need to push them by executing (at least) 'git push && git push --tags'
 
 
 ## Deploy configuration
