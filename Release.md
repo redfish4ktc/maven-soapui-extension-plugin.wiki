@@ -9,12 +9,22 @@ Follow the procedure:
 
 ## Release tips
 
-**batch-mode** (-B or --batch-mode option)
+### testing configuration for the release
+
+expecially to check gpg configuration and generate gpg signatures
+do a dry run
+use the profile release from Sonatype: 'mvn clean verify -Psonatype-oss-release'
+
+
+### batch-mode (-B or --batch-mode option)
+
 if a passphrase is configured for the gpg key, there are to choices
 * do not used the batch-mode and set the passphrase when maven ask for it
 * add an option to the cli. Example: mvn release:perform -Darguments=-Dgpg.passphrase=<<PASSPHRASE>>
 
-**gpg client on windows**
+
+### gpg client on windows
+
 Instead of installing a client to get a gpg.exe executable for the release, configure gpg via "git bash" and make the maven release with "git bash".
 
 
