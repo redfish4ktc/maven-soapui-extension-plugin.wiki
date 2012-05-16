@@ -1,13 +1,6 @@
 
 
 
-### Tips
-
-**Launching selected integration tests of the plugin**
-
-See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html)
-
-mvn invoker:run -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
 
 
 ### Tasks to do when upgrading soapui version
@@ -16,6 +9,12 @@ mvn invoker:run -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
 * check if the standard implementation of TestMojo and the plugin.xml file have changed. If so, update the corresponding file
 * plugin.xml: do not forget to add extra dependencies manually
 
+
+### Adding integration tests
+
+Always add a test that use the current version of the soapui plugin to track the current behaviour (usually, shows that the standard plugin needs a fix). This will also let us to identify behaviour modifications when upgrading
+
+TODO: add a link to an example
 
 
 ### Deploy configuration
@@ -28,3 +27,12 @@ settings.xml
 ### Release
 
 See [the Release page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Release)
+
+
+### Tips
+
+**Launching selected integration tests of the plugin**
+
+See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html)
+
+mvn invoker:run -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
