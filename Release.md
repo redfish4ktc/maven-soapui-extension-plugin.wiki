@@ -1,5 +1,11 @@
 We use the maven-release-plugin to release the project and follow https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
 
+
+## Maven version
+
+Even if the build supports previous maven versions, use maven 3 to perform the release.
+
+
 ## What to do
 Follow the procedure: 
 * execute 'mvn release:prepare release:perform' 
