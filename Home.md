@@ -45,7 +45,7 @@ Roadmap
 
 Change Log
 ----------
-### 4.0.0.0 (in progress)
+### [4.0.0.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=1&page=1&state=closed) (in progress)
 
 - [#1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/1) [test goal] skip running the tests should log a message
 - [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6) groovy.log destination directory should be configurable
