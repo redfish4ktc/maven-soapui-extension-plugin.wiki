@@ -1,6 +1,7 @@
 Content
 ----------
 This plugin adds new features and bug fixes to the eviware maven-soapui-pro-plugin/maven-soapui-plugin and can be used as a drop replacement of these plugins.
+Please also check the [Tips](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips) for plugin configuration.
 
 It will be deployed in Central thanks to Sonatype OSS Repository Hosting Service.
 
