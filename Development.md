@@ -2,7 +2,6 @@
 
 
 
-
 ### Tasks to do when upgrading soapui version
 
 * check if extra dependencies are still needed
@@ -35,4 +34,10 @@ See [the Release page](https://github.com/redfish4ktc/maven-soapui-extension-plu
 
 See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html)
 
-mvn invoker:run -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
+    $ mvn invoker:run -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
+
+**Integration tests configuration**
+
+Starting from 4.0.0.1, you can use more than 1 thread to run the tests (thank to maven-invoker-plugin 1.6) by using the 'invokerParallelThreads' option
+
+    $ mvn -DinvokerParallelThreads=3 clean verify
