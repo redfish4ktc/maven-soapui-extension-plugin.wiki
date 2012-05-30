@@ -9,7 +9,7 @@ Even if the build supports previous maven versions, use maven 3 to perform the r
 ## What to do
 Follow the procedure: 
 * execute 'mvn release:prepare release:perform' 
-* promote the artifact from staging in Sonatype repository (TODO: add info about the use of the plugin, see nexus ref guide)
+* [promote](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8.ReleaseIt) the artifact from staging in Sonatype repository (TODO: add info about the use of the plugin, see nexus ref guide)
 * all git operations have been made locally, so we need to push them by executing (at least) 'git push && git push --tags'
 
 
