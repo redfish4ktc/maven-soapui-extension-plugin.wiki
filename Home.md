@@ -2,7 +2,7 @@
 
 ## Content
 
-This plugin adds new features and bug fixes to the eviware maven-soapui-pro-plugin/maven-soapui-plugin and can be used as a drop replacement of these plugins.
+This plugin adds new features and bug fixes to the eviware maven-soapui-pro-plugin/maven-soapui-plugin.
 
 Please also check the [Tips](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips) for plugin configuration.
 
