@@ -1,6 +1,5 @@
 
 
-
 ### Tasks to do when upgrading soapui version
 
 * check if extra dependencies are still needed
@@ -31,6 +30,12 @@ See [the Release page](https://github.com/redfish4ktc/maven-soapui-extension-plu
 
 
 ### Tips
+
+**Accessing the "eviware" repository**
+
+Use the declareRepositories profile to access to the repository
+
+    $mvn clean verify -P declareRepositories
 
 **Launching selected integration tests of the plugin**
 
