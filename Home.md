@@ -33,7 +33,7 @@ with
       ...
 ```
 
-**Important note**: the plugin is deployed to Maven Central Repository but depends on soapui jars (that are not in Central), so you must be able to access dependencies from eviware repository.
+**Important note**: the plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on soapui jars (that are not in Central), so you must be able to access dependencies from eviware repository.
 This means you need to add eviware repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
 
 **Early access**: if you want to try snapshots, you need to have access to the [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots/) or browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/
