@@ -1,4 +1,3 @@
-
 ### Avoid log warnings at startup
 
 If no additional configuration is done, soapui complains about 2 missing folders: ext (for external libraries) and scripts (for externals groovy scripts)
@@ -36,7 +35,11 @@ This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-fu
 ### Log configuration
 
 Configure the destination directory for all log files by setting the "soapui.logroot" property.
-Note: the standard soapui plugin does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
+
+Notes:
+* the eviware soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
+* starting from maven-soapui-extension-plugin 4.0.0.1, logs are stored by default in the ${project.build.directory}/soapui/logs/ directory (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5)).
+
 
 Do the following (the trailing / is a mandatory in the log output directory)
 
@@ -49,7 +52,7 @@ Do the following (the trailing / is a mandatory in the log output directory)
     <soapuiProperties>
       <property>
         <name>soapui.logroot</name>
-        <value>${project.build.directory}/soapui/logs/</value>
+        <value>${project.build.directory}/soapui/my_custon_logs/</value>
       </property>
     </soapuiProperties>
   </configuration>
