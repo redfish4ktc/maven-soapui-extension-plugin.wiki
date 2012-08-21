@@ -1,11 +1,10 @@
 This page provide information about plugin goals
 
 see
-* [Standard goals][std-goals]
-* [Additional goals][extra-goals]
+* [Standard goals](#std-goals)
+* [Additional goals](#extra-goals)
 
-[std-goals]: xxxx
-## Standard goals
+## <a id="std-goals"></a>Standard goals
 
 Standard goals are taken from eviware plugin. See [documentation](http://www.soapui.org/Test-Automation/maven-2x.html#5-plugin-settings) for more information.  
 Here are some additional information (missing from the official documentation or added by the maven-soapui-extension-plugin)
@@ -26,8 +25,7 @@ undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?
 TODO describe
 
 
-[extra-goals]: vvvv
-## Extra goals
+## <a id="extra-goals"></a>Additional goals
 
 ### test-verify
 This goal check if previous call of the "test" goal detects soapui failures. If so, it fails the build.  
