@@ -1,5 +1,15 @@
 This page provide information about plugin goals
 
+see
+* [Standard goals][std-goals]
+* [Additional goals][extra-goals]
+
+[std-goals]: xxxx
+## Standard goals
+
+Standard goals are taken from eviware plugin. See [documentation](http://www.soapui.org/Test-Automation/maven-2x.html#5-plugin-settings) for more information.  
+Here are some additional information (missing from the official documentation or added by the maven-soapui-extension-plugin)
+
 
 
 
@@ -14,3 +24,14 @@ These apply to both open source and pro version of the maven plugin.
 ### security-test
 undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13549&p=33109)
 TODO describe
+
+
+[extra-goals]: vvvv
+## Extra goals
+
+### test-verify
+This goal check if previous call of the "test" goal detects soapui failures. If so, it fails the build.  
+It is usefull when you do not want to fail the build when performing soapui tests expecially if some post processing need to be done after the tests have been performed. 
+This goal has no parameters.  
+
+For more information, see documentation about launching multiple projects with the test goal (TODO add link).
