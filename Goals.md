@@ -34,4 +34,4 @@ This goal check if previous call of the "test" goal detects soapui failures. If 
 It is usefull when you do not want to fail the build when performing soapui tests expecially if some post processing need to be done after the tests have been performed. 
 This goal has no parameters.  
 
-For more information, see documentation about launching multiple projects with the test goal (TODO add link).
+For more information, see documentation about launching multiple projects with the test goal: [[TestGoalMultipleProjects]].
