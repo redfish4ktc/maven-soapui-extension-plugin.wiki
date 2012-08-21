@@ -46,6 +46,13 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 
 ## Change Log
 
+### [4.0.0.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=5&state=closed) (in progress)
+
+- [#3](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/3) add a test-verify goal
+- [#10](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/10) [test goal] use maven logger when setting soapui property
+- [#13](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/13) [build] Add a way to have access to eviware repository
+
+
 ### [4.0.0.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=4&state=closed) (30-May-2012)
 
 - [#2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/2) [test goal] do not display details of errors
