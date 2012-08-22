@@ -18,6 +18,7 @@ skip: undocumented (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13550)
 Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true.
 These apply to both open source and pro version of the maven plugin.
 
+interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description + create a post in the soapui forum
 
 
 ### security-test
