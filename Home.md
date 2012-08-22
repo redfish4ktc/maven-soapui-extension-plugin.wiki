@@ -31,7 +31,7 @@ with
       ...
 ```
 
-**Available goals**: see this [Goals page](Goals) and the [Tips page](Tips) for for more information about plugin configuration.
+**Available goals**: see this [Goals page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Goals) and the [Tips page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips) for for more information about plugin configuration.
 
 **Important note**: the plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on soapui jars (that are not in Central), so you must be able to access dependencies from eviware repository.
 This means you need to add eviware repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
@@ -40,7 +40,7 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 
 ## Roadmap
 
-* improve the test goal to manage [several soapui projects](TestGoalMultipleProjects)
+* improve the test goal to manage [several soapui projects](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/TestGoalMultipleProjects)
 * add a goal for generating war from mock services
 
 
