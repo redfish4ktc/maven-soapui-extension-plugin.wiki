@@ -1,4 +1,3 @@
-
 ### Tasks to do when upgrading soapui version
 
 * check if extra dependencies are still needed
@@ -21,9 +20,17 @@ See [the Release page](https://github.com/redfish4ktc/maven-soapui-extension-plu
 
 ### Tips
 
+**Building**
+
+    $ mvn clean install
+
+**Eclipse configuration**
+
+A java formatter is [available](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/config/eclipse)
+
 **Accessing the "eviware" repository**
 
-Use the declareRepositories profile to access to the repository
+Starting from 4.0.0.2, you can use the 'declareRepositories' profile to access to the repository
 
     $mvn clean verify -P declareRepositories
 
