@@ -32,7 +32,7 @@ This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-fu
 
 
 
-### <a id="log"></a>Log configuration
+### <a id="log-config"></a>Log configuration
 
 Configure the destination directory for all log files by setting the "soapui.logroot" property.
 
