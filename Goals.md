@@ -4,9 +4,14 @@ see
 * [Standard goals](#std-goals)
 * [Additional goals](#extra-goals)
 
+**Note on soapui logs**: please have a look on the [Tips page](Tips#wiki-log-config) as maven-soapui-extension-plugin fix some soapui logs bugs
+
+
+
+
 ## <a id="std-goals"></a>Standard goals
 
-Standard goals are taken from eviware plugin. See [documentation](http://www.soapui.org/Test-Automation/maven-2x.html#5-plugin-settings) for more information.  
+Standard goals are taken from eviware plugins. See [documentation](http://www.soapui.org/Test-Automation/maven-2x.html#5-plugin-settings) for more information.  
 Here are some additional information (missing from the official documentation or added by the maven-soapui-extension-plugin)
 
 
