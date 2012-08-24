@@ -1,10 +1,9 @@
-This page provide information about plugin goals
-
-see
+This page provides information about plugin goals (please also have a look on the [[Tips]] page)
 * [Standard goals](#std-goals)
 * [Additional goals](#extra-goals)
 
-**Note on soapui logs**: please have a look on the [Tips page](Tips#wiki-log-config) as maven-soapui-extension-plugin fix some soapui logs bugs
+**Note on soapui logs**  
+Please have a look on the [Tips page](Tips#wiki-log-config) as maven-soapui-extension-plugin fix some soapui logs bugs
 
 
 
@@ -34,8 +33,14 @@ TODO describe
 ## <a id="extra-goals"></a>Additional goals
 
 ### test-verify
-This goal check if previous call of the "test" goal detects soapui failures. If so, it fails the build.  
-It is usefull when you do not want to fail the build when performing soapui tests expecially if some post processing need to be done after the tests have been performed. 
-This goal has no parameters.  
+This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
+This goal has no parameters.
 
-For more information, see documentation about [launching multiple projects with the test goal](TestGoalMultipleProjects).
+#### Use cases
+It is needed when you
+* want to [launch multiple projects with the test goal](TestGoalMultipleProjects).
+* do not want to fail the build immediatly after the tests have been executed, for instance when you want to perform post-processing (shutting down server, ...) before failing the build.
+
+In the latter case, you run the test goal (in integration-test phase), do you post processing (in post-integration-test phase) and then launch the test-verify goal (in post-integration-test phase).
+
+See also this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test-verify_goal/one_failing_project/pom.xml)
