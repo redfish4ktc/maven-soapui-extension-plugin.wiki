@@ -1,4 +1,11 @@
-### Tasks to do when upgrading soapui version
+
+* [Tasks to do when upgrading soapui version](#tasks_upgrade_soapui_version)
+* [Deploy configuration](#deploy_configuration)
+* [Release](#release)
+* [Tips](#release_tips)
+
+
+## <a id="tasks_upgrade_soapui_version"></a>Tasks to do when upgrading soapui version
 
 * check if extra dependencies are still needed
 * check if the standard implementation of TestMojo and the plugin.xml file have changed. If so, update the corresponding file
@@ -6,29 +13,29 @@
 * add integration tests for the new version (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_skip_option for instance). This usually shows that the standard plugin needs a fix and let us identify behaviour modifications when upgrading.
 
 
-### Deploy configuration
+## <a id="deploy_configuration"></a>Deploy configuration
 
 settings.xml
 * add sonatype servers to the file
 * encrypt password for the servers (see http://maven.apache.org/guides/mini/guide-encryption.html)
 
 
-### Release
+## <a id="release"></a>Release
 
 We use the maven-release-plugin to release the project and follow https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
 
-#### Maven version
+### Maven version
 
 Even if the build supports previous maven versions, use maven 3 to perform the release.
 
-#### What to do
+### What to do
 Follow the procedure: 
 * execute 'mvn release:prepare release:perform' 
 * [promote](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8.ReleaseIt) the artifact from staging in Sonatype repository (TODO: add info about the use of the plugin, see nexus ref guide)
 * all git operations have been made locally, so we need to push them by executing (at least) 'git push && git push --tags'
 
 
-#### Release tips
+### Release tips
 
 ##### testing your configuration for the release
 
@@ -51,7 +58,7 @@ Instead of installing a client to get a gpg.exe executable for the release, conf
 
 
 
-### Tips
+### <a id="release_tips"></a>Tips
 
 **Building**
 
