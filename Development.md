@@ -1,8 +1,8 @@
-
 * [Tasks to do when upgrading soapui version](#tasks_upgrade_soapui_version)
 * [Deploy configuration](#deploy_configuration)
 * [Release](#release)
 * [Tips](#release_tips)
+ * [Integration tests](#integration_tests)
 
 
 ## <a id="tasks_upgrade_soapui_version"></a>Tasks to do when upgrading soapui version
@@ -74,6 +74,9 @@ Starting from 4.0.0.2, you can use the 'declareRepositories' profile to access t
 
     $mvn clean verify -P declareRepositories
 
+
+#### <a id="integration_tests"></a>Integration tests
+
 **Launching selected integration tests of the plugin**
 
 See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html
@@ -85,3 +88,11 @@ See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html
 Starting from 4.0.0.1, you can use more than 1 thread to run the tests (thank to maven-invoker-plugin 1.6) by using the 'invokerParallelThreads' option
 
     $ mvn -DinvokerParallelThreads=3 clean verify
+
+**Skipping integration tests**
+
+Set the 'invoker.skip' option to true:
+
+    $ mvn clean verify -Dinvoker.skip=true
+
+
