@@ -38,7 +38,7 @@ Configure the destination directory for all log files by setting the "soapui.log
 
 Notes:
 * the eviware soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
-* starting from maven-soapui-extension-plugin 4.0.0.1, logs are stored by default in the ${project.build.directory}/soapui/logs/ directory (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5)).
+* starting from maven-soapui-extension-plugin 4.0.0.1, when using the 'test' goal, logs are stored by default in the ${project.build.directory}/soapui/logs/ directory (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5)).
 
 
 Do the following (the trailing / is a mandatory in the log output directory)
