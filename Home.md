@@ -5,7 +5,7 @@
 This plugin adds new features and bug fixes to the eviware maven-soapui-pro-plugin/maven-soapui-plugin.
 
 
-## Usage
+##<a id="usage"></a>Usage
 
 In your pom replace
 ``` xml
@@ -38,13 +38,13 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 
 **Early access**: if you want to try snapshots, you need to have access to the [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots/) or browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/
 
-## Roadmap
+##<a id="roadmap"></a>Roadmap
 
 * improve the test goal to manage [several soapui projects](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/TestGoalMultipleProjects)
 * add a goal for generating war from mock services
 
 
-## Change Log
+##<a id="changelog"></a>Changelog
 
 ### [4.0.0.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=5&state=closed) (todo release)
 
