@@ -22,7 +22,15 @@ Alternatively, create the folders elsewhere (optionaly with another name) and ad
   </soapuiProperties>
 ```
 
+### Configuring custom listeners
+Solution found in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33088#p23337)
 
+``` xml
+  <soapuiProperties>
+    <name>soapui.ext.listeners</name>
+    <value>${basedir}/it/soapui/listeners.xml</value>
+  </soapuiProperties>
+```
 
 
 ### External libraries
