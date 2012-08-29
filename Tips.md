@@ -1,4 +1,4 @@
-### Avoid log warnings at startup
+###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
 
 If no additional configuration is done, soapui complains about 2 missing folders: ext (for external libraries) and scripts (for externals groovy scripts)
 Example
@@ -33,9 +33,19 @@ Solution found in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f
 ```
 
 
+### Configuring custom actions
+
+``` xml
+  <soapuiProperties>
+    <name>soapui.ext.actions</name>
+    <value>${basedir}/it/soapui/actions.xml</value>
+  </soapuiProperties>
+```
+
+
 ### External libraries
 
-Don't use them, add maven dependencies to plugin declaration instead.
+Even if it is possible to configure a path to let soapui use external jars (see the [previous tip](#wiki-avoid-warnings-startup), don't use them, add maven dependencies to plugin declaration instead.
 This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-full-example to know how to add mysql jdbc driver) but the documentation does not instead on it.
 
 
