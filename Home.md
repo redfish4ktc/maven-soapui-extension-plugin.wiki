@@ -64,7 +64,7 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 
 - [#1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/1) [test goal] skip running the tests should log a message
 - [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6) groovy.log destination directory should be configurable
-- [#7](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7) add missing dependencies to maven-soapui-plugin 4.0.x
+- [#7](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7) add missing dependencies to maven-soapui-plugin 4.0.0
 
 
 ## Development
