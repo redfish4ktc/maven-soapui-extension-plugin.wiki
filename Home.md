@@ -48,9 +48,12 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 
 ### [4.0.0.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=5&state=closed) (todo release)
 
+**Note:** even if [#18](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/18) is marked as resolved in this version, [#7](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7) is fixed since 4.0.0.0 as maven-soapui-extension-plugin already depends on junit. For 4.0.0.2, we only upgrade junit version from 3.8.1 to 4.4
+
 - [#3](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/3) add a test-verify goal
 - [#10](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/10) [test goal] use maven logger when setting soapui property
 - [#13](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/13) [build] Add a way to have access to eviware repository
+- [#18](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/18) junit dependency still missing in maven-soapui-extension-plugin 4.0.0.1
 
 
 ### [4.0.0.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=4&state=closed) (30-May-2012)
