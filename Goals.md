@@ -23,8 +23,12 @@ Tests are skipped if the skip option is set to true or if the "maven.test.skip" 
 These apply to both open source and pro version of the maven plugin.
 
 interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description + create a post in the soapui forum
+
 openReport: undocumented
-from mojo
+
+environment (since 4.5 in soapui): undocumented (see http://www.soapui.org/forum/viewtopic.php?f=2&t=14749&sid=a46bc5bcded54b71273c48e011c8b760)
+
+from code (to be confirmed)
         runner.setEnableUI(this.interactive);
         runner.setOpenReport(this.openReport);
 
