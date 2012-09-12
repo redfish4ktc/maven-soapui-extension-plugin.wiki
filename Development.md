@@ -77,22 +77,23 @@ Starting from 4.0.0.2, you can use the 'declareRepositories' profile to access t
 
 #### <a id="integration_tests"></a>Integration tests
 
+To launch integration tests, use the "runIT" profile (since 4.0.0.2)
+
 **Launching selected integration tests of the plugin**
 
 See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html
 
-    $ mvn invoker:run -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
+    $ mvn invoker:run -P runIT -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
 
 **Integration tests configuration**
 
 Starting from 4.0.0.1, you can use more than 1 thread to run the tests (thank to maven-invoker-plugin 1.6) by using the 'invokerParallelThreads' option
 
-    $ mvn -DinvokerParallelThreads=3 clean verify
+    $ mvn clean verify -P runIT -DinvokerParallelThreads=3
 
 **Skipping integration tests**
 
 Set the 'invoker.skip' option to true:
 
-    $ mvn clean verify -Dinvoker.skip=true
-
+    $ mvn clean verify -P runIT -Dinvoker.skip=true
 
