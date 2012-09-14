@@ -25,7 +25,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.0.0.1</version>
+        <version>4.0.0.2</version>
         ...
       </plugin>
       ...
@@ -46,7 +46,7 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 
 ##<a id="changelog"></a>Changelog
 
-### [4.0.0.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=5&state=closed) (todo release)
+### [4.0.0.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=5&state=closed) (14-September-2012)
 
 **Note:** even if [#18](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/18) is marked as resolved in this version, [#7](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7) is fixed since 4.0.0.0 as maven-soapui-extension-plugin already depends on junit. For 4.0.0.2, we only upgrade junit version from 3.8.1 to 4.4
 
