@@ -41,7 +41,9 @@ Follow the procedure:
 
 expecially to check gpg configuration and generate gpg signatures
 do a dry run
-use the profile release from Sonatype: 'mvn clean verify -Psonatype-oss-release'
+use the profile release from Sonatype:
+
+    $ mvn clean verify -Psonatype-oss-release
 
 
 ##### batch-mode (-B or --batch-mode option)
@@ -96,4 +98,3 @@ Starting from 4.0.0.1, you can use more than 1 thread to run the tests (thank to
 Set the 'invoker.skip' option to true:
 
     $ mvn clean verify -P runIT -Dinvoker.skip=true
-
