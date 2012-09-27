@@ -79,3 +79,26 @@ Do the following (the trailing / is a mandatory in the log output directory)
 
 You can also override the global log configuration by providing a 'soapui-log4j.xml' file in project base directory. This works both with eviware plugins (open source and pro) and maven-soapui-extension-plugin.
 See an integration test for instance [this one with maven-soapui-pro 4.5.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_log_configuration/custom_log4j_file/soapui-pro-4.5.1)
+
+**Cleaning log generated in project base directory**
+
+TODO: say when this is needed
+eviware plugins with groovy.log bug, goals with no default output directory when the soapui.logroot is not set (goal other than test)
+
+```xml
+<plugin>
+  <artifactId>maven-clean-plugin</artifactId>
+  <configuration>
+    <filesets>
+    <fileset>
+      <directory>${project.basedir}</directory>
+      <includes>
+      <include>*.log</include>
+      </includes>
+      <followSymlinks>false</followSymlinks>
+    </fileset>
+    </filesets>
+  </configuration>
+</plugin>
+```
+
