@@ -2,7 +2,7 @@ Current state
 not provided by eviware plugins
 
 
-Workaround (TODO improve)
+Workaround (TODO improve + describe generated directory tree )
 
 ```xml
 <?xml version="1.0"?>
@@ -153,3 +153,9 @@ Workaround (TODO improve)
   </build>
 </project>
 ```
+
+
+**undocumented feature**
+
+control the number of request/response stored by the mock
+see http://www.soapui.org/forum/viewtopic.php?t=5936 
