@@ -1,5 +1,4 @@
-Current state
-not provided by eviware plugins
+Not provided by eviware plugins, should be implemented in maven-soapui-extension-plugin [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4)
 
 
 Workaround (TODO improve + describe generated directory tree )
