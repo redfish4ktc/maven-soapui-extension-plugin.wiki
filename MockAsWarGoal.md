@@ -1,0 +1,155 @@
+Current state
+not provided by eviware plugins
+
+
+Workaround (TODO improve)
+
+```xml
+<?xml version="1.0"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <artifactId>soapui-mockaswar</artifactId>
+  <packaging>pom</packaging>
+  
+  <properties>
+    <soapui.version>4.0.1</soapui.version>
+  
+    <soapui.output.dir>${project.basedir}/target/soapui</soapui.output.dir>
+    <soapui.home.fake>${soapui.output.dir}/home/bin</soapui.home.fake>
+    <soapui.home.lib>${soapui.home.fake}/../lib</soapui.home.lib>
+    <soapui.generation.dir>${soapui.output.dir}/generation</soapui.generation.dir>
+    <soapui.war.path>${soapui.generation.dir}/${project.build.finalName}.war</soapui.war.path>
+  </properties>
+
+  <dependencies>
+    <!-- TODO confirm this is needed
+    to be sure that it is in the local repository so can be retrieved by depency:copy -->
+    <dependency>
+      <groupId>eviware</groupId>
+      <artifactId>maven-soapui-plugin</artifactId>
+      <version>${soapui.version}</version>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <!-- TODO path log.root option to mockaswar main class (but above config still needed because of the groovy.log bug) -->
+      <!-- because of soapui bug -->
+      <plugin>
+        <artifactId>maven-clean-plugin</artifactId>
+        <configuration>
+          <filesets>
+            <fileset>
+              <directory>${project.basedir}</directory>
+              <includes>
+                <include>*.log</include>
+              </includes>
+              <followSymlinks>false</followSymlinks>
+            </fileset>
+          </filesets>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>copy-soapui-libs</id>
+            <phase>generate-resources</phase>
+            <goals>
+              <goal>copy-dependencies</goal>
+            </goals>
+            <configuration>
+              <excludeScope>provided</excludeScope>
+              <outputDirectory>${soapui.home.lib}</outputDirectory>
+            </configuration>
+          </execution>
+          <execution>
+            <id>copy-soapui-main-jar</id>
+            <phase>generate-resources</phase>
+            <goals>
+              <goal>copy</goal>
+            </goals>
+            <configuration>
+              <artifactItems>
+                <artifactItem>
+                  <groupId>eviware</groupId>
+                  <artifactId>soapui</artifactId>
+                  <version>${soapui.version}</version>
+                </artifactItem>
+              </artifactItems>            
+              <outputDirectory>${soapui.home.fake}</outputDirectory>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>      
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-antrun-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>prepare-soapui-home</id>
+            <phase>initialize</phase>
+            <goals>
+              <goal>run</goal>
+            </goals>
+            <configuration>
+              <target>
+                <!-- to be sure it works on linux -->
+                <mkdir dir="${soapui.home.fake}" />
+                <mkdir dir="${soapui.home.lib}" />
+                </target>
+            </configuration>
+          </execution>     
+          <execution>
+            <id>generate-mock-as-war</id>
+            <phase>prepare-package</phase>
+            <goals>
+              <goal>run</goal>
+            </goals>
+            <configuration>
+              <target>
+                <!-- to be sure it works on linux -->
+                <mkdir dir="${soapui.home.fake}" />
+                <property name="soapui.generation.working.dir" location="${soapui.generation.dir}/work" />
+                <!-- soapui 4.0.1 code does not create subdirectories, so do it ourself -->
+                <mkdir dir="${soapui.generation.working.dir}" />
+              
+                <property name="plugin_classpath" refid="maven.plugin.classpath" />
+                
+                <echo message="Launching mock as war generator" />
+                <java failonerror="true" classname="com.eviware.soapui.tools.SoapUIMockAsWarGenerator" fork="true" classpath="${project.basedir}/target/classes;${plugin_classpath}">
+                  <!-- if no set, fail on the environment with no graphical device -->
+                  <jvmarg value="-Djava.awt.headless=true" />
+                  <jvmarg value="-Dsoapui.ext.libraries=${project.basedir}/src/it/soapui/ext" />
+                  <jvmarg value="-Dsoapui.scripting.library=${project.basedir}/src/it/soapui/scripts" />
+                  <jvmarg value="-Dsoapui.logroot=${project.basedir}/target/soapui/logs/" />
+                  <jvmarg value="-Dsoapui.home=${soapui.home.fake}" />
+                  <!-- do not add space between option and value, otherwise, there will be an extra leading whitespace
+                  which will make the generation fail -->
+                  <arg value="-d${soapui.generation.working.dir}" />
+                  <arg value="-f${soapui.war.path}" />
+                  <arg value="-w true" />
+                  <arg value="${project.basedir}/src/it/soapui/my-soapui-project.xml" />
+                </java>
+              </target>
+            </configuration>
+          </execution>
+        </executions>
+        <dependencies>
+          <dependency>
+            <groupId>org.apache.ant</groupId>
+            <artifactId>ant</artifactId>
+            <version>1.8.2</version>
+          </dependency>
+          <dependency>
+            <groupId>eviware</groupId>
+            <artifactId>maven-soapui-plugin</artifactId>
+            <version>${soapui.version}</version>
+          </dependency>
+        </dependencies>
+      </plugin>
+    </plugins>
+  </build>
+</project>
+```
