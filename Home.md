@@ -41,7 +41,7 @@ This means you need to add eviware repository (or a proxy of it via your reposit
 ##<a id="roadmap"></a>Roadmap
 
 * improve the test goal to manage [several soapui projects](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/TestGoalMultipleProjects)
-* add a goal for generating war from mock services
+* add a goal for generating war from [mock services](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/MockAsWarGoal) aka [MockAsWar or Deploy as War](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html)
 
 
 ##<a id="changelog"></a>Changelog
