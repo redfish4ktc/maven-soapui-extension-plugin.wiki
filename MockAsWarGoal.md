@@ -1,9 +1,27 @@
 Not provided by eviware plugins, should be implemented in maven-soapui-extension-plugin [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4)
 
 
-Workaround (TODO improve + describe generated directory tree )
-use maven-soapui-plugin as dependency as soapui does not declare transitive dependencies
+## Workaround (TODO improve explanation + update pom example)
 
+We use maven-soapui-plugin as dependency as soapui does not declare transitive dependencies
+
+### Generated directory tree
+```
+target
+  |
+  -- soapui
+      |
+      -- home
+          |
+          -- bin
+          |
+          -- lib
+      |
+      -- generation
+```
+
+
+### Implementation
 
 ```xml
 <?xml version="1.0"?>
