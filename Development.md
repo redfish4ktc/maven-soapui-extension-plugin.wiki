@@ -68,7 +68,7 @@ Instead of installing a client to get a gpg.exe executable for the release, conf
 
 **Eclipse configuration**
 
-A java formatter is [available](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/config/eclipse)
+A java formatter (and other stuff) is [available](https://github.com/redfish4ktc/ide-config/tree/master/eclipse)
 
 **Accessing the "eviware" repository**
 
