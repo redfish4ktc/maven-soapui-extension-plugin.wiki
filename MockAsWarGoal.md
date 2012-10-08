@@ -177,4 +177,7 @@ target
 **undocumented feature**
 
 control the number of request/response stored by the mock
-see http://www.soapui.org/forum/viewtopic.php?t=5936 
+see http://www.soapui.org/forum/viewtopic.php?t=5936
+
+bug in mockaswarservlet (oss)
+http://www.soapui.org/forum/viewtopic.php?f=2&t=15313&p=36664
