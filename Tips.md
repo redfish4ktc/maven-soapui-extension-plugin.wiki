@@ -25,24 +25,30 @@ Alternatively, create the folders elsewhere (optionaly with another name) and ad
 ### Configuring custom listeners
 Solution found in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33088#p23337)
 
+Configure the path to your listeners directory with
+
 ``` xml
   <soapuiProperties>
     <name>soapui.ext.listeners</name>
-    <value>${basedir}/it/soapui/listeners.xml</value>
+    <value>${basedir}/it/soapui/listeners</value>
   </soapuiProperties>
 ```
 
-Also add your listener jar dependency to soapui ext folder or as dependency of the plugin. See this [soapui forum thread](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33061#p23394)
+Also add your listener jar dependency to soapui external libraries folder or as dependency of the plugin. See this [soapui forum thread](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33061#p23394)
 
 
 ### Configuring custom actions
 
+Configure the path to your actions directory with
+
 ``` xml
   <soapuiProperties>
     <name>soapui.ext.actions</name>
-    <value>${basedir}/it/soapui/actions.xml</value>
+    <value>${basedir}/it/soapui/actions</value>
   </soapuiProperties>
 ```
+
+Also add your action jar dependency to the soapui external libraries folder or as dependency of the plugin.
 
 
 ### External libraries
