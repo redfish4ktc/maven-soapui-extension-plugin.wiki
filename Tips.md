@@ -32,6 +32,8 @@ Solution found in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f
   </soapuiProperties>
 ```
 
+Also add your listener jar dependency to soapui ext folder or as dependency of the plugin. See this [soapui forum thread](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33061#p23394)
+
 
 ### Configuring custom actions
 
@@ -101,4 +103,3 @@ eviware plugins with groovy.log bug, goals with no default output directory when
   </configuration>
 </plugin>
 ```
-
