@@ -9,8 +9,7 @@
 
 * check if extra dependencies are still needed
 * check if the standard implementation of TestMojo and the plugin.xml file have changed. If so, update the corresponding file
-* plugin.xml: do not forget to add extra dependencies manually
-* add integration tests for the new version (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_skip_option for instance). This usually shows that the standard plugin needs a fix and let us identify behaviour modifications when upgrading.
+* add integration tests for the new version (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_skip_option for instance). This usually shows that the eviware plugin needs a fix and let us identify behaviour modifications when upgrading.
 * check what is the minimum java version supported by soapui (for example, soapui 3.6.1 needs java 5+, soapui 4.0.0 needs java 6+)
 
 ## <a id="deploy_configuration"></a>Deploy configuration
