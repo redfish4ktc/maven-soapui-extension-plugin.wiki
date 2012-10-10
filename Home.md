@@ -2,7 +2,7 @@
 
 ## Content
 
-This plugin adds new features and bug fixes to the [SmartBear](http://soapui.org/Test-Automation/maven-2x.html) maven-soapui-pro-plugin/maven-soapui-plugin.
+maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear maven-soapui-pro-plugin/maven-soapui-plugin](http://soapui.org/Test-Automation/maven-2x.html).
 
 
 ##<a id="usage"></a>Usage
