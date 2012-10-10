@@ -63,7 +63,7 @@ This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-fu
 Configure the destination directory for all log files by setting the "soapui.logroot" property.
 
 Notes:
-* the eviware soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
+* the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
 * starting from maven-soapui-extension-plugin 4.0.0.1, when using the 'test' goal, logs are stored by default in the ${project.build.directory}/soapui/logs/ directory (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5)).
 
 
@@ -85,13 +85,17 @@ Do the following (the trailing / is a mandatory in the log output directory)
 </plugin>
 ```
 
-You can also override the global log configuration by providing a 'soapui-log4j.xml' file in project base directory. This works both with eviware plugins (open source and pro) and maven-soapui-extension-plugin.
+You can also override the global log configuration by providing a 'soapui-log4j.xml' file in project base directory. This works both with smartbear plugins (open source and pro) and maven-soapui-extension-plugin.
 See an integration test for instance [this one with maven-soapui-pro 4.5.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_log_configuration/custom_log4j_file/soapui-pro-4.5.1)
+
 
 **Cleaning log generated in project base directory**
 
-TODO: say when this is needed
-eviware plugins with groovy.log bug, goals with no default output directory when the soapui.logroot is not set (goal other than test)
+Some log files are generated in the project base directory
+  - maven-soapui-extension-plugin: no log output directory configured for goals other than 'test'
+  - smartbear plugin: no log configuration or with log configuration ('groovy.log bug')
+
+In this case, configure the maven-clean-plugin to clean those logs file
 
 ```xml
 <plugin>
