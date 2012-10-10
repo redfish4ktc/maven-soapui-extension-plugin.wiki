@@ -2,7 +2,7 @@
 
 ## Content
 
-This plugin adds new features and bug fixes to the eviware maven-soapui-pro-plugin/maven-soapui-plugin.
+This plugin adds new features and bug fixes to the [SmartBear](http://soapui.org/Test-Automation/maven-2x.html) maven-soapui-pro-plugin/maven-soapui-plugin.
 
 
 ##<a id="usage"></a>Usage
@@ -33,10 +33,20 @@ with
 
 **Available goals**: see this [Goals page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Goals) and the [Tips page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips) for for more information about plugin configuration.
 
-**Important note**: the plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on soapui jars (that are not in Central), so you must be able to access dependencies from eviware repository.
-This means you need to add eviware repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
 
-**Early access**: if you want to try snapshots, you need to have access to the [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots/) or browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/
+##<a id="maven-configuration"></a>Maven configuration
+
+**Important note**  
+maven-soapui-extension-plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on soapui jars (that are not in Central).  
+So you must be able to access dependencies from soapui repository.
+
+This means you need to add the soapui repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
+
+
+**Snapshot access**  
+If you want to use development version of maven-soapui-extension-plugin, you need to have access to the [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots/) (see [Maven documentation](http://maven.apache.org/guides/development/guide-testing-development-plugins.html)) or browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/
+
+
 
 ##<a id="roadmap"></a>Roadmap
 
