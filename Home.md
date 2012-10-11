@@ -58,8 +58,12 @@ If you want to use development version of maven-soapui-extension-plugin, you nee
 
 ### [4.5.1.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=7&state=closed) (in progress)
 
+- [#12](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/12) support soapui 4.5.1
+
 
 ### [4.5.0.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=3&state=closed) (in progress)
+
+- [#8](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/8) support soapui 4.5.0
 
 
 ### [4.0.0.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=5&state=closed) (14-September-2012)
