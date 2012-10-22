@@ -60,14 +60,21 @@ This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-fu
 
 ### <a id="log-config"></a>Log configuration
 
-Configure the destination directory for all log files by setting the "soapui.logroot" property.
+Soapui uses log4j 1.x to produce logs.
 
-Notes:
-* the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
-* starting from maven-soapui-extension-plugin 4.0.0.1, when using the 'test' goal, logs are stored by default in the ${project.build.directory}/soapui/logs/ directory (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5)).
+#### Using the default configuration
+
+Soapui ships a default log4j configuration which produces by default several files in the project base directory and it is also possible to configure the log destination directory.   
+**Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
+
+When using maven-soapui-extension-plugin, logs are stored by default in the  ```${project.build.directory}/soapui/logs/``` for the following goals
+  * 'test' since 4.0.0.1 (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5))
 
 
-Do the following (the trailing / is a mandatory in the log output directory)
+**Configuration log destination directory**
+
+To configure the log destination directory, you have to set the "soapui.logroot" property.
+Do the following (the trailing / character is a mandatory in the log output directory path)
 
 ```xml
 <plugin>
@@ -84,10 +91,6 @@ Do the following (the trailing / is a mandatory in the log output directory)
   </configuration>
 </plugin>
 ```
-
-You can also override the global log configuration by providing a 'soapui-log4j.xml' file in project base directory. This works both with smartbear plugins (open source and pro) and maven-soapui-extension-plugin.
-See an integration test for instance [this one with maven-soapui-pro 4.5.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_log_configuration/custom_log4j_file/soapui-pro-4.5.1)
-
 
 **Cleaning log generated in project base directory**
 
@@ -113,3 +116,10 @@ In this case, configure the maven-clean-plugin to clean those logs file
   </configuration>
 </plugin>
 ```
+
+
+
+#### Providing your own log4j configuration file
+
+You can also override the default log configuration by providing a 'soapui-log4j.xml' file in the project base directory. This works both with smartbear plugins (open source and pro) and maven-soapui-extension-plugin.
+See an integration test for instance [this one with maven-soapui-pro 4.5.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_log_configuration/custom_log4j_file/soapui-pro-4.5.1)
