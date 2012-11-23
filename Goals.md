@@ -18,6 +18,16 @@ Here are some additional information (missing from the official documentation or
 
 ### test
 
+**Additional parameters**
+
+
+| Name           | Type    | Since   | Description                              |
+| -------------- | ------- | ------- | ---------------------------------------- |
+| runnerType     | String  | 4.5.1.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. *Default value is*: `PRO`. |
+
+
+**Standard parameters**
+
 skip: undocumented (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13550)
 Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true.
 These apply to both open source and pro version of the maven plugin.
@@ -29,8 +39,8 @@ openReport: undocumented
 environment (since 4.5 in soapui): undocumented (see http://www.soapui.org/forum/viewtopic.php?f=2&t=14749&sid=a46bc5bcded54b71273c48e011c8b760)
 
 from code (to be confirmed)
-        runner.setEnableUI(this.interactive);
-        runner.setOpenReport(this.openReport);
+* runner.setEnableUI(this.interactive);
+* runner.setOpenReport(this.openReport); PRO
 
 ### security-test
 undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13549&p=33109)
