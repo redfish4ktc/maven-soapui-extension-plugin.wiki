@@ -73,6 +73,7 @@ Since: 4.5.1.1
 **Use cases**
 
 Sometime, a composite project is not supported by a runner whereas the standard project is supported (MockService?)  
+You may want to preprocess the project as a standard one as [this user](http://www.soapui.org/forum/viewtopic.php?f=2&t=11343)  
 In maven-soapui-extension-plugin, this goal has been used to create composite projects used in integration tests
 
 **Required Parameters**
