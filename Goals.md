@@ -43,7 +43,8 @@ TODO describe
 This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
 This goal has no parameters.
 
-#### Use cases
+**Use cases**
+
 It is needed when you
 * want to [launch multiple projects with the test goal](TestGoalMultipleProjects).
 * do not want to fail the build immediatly after the tests have been executed, for instance when you want to perform post-processing (shutting down server, ...) before failing the build.
@@ -51,3 +52,19 @@ It is needed when you
 In the latter case, you run the test goal (in integration-test phase), do you post processing (in post-integration-test phase) and then launch the test-verify goal (in post-integration-test phase).
 
 See also this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test-verify_goal/one_failing_project/pom.xml)
+
+### convert-project
+This goal converts
+* a composite project into a standard project
+* a standard project into a composite project
+
+**Use cases**
+Sometime, a composite project is not supported by a runner whereas the standard project is supported (MockService?)
+
+In maven-soapui-extension-plugin, this goal has been used to create composite projects used in integration tests
+
+**Parameters**
+
+
+
+
