@@ -16,7 +16,7 @@ Here are some additional information (missing from the official documentation or
 
 ### test
 
-**Additional parameters**
+<a id="test-goal-add-param"></a>**Additional parameters**
 
 
 | Name           | Type    | Since   | Description                              |
