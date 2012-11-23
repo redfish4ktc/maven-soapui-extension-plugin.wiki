@@ -48,7 +48,7 @@ TODO describe
 
 ## <a id="extra-goals"></a>Additional goals
 
-### test-verify
+### <a id="test-verify-goal"></a>test-verify
 This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
 This goal has no parameters.  
 Since: 4.0.0.2
@@ -63,7 +63,7 @@ In the latter case, you run the test goal (in integration-test phase), do you po
 
 See also this [example](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test-verify_goal/one_failing_project/pom.xml)
 
-### convert-project
+### <a id="convert-project-goal"></a>convert-project
 This goal converts
 * a composite project into a standard project
 * a standard project into a composite project
