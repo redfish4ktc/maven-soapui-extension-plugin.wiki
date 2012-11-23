@@ -41,7 +41,8 @@ TODO describe
 
 ### test-verify
 This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
-This goal has no parameters.
+This goal has no parameters.  
+Since: 4.0.0.2
 
 **Use cases**
 
@@ -58,13 +59,25 @@ This goal converts
 * a composite project into a standard project
 * a standard project into a composite project
 
-**Use cases**
-Sometime, a composite project is not supported by a runner whereas the standard project is supported (MockService?)
+Since: 4.5.1.1
 
+**Use cases**
+
+Sometime, a composite project is not supported by a runner whereas the standard project is supported (MockService?)  
 In maven-soapui-extension-plugin, this goal has been used to create composite projects used in integration tests
 
-**Parameters**
+**Required Parameters**
+
+| Name           | Type    | Description                              |
+| -------------- | ------- | ---------------------------------------- |
+| inputProject   | File    | The path to the project to be converted. |
+| outputProject  | File    | The path to the converted project.       |
 
 
+**Optional Parameters**
+
+| Name           | Type    | Description          |
+| -------------- | ------- | -------------------- |
+| conversionType | String  | The type of conversion. `TO_STANDARD` to convert a composite project into a standard one, `TO_COMPOSITE` to convert a standard project into a composite one. *Default value is*: `TO_STANDARD`. |
 
 
