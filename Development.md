@@ -52,7 +52,7 @@ See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html
 
 To build the whole project and launch a selection of tests
 
-    $ mvn clean verify -P runIT -Dinvoker.test=\test_goal_errors_logging/ignore_errors/**/pom.xml
+    $ mvn clean verify -P runIT -Dinvoker.test=test_goal_errors_logging/ignore_errors/**/pom.xml
 
 
 **Integration tests configuration**
