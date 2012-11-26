@@ -48,7 +48,12 @@ To launch integration tests, use the "runIT" profile (since 4.0.0.2)
 
 See http://maven.apache.org/plugins/maven-invoker-plugin/usage.html
 
-    $ mvn invoker:run -P runIT -Dinvoker.test=test_goal_skip_option/soapui-pro-current*
+    $ mvn invoker:run -P runIT -Dinvoker.test=test_goal_skip_option/soapui-pro-4.5.1-skip-option/**/pom.xml
+
+To build the whole project and launch a selection of tests
+
+    $ mvn clean verify -P runIT -Dinvoker.test=\test_goal_errors_logging/ignore_errors/**/pom.xml
+
 
 **Integration tests configuration**
 
