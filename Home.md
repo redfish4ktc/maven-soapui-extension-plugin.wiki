@@ -47,13 +47,6 @@ This means you need to add the soapui repository (or a proxy of it via your repo
 If you want to use development version of maven-soapui-extension-plugin, you need to have access to the [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots/) (see [Maven documentation](http://maven.apache.org/guides/development/guide-testing-development-plugins.html)) or browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/
 
 
-
-##<a id="roadmap"></a>Roadmap
-
-* improve the test goal to manage [several soapui projects](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/TestGoalMultipleProjects)
-* add a goal for generating war from [mock services](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/MockAsWarGoal) aka [MockAsWar or Deploy as War](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html)
-
-
 ##<a id="changelog"></a>Changelog
 
 ### [4.5.1.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=8&state=closed) (in progress)
