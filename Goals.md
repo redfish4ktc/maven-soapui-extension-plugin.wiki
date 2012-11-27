@@ -91,3 +91,5 @@ In maven-soapui-extension-plugin, this goal has been used to create composite pr
 | conversionType | String  | The type of conversion. `TO_STANDARD` to convert a composite project into a standard one, `TO_COMPOSITE` to convert a standard project into a composite one. Default value is: `TO_STANDARD`. |
 
 See also this [example](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/convert-project_goal/standard-to-composite/pom.xml)
+
+Note: if the conversion type is the same of the orginal project, the project is simply copied
