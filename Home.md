@@ -7,7 +7,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 
 ##<a id="usage"></a>Usage
 
-In your pom replace
+In your pom replace (this also work with open source plugin - artifactId maven-soapui-plugin)
 ``` xml
     <plugins>
       <plugin>
@@ -25,7 +25,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.5.1.0</version>
+        <version>4.5.1.1</version>
         ...
       </plugin>
       ...
