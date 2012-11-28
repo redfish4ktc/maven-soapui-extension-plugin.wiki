@@ -49,7 +49,7 @@ If you want to use development version of maven-soapui-extension-plugin, you nee
 
 ##<a id="changelog"></a>Changelog
 
-### [4.5.1.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=8&state=closed) (in progress)
+### [4.5.1.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=8&state=closed) (28-November-2012)
 
 - [#14](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/14) [test goal] add a parameter to choose runner type
 - [#15](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/15) add a convert-project goal: convert a composite project into a standard project
