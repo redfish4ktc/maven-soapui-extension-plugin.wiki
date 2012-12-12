@@ -1,5 +1,8 @@
 This page provides information about plugin goals (please also have a look on the [[Tips]] page)
 * [Standard goals](#std-goals)
+  * [mock](#mock)
+  * [security-test](#security-test)
+  * [test](#test)
 * [Additional goals](#extra-goals)
 
 **Note on soapui logs**  
@@ -14,7 +17,7 @@ Standard goals are goals that are also available in the SmartBear plugins. See t
 Here are some additional information (missing from the official documentation or added by the maven-soapui-extension-plugin)
 
 
-### test
+### <a id="test"></a>test
 
 <a id="test-goal-add-param"></a>**Additional parameters**
 
@@ -40,7 +43,28 @@ from code (to be confirmed)
 * runner.setEnableUI(this.interactive);
 * runner.setOpenReport(this.openReport); PRO
 
-### security-test
+
+
+
+### <a id="mock"></a>mock
+
+
+**Standard parameters**
+
+* mockService : Specified the MockService to run
+* noBlock : Turns off blocking when MockRunner has started (TODO explain it better)
+* path : The local path to listen on, overrides the path configured for the MockService
+* port : The local port to listen on, overrides the port configured for the MockService
+* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
+* project.password : Specifies password for encrypted project file
+* saveAfterRun : Saves project file after run.
+* settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
+* settingsFile.password : Specifies password for encrypted soapui settings file
+* skip: undocumented (TODO add link to forum + buggy in SmartBear implem - add issue number)
+
+
+
+### <a id="security-test"></a>security-test
 undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13549&p=33109)
 
 TODO describe
