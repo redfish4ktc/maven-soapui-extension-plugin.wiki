@@ -69,6 +69,7 @@ Soapui ships a default log4j configuration which produces by default several fil
 
 When using maven-soapui-extension-plugin, logs are stored by default in the  ```${project.build.directory}/soapui/logs/``` for the following goals
   * 'test' since 4.0.0.1 (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5))
+  * 'mock' since 4.5.1.2 (see [#19](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/19))
 
 
 **Configuration log destination directory**
@@ -80,7 +81,7 @@ Do the following (the trailing / character is a mandatory in the log output dire
 <plugin>
   <groupId>com.github.redfish4ktc.soapui</groupId>
   <artifactId>maven-soapui-extension-plugin</artifactId>
-  <version>4.0.0.0</version>
+  <version>4.5.1.2</version>
   <configuration>
     <soapuiProperties>
       <property>
