@@ -29,6 +29,32 @@ Here are some additional information (missing from the official documentation or
 
 **Standard parameters**
 
+* coverage : Sets the output to include Coverage HTML reports. Pro only.
+* domain : Overrides the domain used by any TestRequests run
+* endpoint : Overrides the service endpoint to be invoked by any TestRequests
+* exportAll : Controls if all test requests should be exported (default only exports errors), (true/false)
+* globalProperties : Sets global properties
+* host : Overrides the target host:port to be invoked by any TestRequests
+* junitReport : Turns on creation of JUnit-reports, (true/false)
+* outputFolder : Set which folder results/reports are saved to
+* password : Overrides the password used by any TestRequests run
+* printReport : Controls if a small test report should be printed to the console (true/false)
+* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
+* project.password : Specifies password for encrypted project
+* projectProperties : Sets project properties
+* testCase : Specifies the name of the TestCase to run
+* testFailIgnore : Ignore failed tests. ie won't fail the build
+* testSuite : Specifies the name of the TestSuite to run
+* reportFormat : Sets formats for created report. Pro only.
+* reportName :  Sets which report to create. Pro only.
+* saveAfterRun : Saves project file after run
+* settingsFile : Specifies soapUI settings file to use
+* settingsFile.password : Specifies password for encrypted settings file
+* username : Overrides the username used by any TestRequests run
+* wssPasswordType : Specifies WSS password type
+
+
+
 skip: undocumented (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13550)
 Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true.
 These apply to both open source and pro version of the maven plugin.
