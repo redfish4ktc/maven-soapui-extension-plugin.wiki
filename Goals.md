@@ -60,7 +60,7 @@ from code (to be confirmed)
 * saveAfterRun : Saves project file after run.
 * settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
 * settingsFile.password : Specifies password for encrypted soapui settings file
-* skip: undocumented (TODO add link to forum + buggy in SmartBear implem - add issue number)
+* skip: undocumented (TODO add link to forum + buggy in SmartBear implem - see [#35](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/35))
 
 
 
