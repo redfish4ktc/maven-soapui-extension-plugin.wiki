@@ -1,3 +1,31 @@
+In this page, you will find undocumented featured or information only available in [Soapui forums](http://www.soapui.org/forum/)
+
+
+###<a id="properties-parameters"></a> properties parameters 
+
+**projectProperties**
+
+`projectProperties` parameter is for overriding the values that are already in the project (see [answer of SmartBear support](http://www.soapui.org/forum/viewtopic.php?f=4&t=11280&p=28692&hilit=maven+projectProperties#p28666))
+
+``` xml
+<projectProperties>
+  <projectProperty>a=valueA</projectProperty>
+  <projectProperty>b=valueB</projectProperty>
+</projectProperties>
+```
+
+**soapuiProperties**
+
+``` xml
+  <soapuiProperties>
+    <property>
+      <name>soapui.scripting.library</name>
+      <value>${basedir}/it/soapui/groovy_scripts</value>
+    </property>
+```
+
+
+
 ###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
 
 If no additional configuration is done, soapui complains about 2 missing folders: ext (for external libraries) and scripts (for externals groovy scripts)
