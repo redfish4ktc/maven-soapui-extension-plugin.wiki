@@ -16,7 +16,7 @@ In this page, you will find undocumented features or information only available 
 
 **soapuiProperties**
 
-`soapuiProperties` parameter sets [System properties](http://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) used to configure Soapui (see some examples above in this page).
+`soapuiProperties` parameter sets [System properties](http://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) used to configure Soapui (see some examples bellow in this page).
 
 ``` xml
   <soapuiProperties>
@@ -113,9 +113,10 @@ Soapui ships a default log4j configuration which produces by default several fil
 **Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
 
 When using maven-soapui-extension-plugin, logs are stored by default in the  ```${project.build.directory}/soapui/logs/``` for the following goals
-  * 'test' since 4.0.0.1 (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5))
+  * 'convert-project' since 4.5.1.1 (see [#25](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/25))
   * 'mock' since 4.5.1.2 (see [#19](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/19))
-
+  * 'test' since 4.0.0.1 (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5))
+  * 'test-verify' only produces maven logs
 
 **Configuration log destination directory**
 
@@ -141,7 +142,7 @@ Do the following (the trailing / character is a mandatory in the log output dire
 **Cleaning log generated in project base directory**
 
 Some log files are generated in the project base directory
-  - maven-soapui-extension-plugin: no log output directory configured for goals other than 'test'
+  - maven-soapui-extension-plugin: no log output directory configured for goals other than these which have a default log directory (see above)
   - smartbear plugin: no log configuration or with log configuration ('groovy.log bug')
 
 In this case, configure the maven-clean-plugin to clean those logs file
