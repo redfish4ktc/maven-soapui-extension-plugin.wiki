@@ -24,6 +24,11 @@ In this page, you will find undocumented featured or information only available 
       <name>nameA</name>
       <value>valueA</value>
     </property>
+    <property>
+      <name>nameB</name>
+      <value>valueB</value>
+    </property>
+  </soapuiProperties>
 ```
 
 
@@ -34,6 +39,7 @@ Specified global property values (see [Soapui forum](http://www.soapui.org/forum
 ``` xml
     <globalProperties>
         <globalProperty>nameA=valueA</globalProperty>
+        <globalProperty>nameB=valueB</globalProperty>
     </globalProperties>
 ```
 
