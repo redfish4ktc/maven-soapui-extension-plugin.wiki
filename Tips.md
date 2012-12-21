@@ -1,4 +1,4 @@
-In this page, you will find undocumented featured or information only available in [Soapui forums](http://www.soapui.org/forum/)
+In this page, you will find undocumented features or information only available in [Soapui forums](http://www.soapui.org/forum/)
 
 
 ###<a id="properties-parameters"></a> properties parameters 
