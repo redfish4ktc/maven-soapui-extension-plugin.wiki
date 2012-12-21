@@ -17,6 +17,8 @@ Standard goals are goals that are also available in the SmartBear plugins. See t
 Here are some additional information (missing from the official documentation or added by the maven-soapui-extension-plugin)
 
 
+**TODO**: add missing doc (from SmartBear) about 'properties' parameters. Could be a link to [Tips]
+
 ### <a id="test"></a>test
 
 <a id="test-goal-add-param"></a>**Additional parameters**
