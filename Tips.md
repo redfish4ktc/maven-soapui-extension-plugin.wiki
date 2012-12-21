@@ -5,7 +5,7 @@ In this page, you will find undocumented featured or information only available 
 
 **projectProperties**
 
-`projectProperties` parameter is for overriding the values that are already in the project (see [answer of SmartBear support](http://www.soapui.org/forum/viewtopic.php?f=4&t=11280&p=28692&hilit=maven+projectProperties#p28666))
+`projectProperties` parameter overrides the values that are already in the project (see [answer of SmartBear support](http://www.soapui.org/forum/viewtopic.php?f=4&t=11280&p=28692&hilit=maven+projectProperties#p28666))
 
 ``` xml
 <projectProperties>
@@ -16,15 +16,26 @@ In this page, you will find undocumented featured or information only available 
 
 **soapuiProperties**
 
+`soapuiProperties` parameter sets [System properties](http://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) used to configure Soapui (see some examples above in this page).
+
 ``` xml
   <soapuiProperties>
     <property>
-      <name>soapui.scripting.library</name>
-      <value>${basedir}/it/soapui/groovy_scripts</value>
+      <name>nameA</name>
+      <value>valueA</value>
     </property>
 ```
 
 
+**globalProperties**
+
+Specified global property values (see [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=2&t=8210&p=23818&hilit=maven+globalproperties#p23818)). TODO: find more information
+
+``` xml
+    <globalProperties>
+        <globalProperty>nameA=valueA</globalProperty>
+    </globalProperties>
+```
 
 ###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
 
