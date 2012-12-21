@@ -1,12 +1,13 @@
 In this page, you will find undocumented features or information only available in [Soapui forums](http://www.soapui.org/forum/)
 
 
-###<a id="properties-parameters"></a> properties parameters 
+###<a id="properties-parameters"></a> properties parameters
 
 **projectProperties**
 
 `projectProperties` parameter overrides the values that are already in the project (see [answer of SmartBear support](http://www.soapui.org/forum/viewtopic.php?f=4&t=11280&p=28692&hilit=maven+projectProperties#p28666))
 
+Maven plugin configuration
 ``` xml
 <projectProperties>
   <projectProperty>a=valueA</projectProperty>
@@ -18,6 +19,7 @@ In this page, you will find undocumented features or information only available 
 
 `soapuiProperties` parameter sets [System properties](http://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) used to configure Soapui (see some examples bellow in this page).
 
+Maven plugin configuration
 ``` xml
   <soapuiProperties>
     <property>
@@ -34,7 +36,9 @@ In this page, you will find undocumented features or information only available 
 
 **globalProperties**
 
-Specified global property values (see [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=2&t=8210&p=23818&hilit=maven+globalproperties#p23818)). TODO: find more information
+`globalProperties` specifies global properties as it can be done in SoapUI GUI (Preferences - Global Properties)
+
+Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=2&t=8210&p=23818&hilit=maven+globalproperties#p23818))
 
 ``` xml
     <globalProperties>
