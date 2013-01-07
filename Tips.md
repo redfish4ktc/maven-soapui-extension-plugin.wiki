@@ -47,6 +47,19 @@ Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewt
     </globalProperties>
 ```
 
+_TO BE CONFIRMED_  
+This should be possible to provide a file to define global properties (see [my post about this](http://www.soapui.org/forum/viewtopic.php?f=5&t=13091&p=39950#p39950))
+
+
+
+**test suite properties**
+
+Currently, no parameter exists. Someone request for this in the [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=16921).  
+It seems to be possible to configured test suite for a given suite name by providing an external file through a system properties ie using the globalProperites parameter (see Soapui documentation about [setting properties from the command-line](http://www.soapui.org/Scripting-Properties/working-with-properties.html#2-setting-properties-from-the-command-line))
+
+
+
+
 ###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
 
 If no additional configuration is done, soapui complains about 2 missing folders: ext (for external libraries) and scripts (for externals groovy scripts)
