@@ -36,7 +36,7 @@ Maven plugin configuration
 
 **globalProperties**
 
-`globalProperties` specifies global properties as it can be done in SoapUI GUI (Preferences - Global Properties)
+`globalProperties` specifies global properties as it can be done in SoapUI GUI (Preferences - Global Properties). These properties can also be set in the settings file (see this [forum post](http://www.soapui.org/forum/viewtopic.php?f=2&t=16886#p39875)) and are overriden by the globalProperties parameter.
 
 Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=2&t=8210&p=23818&hilit=maven+globalproperties#p23818))
 
