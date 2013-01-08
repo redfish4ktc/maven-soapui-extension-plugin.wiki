@@ -4,6 +4,9 @@ This page provides information about plugin goals (please also have a look on th
   * [security-test](#security-test)
   * [test](#test)
 * [Additional goals](#extra-goals)
+  * [convert-project](#convert-project-goal)
+  * [test-verify](#test-verify-goal)
+
 
 **Note on soapui logs**  
 Please have a look on the [Tips page](Tips#wiki-log-config) as maven-soapui-extension-plugin fix some soapui logs bugs
@@ -18,6 +21,41 @@ Here are some additional information (missing from the official documentation or
 
 
 **TODO**: add missing doc (from SmartBear) about 'properties' parameters. Could be a link to [Tips]
+
+### <a id="mock"></a>mock
+
+<a id="mock-goal-add-param"></a>**Additional parameters**
+
+`runnerType` should be available soon
+
+<!--
+
+| Name           | Type    | Since   | Description                              |
+| -------------- | ------- | ------- | ---------------------------------------- |
+| runnerType     | String  | 4.5.1.4 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
+-->
+
+
+**Standard parameters**
+
+* mockService : Specified the MockService to run
+* noBlock : Turns off blocking when MockRunner has started (TODO explain it better)
+* path : The local path to listen on, overrides the path configured for the MockService
+* port : The local port to listen on, overrides the port configured for the MockService
+* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
+* project.password : Specifies password for encrypted project file
+* saveAfterRun : Saves project file after run.
+* settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
+* settingsFile.password : Specifies password for encrypted soapui settings file
+* skip: undocumented (TODO add link to forum + buggy in SmartBear implem - see [#35](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/35))
+
+
+
+### <a id="security-test"></a>security-test
+undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13549&p=33109)
+
+TODO describe
+
 
 ### <a id="test"></a>test
 
@@ -73,58 +111,7 @@ from code (to be confirmed)
 
 
 
-
-### <a id="mock"></a>mock
-
-<a id="mock-goal-add-param"></a>**Additional parameters**
-
-`runnerType` should be available soon
-
-<!--
-
-| Name           | Type    | Since   | Description                              |
-| -------------- | ------- | ------- | ---------------------------------------- |
-| runnerType     | String  | 4.5.1.4 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
--->
-
-
-**Standard parameters**
-
-* mockService : Specified the MockService to run
-* noBlock : Turns off blocking when MockRunner has started (TODO explain it better)
-* path : The local path to listen on, overrides the path configured for the MockService
-* port : The local port to listen on, overrides the port configured for the MockService
-* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
-* project.password : Specifies password for encrypted project file
-* saveAfterRun : Saves project file after run.
-* settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
-* settingsFile.password : Specifies password for encrypted soapui settings file
-* skip: undocumented (TODO add link to forum + buggy in SmartBear implem - see [#35](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/35))
-
-
-
-### <a id="security-test"></a>security-test
-undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13549&p=33109)
-
-TODO describe
-
-
 ## <a id="extra-goals"></a>Additional goals
-
-### <a id="test-verify-goal"></a>test-verify
-This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
-This goal has no parameters.  
-Since: 4.0.0.2
-
-**Use cases**
-
-It is needed when you
-* want to [launch multiple projects with the test goal](TestGoalMultipleProjects).
-* do not want to fail the build immediatly after the tests have been executed, for instance when you want to perform post-processing (shutting down server, ...) before failing the build.
-
-In the latter case, you run the test goal (in integration-test phase), do you post processing (in post-integration-test phase) and then launch the test-verify goal (in post-integration-test phase).
-
-See also this [example](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test-verify_goal/one_failing_project/pom.xml)
 
 ### <a id="convert-project-goal"></a>convert-project
 This goal converts
@@ -156,3 +143,19 @@ In maven-soapui-extension-plugin, this goal has been used to create composite pr
 See also this [example](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/convert-project_goal/standard-to-composite/pom.xml)
 
 Note: if the conversion type is the same of the orginal project, the project is simply copied
+
+
+### <a id="test-verify-goal"></a>test-verify
+This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
+This goal has no parameters.  
+Since: 4.0.0.2
+
+**Use cases**
+
+It is needed when you
+* want to [launch multiple projects with the test goal](TestGoalMultipleProjects).
+* do not want to fail the build immediatly after the tests have been executed, for instance when you want to perform post-processing (shutting down server, ...) before failing the build.
+
+In the latter case, you run the test goal (in integration-test phase), do you post processing (in post-integration-test phase) and then launch the test-verify goal (in post-integration-test phase).
+
+See also this [example](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test-verify_goal/one_failing_project/pom.xml)
