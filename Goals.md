@@ -26,14 +26,10 @@ Here are some additional information (missing from the official documentation or
 
 <a id="mock-goal-add-param"></a>**Additional parameters**
 
-`runnerType` should be available soon
-
-<!--
 
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
-| runnerType     | String  | 4.5.1.4 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
--->
+| runnerType     | String  | 4.5.1.3 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
 
 
 **Standard parameters**
