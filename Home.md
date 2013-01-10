@@ -44,7 +44,33 @@ This means you need to add the soapui repository (or a proxy of it via your repo
 
 
 **Snapshot access**  
-If you want to use development version of maven-soapui-extension-plugin, you need to have access to the [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots/) (see [Maven documentation](http://maven.apache.org/guides/development/guide-testing-development-plugins.html)) or browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/
+If you want to use development version of maven-soapui-extension-plugin (why? see [Maven documentation](http://maven.apache.org/guides/development/guide-testing-development-plugins.html)), you need to declare the `sonatype snapshot repository` as plugin repository.  
+You can also browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/ and download plugins manually
+
+Settings.xml configuration example
+
+```xml
+<profiles>
+  <profile>
+    <id>activate-sonatype-snapshots-as-plugin-repository</id>
+    <activation>
+      <activeByDefault>true</activeByDefault>
+    </activation>
+    <pluginRepositories>
+      <pluginRepository>
+        <id>sonatype-snapshots</id>
+        <url>http://oss.sonatype.org/content/repositories/snapshots</url>
+        <snapshots>
+          <enabled>true</enabled>
+        </snapshots>
+        <releases>
+          <enabled>false</enabled>
+        </releases>
+      </pluginRepository>
+    </pluginRepositories>
+  </profile>
+</profiles>
+```
 
 
 ##<a id="changelog"></a>Changelog
