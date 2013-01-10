@@ -78,6 +78,13 @@ Settings.xml configuration example
 ### [4.5.1.3](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=10&state=closed) (In progress)
 
 
+**IMPROVEMENT**
+- #23 [mock goal] add a parameter to choose runner type 
+
+**BUG**
+- #34 projectFile default value is always maven-soapui-extension-plugin-soapui-project.xml
+
+ 	 
 ### [4.5.1.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=9&state=closed) (12-December-2012)
 
 **IMPROVEMENT**
