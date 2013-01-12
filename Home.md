@@ -43,7 +43,8 @@ So you must be able to access dependencies from soapui repository.
 This means you need to add the soapui repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
 
 
-<a id="snapshot-access">**Snapshot access**  
+<a id="snapshot-access"></a>**Snapshot access**
+
 If you want to use development version of maven-soapui-extension-plugin (why? see [Maven documentation](http://maven.apache.org/guides/development/guide-testing-development-plugins.html)), you need to declare the `sonatype snapshot repository` as plugin repository.  
 You can also browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/ and download plugins manually
 
