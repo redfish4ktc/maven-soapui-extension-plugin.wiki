@@ -136,13 +136,21 @@ Soapui uses log4j 1.x to produce logs.
 Soapui ships a default log4j configuration which produces by default several files in the project base directory and it is also possible to configure the log destination directory.   
 **Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
 
-When using maven-soapui-extension-plugin, logs are stored by default in the  ```${project.build.directory}/soapui/logs/``` for the following goals
+**Default log directory**
+
+_**SmartBear implementation**_  
+Logs are generated in ```${project.basedir}```
+
+_**maven-soapui-extension-plugin**_  
+Logs are generated in ```${project.build.directory}/soapui/logs/``` for the following goals
   * 'convert-project' since 4.5.1.1 (see [#25](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/25))
   * 'mock' since 4.5.1.2 (see [#19](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/19))
   * 'test' since 4.0.0.1 (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5))
   * 'test-verify' only produces maven logs
 
-**Configuration log destination directory**
+For other goals, logs are generated in the same directory as the Smartbear implementation does.
+
+**Configuring log directory**
 
 To configure the log destination directory, you have to set the "soapui.logroot" property.
 Do the following (the trailing / character is a mandatory in the log output directory path)
