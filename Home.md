@@ -7,12 +7,14 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 
 ##<a id="usage"></a>Usage
 
-In your pom replace (this also work with open source plugin - artifactId maven-soapui-plugin)
+### Basic configuration
+
+In your pom replace
 ``` xml
     <plugins>
       <plugin>
         <groupId>eviware</groupId>
-        <artifactId>maven-soapui-pro-plugin</artifactId>
+        <artifactId>maven-soapui-pro-plugin/maven-soapui-plugin</artifactId>
         <version>4.5.1</version>
         ...
       </plugin>
@@ -31,7 +33,12 @@ with
       ...
 ```
 
-**Available goals**: see this [Goals page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Goals) and the [Tips page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips) for for more information about plugin configuration.
+### Detailled configuration
+
+For more information about plugin configuration, see
+* the [Goals page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Goals)
+* the [Tips page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips)
+
 
 
 ##<a id="maven-configuration"></a>Maven configuration
