@@ -65,7 +65,7 @@ Example for test suite
 Currently, no parameter exists. Someone request for this in the [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=16921).  
 It seems to be possible to configured test suite for a given suite name by providing an external file through the `soapui.properties.<TestSuiteName>` system properties ie using the globalProperites parameter (see Soapui documentation about [setting properties from the command-line](http://www.soapui.org/Scripting-Properties/working-with-properties.html#2-setting-properties-from-the-command-line))
 
-
+--> confirmed by this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-38-test-goal-suite-properties/src/it/test_goal_testsuite_properties/one-suite-systemProperties-soapui-pro-4.5.1/pom.xml#L42). Work with both SmartBear and maven-soapui-extension implementations (TODO update link to master when feature branch will be merged)
 
 ###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
 
