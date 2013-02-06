@@ -47,21 +47,28 @@ Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewt
     </globalProperties>
 ```
 
-_TO BE CONFIRMED_  
-This should be possible to provide a file to define global properties (see [my post about this](http://www.soapui.org/forum/viewtopic.php?f=5&t=13091&p=39950#p39950))
-
-
-
 **Configuring properties from external files**
 
-_TO BE CONFIRMED_  
-As for global properties, this should be possible to configure properties from external file for
+_TO BE CONFIRMED + IMPROVE DOC_  
+
+This should be possible to configure properties from external file for
 * project
 * testsuite
 * testcase
 * mockservice
 
-Example for test suite  
+Source: Soapui documentation about [setting properties from the command-line](http://www.soapui.org/Scripting-Properties/working-with-properties.html#2-setting-properties-from-the-command-line)
+
+
+_**Example for global properties**_  
+This should be possible to provide a file to define global properties (see [my post about this](http://www.soapui.org/forum/viewtopic.php?f=5&t=13091&p=39950#p39950))
+
+
+_**Example for project**_  
+A user ask a question about this in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=17522)
+
+
+_**Example for test suite**_  
 Currently, no parameter exists. Someone request for this in the [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=16921).  
 It seems to be possible to configured test suite for a given suite name by providing an external file through the `soapui.properties.<TestSuiteName>` system properties ie using the globalProperites parameter (see Soapui documentation about [setting properties from the command-line](http://www.soapui.org/Scripting-Properties/working-with-properties.html#2-setting-properties-from-the-command-line))
 
