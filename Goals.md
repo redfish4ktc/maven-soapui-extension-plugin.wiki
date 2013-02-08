@@ -38,7 +38,7 @@ Here are some additional information (missing from the official documentation or
 * noBlock : Turns off blocking when MockRunner has started (TODO explain it better)
 * path : The local path to listen on, overrides the path configured for the MockService
 * port : The local port to listen on, overrides the port configured for the MockService
-* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
+* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml. To configure several projects, see this [page in the wiki](TestGoalMultipleProjects)
 * project.password : Specifies password for encrypted project file
 * saveAfterRun : Saves project file after run.
 * settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
