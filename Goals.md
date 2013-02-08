@@ -67,10 +67,10 @@ TODO describe
 
 * coverage : Sets the output to include Coverage HTML reports. Pro only.
 * domain : Overrides the domain used by any TestRequests run
-* endpoint : Overrides the service endpoint to be invoked by any TestRequests
+* endpoint : Overrides the service endpoint to be invoked by any TestRequests (see this [post in soapui forum for usage example](http://www.soapui.org/forum/viewtopic.php?f=5&t=17530&p=40719#p40688))
 * exportAll : Controls if all test requests should be exported (default only exports errors), (true/false)
 * globalProperties : Sets global properties
-* host : Overrides the target host:port to be invoked by any TestRequests
+* host : Overrides the target host:port to be invoked by any TestRequests (see this [post in soapui forum for usage example](http://www.soapui.org/forum/viewtopic.php?f=5&t=17530&p=40719#p40688))
 * junitReport : Turns on creation of JUnit-reports, (true/false)
 * outputFolder : Set which folder results/reports are saved to
 * password : Overrides the password used by any TestRequests run
