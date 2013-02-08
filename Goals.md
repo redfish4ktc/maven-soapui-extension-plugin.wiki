@@ -79,7 +79,7 @@ TODO describe
 * project.password : Specifies password for encrypted project
 * projectProperties : Sets project properties
 * testCase : Specifies the name of the TestCase to run
-* testFailIgnore : Ignore failed tests. ie won't fail the build
+* testFailIgnore : Ignore failed tests. ie won't fail the build. When using SmartBear implementation, if set to true, the "uggly" exception message is not displayed when errors occurs. See [#2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/2) for more details
 * testSuite : Specifies the name of the TestSuite to run
 * reportFormat : Sets formats for created report. Pro only.
 * reportName :  Sets which report to create. Pro only.
@@ -105,7 +105,7 @@ from code (to be confirmed)
 * runner.setEnableUI(this.interactive);
 * runner.setOpenReport(this.openReport); PRO
 
-
+TODO: split std parameters according to pro/oss + when running with soapui-maven-extension, should use the right runnerType
 
 ## <a id="extra-goals"></a>Additional goals
 
