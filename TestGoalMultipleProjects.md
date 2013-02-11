@@ -6,7 +6,7 @@
 ## With SmartBear plugin implementation
 
 You have the following solutions
-* multiple executions with each project: http://www.soapui.org/forum/viewtopic.php?f=14&t=5381#p37338
+* multiple executions with each project: http://www.soapui.org/forum/viewtopic.php?f=14&t=5381#p37338 or http://www.soapui.org/forum/viewtopic.php?f=1&t=3832&p=15479#p17252
 * a maven module per soapui project: http://www.soapui.org/forum/viewtopic.php?f=5&t=15747&p=37483&hilit=maven#p37483
 
 In both cases, you need to set the `testFailIgnore` parameter to true to be sure all projects run. Because of this, you cannot know if some projects fail (or you must develop something to detect this)
