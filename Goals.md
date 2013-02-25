@@ -90,6 +90,31 @@ TODO describe
 * wssPasswordType : Specifies WSS password type
 
 
+**Pro only features**
+
+Only available for:
+* SmartBear: soapui-pro plugin
+* maven-soapui-extension-plugin: set the `runnerType` parameter to `PRO`
+
+from: http://www.soapui.org/Test-Automation/functional-tests.html
+
+R : Selects which report to generate for the test objects executed, for example if running the entire project, this could specify the name of a test-suite-level report that would be generated for each TestSuite. The report is saved as specified with the -F option to the folder specified with the -f option. (SoapUI Pro only)
+
+F : Sets the format of the report specified with the -R option, for Printable reports this is one of PDF, XLS, HTML, RTF, CSV, TXT, and XML. For Data Export this is either XML or CSV (SoapUI Pro only)
+
+from usage when running the command line tool
+
+R: Report to Generate
+
+F: Report format. Used with -R. Valid options PDF, XLS, HTML, RTF, CSV, TXT, and XML (comma-separated)
+
+
+Does this work?? see http://www.soapui.org/forum/viewtopic.php?f=13&t=17698&p=41164
+
+
+
+**TODO: to be confirmed or to be documented**
+
 
 skip: undocumented (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13550)
 Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true.
