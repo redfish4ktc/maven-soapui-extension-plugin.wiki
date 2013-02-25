@@ -111,6 +111,9 @@ F: Report format. Used with -R. Valid options PDF, XLS, HTML, RTF, CSV, TXT, and
 
 Does this work?? see http://www.soapui.org/forum/viewtopic.php?f=13&t=17698&p=41164
 
+Values from doc seems to be wrong, support uses different version as answer of an user issue (http://www.soapui.org/forum/viewtopic.php?f=2&t=14458&p=35072&hilit=report+junit#p35034)
+
+-R"JUnit-Style HTML Report" -F"Single Page (Print)"
 
 
 **TODO: to be confirmed or to be documented**
