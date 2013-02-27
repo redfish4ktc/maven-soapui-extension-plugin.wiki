@@ -39,10 +39,10 @@ Here are some additional information (missing from the official documentation or
 * path : The local path to listen on, overrides the path configured for the MockService
 * port : The local port to listen on, overrides the port configured for the MockService
 * projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
-* project.password : Specifies password for encrypted project file
+* projectPassword : Specifies password for encrypted project file (from tool command line description: Sets project password for decryption if project is encrypted)
 * saveAfterRun : Saves project file after run.
 * settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
-* settingsFile.password : Specifies password for encrypted soapui settings file
+* settingsFilePassword : Specifies password for encrypted soapui settings file
 * skip: undocumented (TODO add link to forum + buggy in SmartBear implem - see [#35](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/35))
 
 
