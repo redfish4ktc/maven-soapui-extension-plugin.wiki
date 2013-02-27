@@ -23,6 +23,11 @@ target
 
 ### Implementation
 
+To make it work in a real project, see this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-4-add-mockaswar-goal/src/it/mock-as-war_goal/soapui-4.5.1-workaround/pom.xml) (parent pom is [here](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-4-add-mockaswar-goal/src/it/mock-as-war_goal/common-soapui-workaround.xml):
+* export the "mock as war"
+* deploy the war in a jetty embedded instance (run with maven)
+* run soapui test against the mock
+
 ```xml
 <?xml version="1.0"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
