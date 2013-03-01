@@ -1,9 +1,16 @@
-Not provided by eviware plugins, should be implemented in maven-soapui-extension-plugin [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4)
+Not provided by SmartBear plugins, should be implemented in maven-soapui-extension-plugin [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4)
+
+["MockAsWar or Deploy as War"](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html) is a feature that let us run the mock services in a servlet container.  
+This can be usefull to
+* provide a mock to a 3rd party
+* use this mock in a integration/qa environment where the real services is not available. The mock is then deploy in a container as a regular application (no need to use/know Soapui)
+* provide the mock services as an executable jar to make the mock easier to run (no soapui installed, no need for a servlet container, only a JRE is needed). TODO show it can be done with [tomcat-maven-plugin](http://tomcat.apache.org/maven-plugin-trunk/executable-war-jar.html)
 
 
 ## Workaround (TODO improve explanation + update pom example)
 
-We use maven-soapui-plugin as dependency as soapui does not declare transitive dependencies
+There is no goal in the plugin but this can be done by using the dependency ant the antrun plugins.  
+NOTE: We use maven-soapui-plugin as dependency as soapui does not declare transitive dependencies
 
 ### Generated directory tree
 ```
