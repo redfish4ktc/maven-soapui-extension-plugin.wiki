@@ -61,6 +61,7 @@ TODO describe
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
 | runnerType     | String  | 4.5.1.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
+| testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips#wiki-test-suite-properties|
 
 
 **Standard parameters**
