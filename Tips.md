@@ -47,6 +47,12 @@ Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewt
     </globalProperties>
 ```
 
+**<a id="test-suite-properties"></a> test suite properties**
+
+Only in maven-soapui-extension plugin and only for the OSS runner  
+TODO: example + link to goal
+
+
 **Configuring properties from external files**
 
 _TO BE CONFIRMED + IMPROVE DOC_  
