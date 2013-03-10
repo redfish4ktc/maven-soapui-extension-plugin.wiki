@@ -85,12 +85,14 @@ Settings.xml configuration example
 
 ### [4.5.1.3](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=10&state=closed) (In progress)
 
+**FEATURE**
+- [#38](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/38) [test goal] add a parameter to override 'testsuite custom properties'
 
 **IMPROVEMENT**
-- #23 [mock goal] add a parameter to choose runner type 
+- [#23](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/23) [mock goal] add a parameter to choose runner type 
 
 **BUG**
-- #34 projectFile default value is always maven-soapui-extension-plugin-soapui-project.xml
+- [#34](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/34) projectFile default value is always maven-soapui-extension-plugin-soapui-project.xml
 
  	 
 ### [4.5.1.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=9&state=closed) (12-December-2012)
