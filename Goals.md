@@ -18,7 +18,7 @@ Please have a look on the [Tips page](Tips#wiki-log-config) as maven-soapui-exte
 
 ## <a id="std-goals"></a>Standard goals
 
-Standard goals are goals that are also available in the SmartBear plugins. See the [soapui documentation](http://www.soapui.org/Test-Automation/maven-2x.html#5-plugin-settings) for more information.  
+Standard goals are goals that are both available in maven-soapui-extension-plugin and in the SmartBear plugins. See the [soapui documentation](http://www.soapui.org/Test-Automation/maven-2x.html#5-plugin-settings) for more information.  
 Here are some additional information (missing from the official documentation or added by the maven-soapui-extension-plugin)
 
 
@@ -72,9 +72,11 @@ TODO describe
 | testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips#wiki-test-suite-properties|
 
 
-**Standard parameters**
+**Standard parameters (available in both oss and pro)**
 
-* coverage : Sets the output to include Coverage HTML reports. Pro only.
+TODO: document default values
+
+
 * domain : Overrides the domain used by any TestRequests run
 * endpoint : Overrides the service endpoint to be invoked by any TestRequests (see this [post in soapui forum for usage example](http://www.soapui.org/forum/viewtopic.php?f=5&t=17530&p=40719#p40688))
 * exportAll : Controls if all test requests should be exported (default only exports errors), (true/false)
@@ -90,13 +92,16 @@ TODO describe
 * testCase : Specifies the name of the TestCase to run
 * testFailIgnore : Ignore failed tests. ie won't fail the build. When using SmartBear implementation, if set to true, the "uggly" exception message is not displayed when errors occurs. See [#2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/2) for more details
 * testSuite : Specifies the name of the TestSuite to run
-* reportFormat : Sets formats for created report. Pro only.
-* reportName :  Sets which report to create. Pro only.
 * saveAfterRun : Saves project file after run
 * settingsFile : Specifies soapUI settings file to use
 * settingsFile.password : Specifies password for encrypted settings file
 * username : Overrides the username used by any TestRequests run
 * wssPasswordType : Specifies WSS password type
+
+
+* coverage : Sets the output to include Coverage HTML reports. Pro only.
+* reportFormat : Sets formats for created report. Pro only.
+* reportName :  Sets which report to create. Pro only.
 
 
 **Pro only features**
@@ -128,28 +133,32 @@ Values from doc seems to be wrong, support uses different version as answer of a
 **TODO: to be confirmed or to be documented**
 
 
-skip: undocumented (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13550)
-Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true.
-These apply to both open source and pro version of the maven plugin.
+skip: undocumented. Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true. These apply to both open source and pro version of the maven plugin.
+TODO: add link to Integration Test + same doc in the mock goal
 
-interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description + create a post in the soapui forum
 
-openReport (PRO): undocumented
+
+interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description + check if available only on PRO
 
 environment (since 4.5 in soapui PRO): undocumented (see http://www.soapui.org/forum/viewtopic.php?f=2&t=14749)
+openReport (PRO): undocumented. Open the junit html report if set to true. Default value: false
+
 
 from code (to be confirmed)
 * runner.setEnableUI(this.interactive);
 * runner.setOpenReport(this.openReport); PRO
-
-TODO: split std parameters according to pro/oss + when running with soapui-maven-extension, should use the right runnerType
 
 
 ### <a id="tool"></a>tool
 
 see http://www.soapui.org/Test-Automation/maven-2x.html#5-3-eviwaresoapuitool-settings
 
+
+
+
 ## <a id="extra-goals"></a>Additional goals
+
+Additional goals are only available in maven-soapui-extension-plugin.
 
 ### <a id="convert-project-goal"></a>convert-project
 This goal converts
