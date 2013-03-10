@@ -1,8 +1,10 @@
 This page provides information about plugin goals (please also have a look on the [[Tips]] page)
 * [Standard goals](#std-goals)
+  * [loadtest](#loadtest)
   * [mock](#mock)
   * [security-test](#security-test)
   * [test](#test)
+  * [tool](#tool)
 * [Additional goals](#extra-goals)
   * [convert-project](#convert-project-goal)
   * [test-verify](#test-verify-goal)
@@ -22,6 +24,10 @@ Here are some additional information (missing from the official documentation or
 
 **TODO**: add missing doc (from SmartBear) about 'properties' parameters. Could be a link to [Tips]
 
+### <a id="loadtest"></a>loadtest
+
+see http://www.soapui.org/Test-Automation/maven-2x.html#5-2-eviwaresoapuiloadtest-settings
+
 ### <a id="mock"></a>mock
 
 <a id="mock-goal-add-param"></a>**Additional parameters**
@@ -29,21 +35,23 @@ Here are some additional information (missing from the official documentation or
 
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
-| runnerType     | String  | 4.5.1.3 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
+| runnerType     | String  | 4.5.1.3 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 
 
 **Standard parameters**
 
-* mockService : Specified the MockService to run
-* noBlock : Turns off blocking when MockRunner has started (TODO explain it better)
-* path : The local path to listen on, overrides the path configured for the MockService
-* port : The local port to listen on, overrides the port configured for the MockService
-* projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml
-* projectPassword : Specifies password for encrypted project file (from tool command line description: Sets project password for decryption if project is encrypted)
-* saveAfterRun : Saves project file after run.
-* settingsFile : Specifies soapUI settings file to use, will contain path to integrated tool to run
-* settingsFilePassword : Specifies password for encrypted soapui settings file
-* skip: undocumented (TODO add link to forum + buggy in SmartBear implem - see [#35](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/35))
+| Name           | Description                              |
+| -------------- | ---------------------------------------- |
+| mockService             | Specified the MockService to run. If not set, run all MockServices.<br>**TODO**: can we specify more than 1 service?separator (,)? |
+| noBlock              | Turns off blocking when MockRunner has started.<br>**TODO **explain it better, why setting it to true is the common way)  |
+| path             | The local path to listen on, overrides the path configured for the MockService |
+| port             | The local port to listen on, overrides the port configured for the MockService |
+| projectFile             | Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml|
+| projectPassword              | Specifies password for encrypted project file (from tool command line description: Sets project password for decryption if project is encrypted) |
+| saveAfterRun              | Saves project file after run.<br>*TODO default* |
+| settingsFile              | Specifies soapUI settings file to use, will contain path to integrated tool to run.<br>*TODO default* |
+| settingsFilePassword              | Specifies password for encrypted soapui settings file |
+| skip             | undocumented, buggy in SmartBear implem - see [#35](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/35), work in extension since 4.5.1.2, also skip with env variable |
 
 
 
@@ -60,7 +68,7 @@ TODO describe
 
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
-| runnerType     | String  | 4.5.1.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner. Default value is: `PRO`. |
+| runnerType     | String  | 4.5.1.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 | testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips#wiki-test-suite-properties|
 
 
@@ -135,6 +143,11 @@ from code (to be confirmed)
 * runner.setOpenReport(this.openReport); PRO
 
 TODO: split std parameters according to pro/oss + when running with soapui-maven-extension, should use the right runnerType
+
+
+### <a id="tool"></a>tool
+
+see http://www.soapui.org/Test-Automation/maven-2x.html#5-3-eviwaresoapuitool-settings
 
 ## <a id="extra-goals"></a>Additional goals
 
