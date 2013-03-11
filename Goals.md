@@ -69,7 +69,7 @@ TODO describe
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
 | runnerType     | String  | 4.5.1.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
-| testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips#wiki-test-suite-properties|
+| testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites. For more information, see the [Tips](Tips#wiki-test-suite-properties) page|
 
 
 **Standard parameters (available in both oss and pro)**
@@ -80,28 +80,26 @@ TODO: document default values
 * domain : Overrides the domain used by any TestRequests run
 * endpoint : Overrides the service endpoint to be invoked by any TestRequests (see this [post in soapui forum for usage example](http://www.soapui.org/forum/viewtopic.php?f=5&t=17530&p=40719#p40688))
 * exportAll : Controls if all test requests should be exported (default only exports errors), (true/false)
-* globalProperties : Sets global properties
+* globalProperties : Sets global properties. For more information, see the [Tips](Tips#wiki-global-properties) page
 * host : Overrides the target host:port to be invoked by any TestRequests (see this [post in soapui forum for usage example](http://www.soapui.org/forum/viewtopic.php?f=5&t=17530&p=40719#p40688))
-* junitReport : Turns on creation of JUnit-reports, (true/false)
+* interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description
+* junitReport : Turns on creation of JUnit-reports, (true/false). Default value: `false`
 * outputFolder : Set which folder results/reports are saved to
 * password : Overrides the password used by any TestRequests run
 * printReport : Controls if a small test report should be printed to the console (true/false)
 * projectFile : Specified the name of the soapUI project file to use, default value is ${pom.artifactId}-soapui-project.xml. To configure several projects, see this [page in the wiki](TestGoalMultipleProjects)
-* project.password : Specifies password for encrypted project
-* projectProperties : Sets project properties
+* projectPassword : Specifies password for encrypted project
+* projectProperties : Sets project properties. For more information, see the [Tips](Tips#wiki-project-properties) page
 * testCase : Specifies the name of the TestCase to run
 * testFailIgnore : Ignore failed tests. ie won't fail the build. When using SmartBear implementation, if set to true, the "uggly" exception message is not displayed when errors occurs. See [#2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/2) for more details
 * testSuite : Specifies the name of the TestSuite to run
 * saveAfterRun : Saves project file after run
 * settingsFile : Specifies soapUI settings file to use
-* settingsFile.password : Specifies password for encrypted settings file
+* settingsFilePassword : Specifies password for encrypted settings file
+* skip: undocumented. Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true. These apply to both open source and pro version of the maven plugin. TODO: add link to Integration Test + same doc in the mock goal
+* soapuiProperties : Sets Java System properties. For more information, see the [Tips](Tips#wiki-soapui-properties) page
 * username : Overrides the username used by any TestRequests run
 * wssPasswordType : Specifies WSS password type
-
-
-* coverage : Sets the output to include Coverage HTML reports. Pro only.
-* reportFormat : Sets formats for created report. Pro only.
-* reportName :  Sets which report to create. Pro only.
 
 
 **Pro only features**
@@ -110,7 +108,15 @@ Only available for:
 * SmartBear: soapui-pro plugin
 * maven-soapui-extension-plugin: set the `runnerType` parameter to `PRO`
 
-from: http://www.soapui.org/Test-Automation/functional-tests.html
+Parameters
+* coverage : Sets the output to include Coverage HTML reports (true/false). Default value: `false`
+* environment (since 4.5 in soapui PRO): undocumented (see http://www.soapui.org/forum/viewtopic.php?f=2&t=14749)
+* openReport: undocumented. Open the junit html report if set to true. Default value: `false`
+* reportFormat : Sets formats for created report.
+* reportName :  Sets which report to create.
+
+
+Details for reports from: http://www.soapui.org/Test-Automation/functional-tests.html
 
 R : Selects which report to generate for the test objects executed, for example if running the entire project, this could specify the name of a test-suite-level report that would be generated for each TestSuite. The report is saved as specified with the -F option to the folder specified with the -f option. (SoapUI Pro only)
 
@@ -130,23 +136,6 @@ Values from doc seems to be wrong, support uses different version as answer of a
 -R"JUnit-Style HTML Report" -F"Single Page (Print)"
 
 
-**TODO: to be confirmed or to be documented**
-
-
-skip: undocumented. Tests are skipped if the skip option is set to true or if the "maven.test.skip" system property is set to true. These apply to both open source and pro version of the maven plugin.
-TODO: add link to Integration Test + same doc in the mock goal
-
-
-
-interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description + check if available only on PRO
-
-environment (since 4.5 in soapui PRO): undocumented (see http://www.soapui.org/forum/viewtopic.php?f=2&t=14749)
-openReport (PRO): undocumented. Open the junit html report if set to true. Default value: false
-
-
-from code (to be confirmed)
-* runner.setEnableUI(this.interactive);
-* runner.setOpenReport(this.openReport); PRO
 
 
 ### <a id="tool"></a>tool
