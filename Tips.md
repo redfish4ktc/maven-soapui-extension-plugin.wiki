@@ -69,7 +69,8 @@ Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewt
 `testSuiteProperties` parameter is only available in maven-soapui-extension plugin since 4.5.1.3.
 Currently, it only works withe the ```OSS``` runner.
 
-This parameter override custom testsuite properties in **all** suites of the project.
+This parameter override custom testsuite properties in **all** suites of the project.  
+If the property does not exist in the suite, it is created
 
 ``` xml
 <testSuiteProperties>
