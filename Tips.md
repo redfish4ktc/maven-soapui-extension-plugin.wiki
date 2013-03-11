@@ -1,21 +1,27 @@
 In this page, you will find undocumented features or information only available in [Soapui forums](http://www.soapui.org/forum/)
 
+* [Properties parameters of the "test" goal](#properties-parameters)
+  * [soapui properties](#soapui-properties)
+  * [global properties](#global-properties)
+  * [project properties](#project-properties)
+  * [testsuite properties](#test-suite-properties)
+  * [Configuring properties from external file](#properties-from-external-file)
+* [Avoid log warnings at startup](#avoid-warnings-startup)
+* [Configuring custom listeners](#config-custom-listeners)
+* [Configuring custom actions](#config-custom-actions)
+* [External libraries](#ext-lib)
+* [Log configuration](#log-config)
 
-###<a id="properties-parameters"></a> properties parameters
 
-**projectProperties**
+<!--
+TODO: use h2 instead of h3
 
-`projectProperties` parameter overrides the values that are already in the project (see [answer of SmartBear support](http://www.soapui.org/forum/viewtopic.php?f=4&t=11280&p=28692&hilit=maven+projectProperties#p28666))
+* [](#)
+-->
 
-Maven plugin configuration
-``` xml
-<projectProperties>
-  <projectProperty>a=valueA</projectProperty>
-  <projectProperty>b=valueB</projectProperty>
-</projectProperties>
-```
+###<a id="properties-parameters"></a> Properties parameters of the "test" goal
 
-**soapuiProperties**
+**<a id="soapui-properties"></a> soapuiProperties**
 
 `soapuiProperties` parameter sets [System properties](http://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) used to configure Soapui (see some examples bellow in this page).
 
@@ -34,7 +40,7 @@ Maven plugin configuration
 ```
 
 
-**globalProperties**
+**<a id="global-properties"></a> globalProperties**
 
 `globalProperties` specifies global properties as it can be done in SoapUI GUI (Preferences - Global Properties). These properties can also be set in the settings file (see this [forum post](http://www.soapui.org/forum/viewtopic.php?f=2&t=16886#p39875)) and are overriden by the globalProperties parameter.
 
@@ -47,13 +53,36 @@ Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewt
     </globalProperties>
 ```
 
-**<a id="test-suite-properties"></a> test suite properties**
+**<a id="project-properties"></a> projectProperties**
 
-Only in maven-soapui-extension plugin and only for the OSS runner  
-TODO: example + link to goal
+`projectProperties` parameter overrides the values that are already in the project (see [answer of SmartBear support](http://www.soapui.org/forum/viewtopic.php?f=4&t=11280&p=28692&hilit=maven+projectProperties#p28666))
+
+``` xml
+<projectProperties>
+  <projectProperty>a=valueA</projectProperty>
+  <projectProperty>b=valueB</projectProperty>
+</projectProperties>
+```
+
+**<a id="test-suite-properties"></a> testSuiteProperties**
+
+`testSuiteProperties` parameter is only available in maven-soapui-extension plugin since 4.5.1.3.
+Currently, it only works withe the ```OSS``` runner.
+
+This parameter override custom testsuite properties in **all** suites of the project.
+
+``` xml
+<testSuiteProperties>
+  <properties>
+    <property>property1=value1</property>
+    <property>property2=value2</property>
+  </properties>
+</testSuiteProperties>
+```
 
 
-**Configuring properties from external files**
+
+**<a id="properties-from-external-file"></a>Configuring properties from external file**
 
 _TO BE CONFIRMED + IMPROVE DOC_  
 
@@ -80,6 +109,8 @@ It seems to be possible to configured test suite for a given suite name by provi
 
 --> confirmed by this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-38-test-goal-suite-properties/src/it/test_goal_testsuite_properties/one-suite-systemProperties-soapui-pro-4.5.1/pom.xml#L42). Work with both SmartBear and maven-soapui-extension implementations (TODO update link to master when feature branch will be merged)
 
+
+
 ###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
 
 If no additional configuration is done, soapui complains about 2 missing folders: ext (for external libraries) and scripts (for externals groovy scripts)
@@ -104,7 +135,7 @@ Alternatively, create the folders elsewhere (optionaly with another name) and ad
   </soapuiProperties>
 ```
 
-### Configuring custom listeners
+###<a id="config-custom-listeners"></a> Configuring custom listeners
 Solution found in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33088#p23337)
 
 Configure the path to your listeners directory with
@@ -119,7 +150,7 @@ Configure the path to your listeners directory with
 Also add your listener jar dependency to soapui external libraries folder or as dependency of the plugin. See this [soapui forum thread](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33061#p23394)
 
 
-### Configuring custom actions
+###<a id="config-custom-actions"></a> Configuring custom actions
 
 Configure the path to your actions directory with
 
@@ -133,11 +164,10 @@ Configure the path to your actions directory with
 Also add your action jar dependency to the soapui external libraries folder or as dependency of the plugin.
 
 
-### External libraries
+###<a id="ext-lib"></a> External libraries
 
 Even if it is possible to configure a path to let soapui use external jars (see the [previous tip](#wiki-avoid-warnings-startup), don't use them, add maven dependencies to plugin declaration instead.
 This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-full-example to know how to add mysql jdbc driver) but the documentation does not instead on it.
-
 
 
 ### <a id="log-config"></a>Log configuration
