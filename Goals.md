@@ -40,6 +40,9 @@ see http://www.soapui.org/Test-Automation/maven-2x.html#5-2-eviwaresoapuiloadtes
 
 **Standard parameters**
 
+TODO: update content using http://www.soapui.org/Test-Automation/mock-services.html
+TODO: missing "properties" parameters (also add links to the Tips page) 
+
 | Name           | Description                              |
 | -------------- | ---------------------------------------- |
 | mockService             | Specified the MockService to run. If not set, run all MockServices.<br>**TODO**: can we specify more than 1 service?separator (,)? |
@@ -56,9 +59,9 @@ see http://www.soapui.org/Test-Automation/maven-2x.html#5-2-eviwaresoapuiloadtes
 
 
 ### <a id="security-test"></a>security-test
-undocumented for 4.0.x and 4.5.x (see http://www.soapui.org/forum/viewtopic.php?f=13&t=13549&p=33109)
+undocumented for 4.0.x and 4.5.x
 
-TODO describe
+TODO describe (see http://www.soapui.org/Test-Automation/security-tests.html)
 
 
 ### <a id="test"></a>test
