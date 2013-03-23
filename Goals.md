@@ -71,6 +71,7 @@ TODO describe (see http://www.soapui.org/Test-Automation/security-tests.html)
 
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
+| junitHtmlReport| Boolean | 4.5.1.4 | PRO only + only releavant when the junitReport parameter is set to true.<br> In SmartBear implementation, additional xml and html reports are always generated. If this parameter is set `false`, then the 2 reports are not generated. This is particulary useful with Continuous Integration server (see [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45)).<br>Default value is: `true`. |
 | runnerType     | String  | 4.5.1.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 | testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites. For more information, see the [Tips](Tips#wiki-test-suite-properties) page|
 
@@ -86,7 +87,7 @@ TODO: document default values
 * globalProperties : Sets global properties. For more information, see the [Tips](Tips#wiki-global-properties) page
 * host : Overrides the target host:port to be invoked by any TestRequests (see this [post in soapui forum for usage example](http://www.soapui.org/forum/viewtopic.php?f=5&t=17530&p=40719#p40688))
 * interactive: undocumented (to be confirm by looking on the plugin.xml file). TODO description
-* junitReport : Turns on creation of JUnit-reports, (true/false). Default value: `false`
+* junitReport : Turns on creation of JUnit-reports, (true/false). TODO: with pro, additional reports. Default value: `false`
 * outputFolder : Set which folder results/reports are saved to
 * password : Overrides the password used by any TestRequests run
 * printReport : Controls if a small test report should be printed to the console (true/false)
