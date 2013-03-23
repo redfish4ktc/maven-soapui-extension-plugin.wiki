@@ -83,6 +83,20 @@ Settings.xml configuration example
 
 ##<a id="changelog"></a>Changelog
 
+### [4.5.1.4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=11&state=closed) (IN PROGRESS)
+
+**FEATURE**
+<!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
+
+**IMPROVEMENT**
+<!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
+
+**BUG**
+<!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
+
+**TASK**
+- [#46](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/46) Create a custom SoapUIProTestCaseRunner
+
 ### [4.5.1.3](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=10&state=closed) (11-March-2013)
 
 **FEATURE**
