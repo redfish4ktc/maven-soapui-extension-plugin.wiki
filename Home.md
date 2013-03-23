@@ -83,10 +83,25 @@ Settings.xml configuration example
 
 ##<a id="changelog"></a>Changelog
 
+<!-- 
+**FEATURE**
+- [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
+
+**IMPROVEMENT**
+- [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
+
+**BUG**
+- [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
+
+**TASK**
+- [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
+ -->
+
+
 ### [4.5.1.4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=11&state=closed) (IN PROGRESS)
 
 **FEATURE**
-<!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
+- [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45) [test goal] add a "junitHtmlReport" parameter (pro runner)
 
 **IMPROVEMENT**
 <!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
