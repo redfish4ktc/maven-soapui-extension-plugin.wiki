@@ -66,8 +66,14 @@ Maven plugin configuration (see [Soapui forum](http://www.soapui.org/forum/viewt
 
 **<a id="test-suite-properties"></a> testSuiteProperties**
 
-`testSuiteProperties` parameter is only available in maven-soapui-extension plugin since 4.5.1.3.
-Currently, it only works withe the ```OSS``` runner.
+`testSuiteProperties` parameter is only available in maven-soapui-extension (ie not in SmartBear implementations).
+
+Implementation status:
+
+| Runner Type    | Since   |
+| -------------- | ------- |
+| OSS            | 4.5.1.3 |
+| PRO            | 4.5.1.4 |
 
 This parameter override custom testsuite properties in **all** suites of the project.  
 If the property does not exist in the suite, it is created
