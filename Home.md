@@ -124,6 +124,9 @@ Settings.xml configuration example
 **FEATURE**
 - [#39](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/39) [test goal] support overriding 'testsuite custom properties' with the PRO runner
 - [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45) [test goal] add a "junitHtmlReport" parameter (pro runner)
+- [#58](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/58) [test goal] add a way to configure the implementation of the report collector (OSS runner)
+- [#59](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/59) [test goal] add a way to configure the implementation of the report collector (PRO runner)
+
 
 **IMPROVEMENT**
 <!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
