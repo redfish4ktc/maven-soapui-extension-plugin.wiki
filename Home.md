@@ -5,11 +5,13 @@
 maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear maven-soapui-pro-plugin/maven-soapui-plugin](http://soapui.org/Test-Automation/maven-2x.html).
 
 * [Usage](#usage)
-  * [Basic configuration](#basic-configuration)
-  * [Detailled configuration](#detailled-configuration)
 * [Maven configuration](#maven-configuration)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
+
+<!--
+  * [Basic configuration](#basic-configuration)
+  * [Detailled configuration](#detailled-configuration)
   * [4.5.1.4](#4514-in-progress)
   * [4.5.1.3](#4513-11-march-2013)
   * [4.5.1.2](#4512-12-december-2012)
@@ -20,7 +22,6 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
   * [4.0.0.1](#4001-30-may-2012)
   * [4.0.0.0](#4000-21-may-2012)
 
-<!--
   * [](#)
 * [](#)
   * [](#)
