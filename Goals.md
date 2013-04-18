@@ -76,6 +76,12 @@ TODO describe (see http://www.soapui.org/Test-Automation/security-tests.html)
 | testSuiteProperties | - | 4.5.1.3 | Override/create properties in all test suites. For more information, see the [Tips](Tips#wiki-test-suite-properties) page|
 
 
+<a id="test-goal-add-feature"></a>**Additional features**
+
+* Configure the generated [Junit reports](Tips#wiki-config-junit-reports)
+
+
+
 **Standard parameters (available in both oss and pro)**
 
 TODO: document default values
@@ -106,7 +112,7 @@ TODO: document default values
 * wssPasswordType : Specifies WSS password type
 
 
-**Pro only features**
+**Pro only parameters**
 
 Only available for:
 * SmartBear: soapui-pro plugin
