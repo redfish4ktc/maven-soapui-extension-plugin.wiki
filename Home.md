@@ -4,6 +4,27 @@
 
 maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear maven-soapui-pro-plugin/maven-soapui-plugin](http://soapui.org/Test-Automation/maven-2x.html).
 
+* [Usage](#usage)
+  * [Basic configuration](#basic-configuration)
+  * [Detailled configuration](#detailled-configuration)
+* [Maven configuration](#maven-configuration)
+  * [Snapshot access](#snapshot-access)
+* [Changelog](#changelog)
+  * [4.5.1.4](#4514-in-progress)
+  * [4.5.1.3](#4513-11-march-2013)
+  * [4.5.1.2](#4512-12-december-2012)
+  * [4.5.1.1](#4511-28-november-2012)
+  * [4.5.1.0](#4510-13-october-2012)
+  * [4.5.0.0](##4500-12-october-2012)
+  * [4.0.0.2](#4002-14-september-2012)
+  * [4.0.0.1](#4001-30-may-2012)
+  * [4.0.0.0](#4000-21-may-2012)
+
+<!--
+  * [](#)
+* [](#)
+  * [](#)
+-->
 
 ##<a id="usage"></a>Usage
 
@@ -101,6 +122,7 @@ Settings.xml configuration example
 ### [4.5.1.4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=11&state=closed) (IN PROGRESS)
 
 **FEATURE**
+- [#39](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/39) [test goal] support overriding 'testsuite custom properties' with the PRO runner
 - [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45) [test goal] add a "junitHtmlReport" parameter (pro runner)
 
 **IMPROVEMENT**
