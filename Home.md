@@ -6,6 +6,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 * [Maven configuration](#maven-configuration)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
+* [Development](#development)
 
 <!--
   * [Basic configuration](#basic-configuration)
@@ -205,6 +206,6 @@ Settings.xml configuration example
 - [#7](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7) add missing dependencies to maven-soapui-plugin 4.0.0
 
 
-## Development
+##<a id="development"></a>Development
 
 See the [Development](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Development)
