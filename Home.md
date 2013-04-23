@@ -126,15 +126,12 @@ Settings.xml configuration example
 - [#58](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/58) [test goal] add a way to configure the implementation of the report collector (OSS runner)
 - [#59](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/59) [test goal] add a way to configure the implementation of the report collector (PRO runner)
 
-
-**IMPROVEMENT**
-<!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
-
 **BUG**
-<!-- - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/) -->
+- [#62](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/62) soapui maven plugin 4.5.1: missing guava dependency
 
 **TASK**
 - [#46](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/46) Create a custom SoapUIProTestCaseRunner
+
 
 ### [4.5.1.3](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=10&state=closed) (11-March-2013)
 
