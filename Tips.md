@@ -1,5 +1,6 @@
 In this page, you will find undocumented features or information only available in [Soapui forums](http://www.soapui.org/forum/)
 
+* [Using the PRO plugin](#using-pro)
 * [Properties parameters of the "test" goal](#properties-parameters)
   * [soapui properties](#soapui-properties)
   * [global properties](#global-properties)
@@ -19,6 +20,14 @@ TODO: use h2 instead of h3
 
 * [](#)
 -->
+
+###<a id="using-pro"></a>Using the PRO plugin
+
+No license is needed to run SmartBear pro plugin or maven-soapui-extension-plugin goals with PRO runner type as the [SmartBear support state on the forum](http://www.soapui.org/forum/viewtopic.php?f=2&t=13922).
+
+So enjoy the pro features when running the maven plugin :-)
+
+
 
 ###<a id="properties-parameters"></a> Properties parameters of the "test" goal
 
