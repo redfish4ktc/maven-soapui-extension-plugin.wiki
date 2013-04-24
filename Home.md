@@ -48,7 +48,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.5.1.3</version>
+        <version>4.5.1.4</version>
         ...
       </plugin>
       ...
@@ -119,7 +119,7 @@ Settings.xml configuration example
  -->
 
 
-### [4.5.1.4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=11&state=closed) (IN PROGRESS)
+### [4.5.1.4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=11&state=closed) (24-April-2013)
 
 **FEATURE**
 - [#39](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/39) [test goal] support overriding 'testsuite custom properties' with the PRO runner
