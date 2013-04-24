@@ -23,7 +23,9 @@ TODO: use h2 instead of h3
 
 ###<a id="using-pro"></a>Using the PRO plugin
 
-No license is needed to run SmartBear pro plugin or maven-soapui-extension-plugin goals with PRO runner type as the [SmartBear support state on the forum](http://www.soapui.org/forum/viewtopic.php?f=2&t=13922).
+No license is needed to run the SmartBear pro plugin or the maven-soapui-extension-plugin goals (with PRO runner type) as the [SmartBear support states](http://www.soapui.org/forum/viewtopic.php?f=2&t=13922) at least twice [in the Soapui forums](http://www.soapui.org/forum/viewtopic.php?f=2&t=8669).
+
+http://www.soapui.org/forum/viewtopic.php?f=2&t=8669
 
 So enjoy the pro features when running the maven plugin :-)
 
