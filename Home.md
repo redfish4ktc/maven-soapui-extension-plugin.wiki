@@ -4,13 +4,13 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 
 * [Usage](#usage)
 * [Maven configuration](#maven-configuration)
+  * [Basic configuration](#basic-configuration)
+  * [Detailled configuration](#detailled-configuration)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
 * [Development](#development)
 
 <!--
-  * [Basic configuration](#basic-configuration)
-  * [Detailled configuration](#detailled-configuration)
   * [4.5.1.5](#4515-in-progress)
   * [4.0.1.0](#4010-30-july-2013)
   * [4.5.1.4](#4514-24-april-2013)
@@ -30,7 +30,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 
 ##<a id="usage"></a>Usage
 
-### Basic configuration
+###<a id="basic-configuration"></a>Basic configuration
 
 In your pom replace
 ``` xml
@@ -56,7 +56,7 @@ with
       ...
 ```
 
-### Detailled configuration
+### <a id="detailled-configuration"></a>Detailled configuration
 
 For more information about plugin configuration, see
 * the [Goals page](wiki/Goals)
