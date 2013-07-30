@@ -11,7 +11,9 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 <!--
   * [Basic configuration](#basic-configuration)
   * [Detailled configuration](#detailled-configuration)
-  * [4.5.1.4](#4514-in-progress)
+  * [4.5.1.5](#4515-in-progress)
+  * [4.0.1.0](#4010-30-july-2013)
+  * [4.5.1.4](#4514-24-april-2013)
   * [4.5.1.3](#4513-11-march-2013)
   * [4.5.1.2](#4512-12-december-2012)
   * [4.5.1.1](#4511-28-november-2012)
@@ -117,6 +119,16 @@ Settings.xml configuration example
 **TASK**
 - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
  -->
+
+### [4.5.1.5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=13&page=1&state=closed) (in-progress)
+
+### [4.0.1.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=2&page=1&state=closed) (30-July-2013)
+
+This a the first release based on soapui 4.0.1. See [the page dedicated to 4.0.1.x versions](Releases-4.0.1.x) for more information.
+
+**BUG**
+- [#9](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/9) workaround for "com.eviware.soapui.SoapUICore"'s signer information with maven-soapui-pro-plugin 4.0.1
+- [#17](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/17) add missing dependencies to maven-soapui-plugin 4.0.1
 
 
 ### [4.5.1.4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=11&state=closed) (24-April-2013)
