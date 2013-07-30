@@ -59,8 +59,8 @@ with
 ### Detailled configuration
 
 For more information about plugin configuration, see
-* the [Goals page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Goals)
-* the [Tips page](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Tips)
+* the [Goals page](wiki/Goals)
+* the [Tips page](wiki/Tips)
 
 
 
@@ -124,7 +124,7 @@ Settings.xml configuration example
 
 ### [4.0.1.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=2&page=1&state=closed) (30-July-2013)
 
-This a the first release based on soapui 4.0.1. See [the page dedicated to 4.0.1.x versions](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Releases-4.0.1.x) for more information.
+This a the first release based on soapui 4.0.1. See [the page dedicated to 4.0.1.x versions](wiki/Releases-4.0.1.x) for more information.
 
 **BUG**
 - [#9](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/9) workaround for "com.eviware.soapui.SoapUICore"'s signer information with maven-soapui-pro-plugin 4.0.1
