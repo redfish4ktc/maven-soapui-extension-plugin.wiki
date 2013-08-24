@@ -7,10 +7,13 @@
 
 ## <a id="tasks_upgrade_soapui_version"></a>Tasks to do when upgrading soapui version
 
-* check if extra dependencies are still needed
-* check if the standard implementation of TestMojo and the plugin.xml file have changed. If so, update the corresponding file
-* add integration tests for the new version (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_skip_option for instance). This usually shows that the eviware plugin needs a fix and let us identify behaviour modifications when upgrading.
 * check what is the minimum java version supported by soapui (for example, soapui 3.6.1 needs java 5+, soapui 4.0.0 needs java 6+)
+* check if extra dependencies are still needed (should not be needed anymore starting from soapui 4.5.2)
+* check if the SmartBear implementation of Mojos have changed. If so, update the corresponding class
+* migrate the plugin.xml file:
+  * take the file from the soapui pro plugin
+  * add all customization previously done (they are marked as comments in our file)
+* check version of dependencies that are declared in our plugin with regular maven coordinates (see pom.xml for more details about why we need to do this). Update them if they have changed in SmartBear implementation
 
 ## <a id="deploy_configuration"></a>Deploy configuration
 
