@@ -14,6 +14,10 @@
   * take the file from the soapui pro plugin
   * add all customization previously done (they are marked as comments in our file)
 * check version of dependencies that are declared in our plugin with regular maven coordinates (see pom.xml for more details about why we need to do this). Update them if they have changed in SmartBear implementation
+* "fix dependencies" integration tests
+  * skip test of the previous version
+  * add test for the new version (SmartBear pro plugin only)
+
 
 ## <a id="deploy_configuration"></a>Deploy configuration
 
