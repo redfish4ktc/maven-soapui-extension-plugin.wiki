@@ -122,6 +122,16 @@ Settings.xml configuration example
 
 ### [4.5.1.5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=13&page=1&state=closed) (in-progress)
 
+This is the last version that supports SoapUI 4.5.1. Next version will use SoapUI 4.6.1.
+
+**BUG**
+- [#76](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/76) Plugin version not correctly displayed on Ubuntu when using openjdk 
+- [#67](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/67) Plugin dependencies can't be resolved, when Eviware repository is cached/mirrored with Artifactory
+
+**TASK**
+- [#66](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/66) Remove or skip integration tests using old versions of the smartbear plugin
+- [#75](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/75) 4.5.2+ support: ban some dependencies 
+
 ### [4.0.1.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=2&page=1&state=closed) (30-July-2013)
 
 This a the first release based on soapui 4.0.1. See [the page dedicated to 4.0.1.x versions](wiki/Releases-4.0.1.x) for more information.
