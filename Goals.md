@@ -7,6 +7,7 @@ This page provides information about plugin goals (please also have a look on th
   * [tool](#tool)
 * [Additional goals](#extra-goals)
   * [convert-project](#convert-project-goal)
+  * [mock-as-war](#mock-as-war-goal)
   * [test-verify](#test-verify-goal)
 
 
@@ -189,6 +190,24 @@ In maven-soapui-extension-plugin, this goal has been used to create composite pr
 See also this [example](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/convert-project_goal/standard-to-composite/pom.xml)
 
 Note: if the conversion type is the same of the orginal project, the project is simply copied
+
+
+### <a id="mock-as-war-goal"></a>mock-as-war
+
+Documentation in progress.
+
+Usage: see the [dedicated page](MockAsWarGoal)  
+Since: 4.5.1.5
+
+Current limitation: only works with maven 3.0.x
+
+**Parameters**
+
+| Name                 | Since   | Type    | Description          |
+| -------------------- | ------- | ------- | -------------------- |
+| explodedWarDirectory |  -      | File    | Required (todo: add a default value). Path to the directory where the exploded war is generated. |
+| projectFile          |  -      | File    | Default to `${project.artifactId}-soapui-project.xml`. |
+| warFile              |  -      | File    | Path to the directory where the war file.If not set, no war file is generated. |
 
 
 ### <a id="test-verify-goal"></a>test-verify
