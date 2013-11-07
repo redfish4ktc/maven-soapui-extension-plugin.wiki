@@ -1,15 +1,45 @@
-Not provided by SmartBear plugins, should be implemented in maven-soapui-extension-plugin [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4)
+The ```mock-as-war``` goal does not exist in SmartBear plugins. It is available in maven-soapui-extension-plugin starting from version 4.5.1.5 (see [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4))
 
-["MockAsWar or Deploy as War"](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html) is a feature that let us run the mock services in a servlet container.  
+**IMPORTANT NOTE:** this goal is currently in beta. Thanks for trying it and providing feedbacks.
+New features and improvements are [already planned](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?labels=goal%3A%3Amock-as-war&milestone=&page=1&state=open).
+
+## Usage
+
+["Mock As War or Deploy as War"](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html) is a feature that let us run the mock services in a servlet container.  
 This can be usefull to
 * provide a mock to a 3rd party
 * use this mock in a integration/qa environment where the real services is not available. The mock is then deploy in a container as a regular application (no need to use/know Soapui)
 * provide the mock services as an executable jar to make the mock easier to run (no soapui installed, no need for a servlet container, only a JRE is needed). TODO show it can be done with [tomcat-maven-plugin](http://tomcat.apache.org/maven-plugin-trunk/executable-war-jar.html)
 
 
-## Workaround (TODO improve explanation + update pom example)
+## Undocumented features or known bug
 
-There is no goal in the plugin but this can be done by using the dependency ant the antrun plugins.  
+control the number of request/response stored by the mock
+see http://www.soapui.org/forum/viewtopic.php?t=5936
+
+adding additional resources in the war: see http://forum.soapui.org/viewtopic.php?f=2&t=2048
+
+missing xsd in the generated war, absolute/relative paths to xsd
+* seems to provide a fix by configuring mockservices in soapui: http://forum.soapui.org/viewtopic.php?f=2&t=8346
+* http://forum.soapui.org/viewtopic.php?f=13&t=20657#p46533 (lot of links to other posts)
+
+rest projects
+* bug in mockaswarservlet (oss), see http://www.soapui.org/forum/viewtopic.php?f=2&t=15313&p=36664
+* dynamic url parameters: code modification provided by a user in the soapui forum, see http://forum.soapui.org/viewtopic.php?f=5&t=20809&p=47910 (same as previous post)
+* other improvement: http://forum.soapui.org/viewtopic.php?f=1&t=21467
+
+
+
+## Goal details
+
+See the [goal page](Goals#wiki-mock-as-war-goal)
+
+
+## Workaround for the SmartBear plugins
+
+**TODO** improve explanation + update pom example
+
+There is no goal in the plugins but generation of the war can be done by using the dependency ant the antrun plugins.  
 NOTE: We use maven-soapui-plugin as dependency as soapui does not declare transitive dependencies
 
 ### Generated directory tree
@@ -30,7 +60,7 @@ target
 
 ### Implementation
 
-To show it in a real project, see this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-4-add-mockaswar-goal/src/it/mock-as-war_goal/soapui-4.5.1-workaround/pom.xml) (parent pom is [here](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-4-add-mockaswar-goal/src/it/mock-as-war_goal/common-soapui-workaround.xml).  
+To see it in a real project, see this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-4-add-mockaswar-goal/src/it/mock-as-war_goal/soapui-4.5.1-workaround/pom.xml) (parent pom is [here](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-4-add-mockaswar-goal/src/it/mock-as-war_goal/common-soapui-workaround.xml).  
 Content:
 * export the "mock as war"
 * deploy the war in a jetty embedded instance (run with maven)
@@ -68,22 +98,6 @@ Content:
 
   <build>
     <plugins>
-      <!-- TODO path log.root option to mockaswar main class (but above config still needed because of the groovy.log bug) -->
-      <!-- because of soapui bug -->
-      <plugin>
-        <artifactId>maven-clean-plugin</artifactId>
-        <configuration>
-          <filesets>
-            <fileset>
-              <directory>${project.basedir}</directory>
-              <includes>
-                <include>*.log</include>
-              </includes>
-              <followSymlinks>false</followSymlinks>
-            </fileset>
-          </filesets>
-        </configuration>
-      </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-dependency-plugin</artifactId>
@@ -188,12 +202,3 @@ Content:
   </build>
 </project>
 ```
-
-
-**undocumented feature**
-
-control the number of request/response stored by the mock
-see http://www.soapui.org/forum/viewtopic.php?t=5936
-
-bug in mockaswarservlet (oss)
-http://www.soapui.org/forum/viewtopic.php?f=2&t=15313&p=36664
