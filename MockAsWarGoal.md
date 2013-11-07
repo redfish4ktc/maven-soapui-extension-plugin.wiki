@@ -12,7 +12,7 @@ This can be usefull to
 * provide the mock services as an executable jar to make the mock easier to run (no soapui installed, no need for a servlet container, only a JRE is needed). TODO show it can be done with [tomcat-maven-plugin](http://tomcat.apache.org/maven-plugin-trunk/executable-war-jar.html)
 
 
-## Undocumented features or known bug
+## Undocumented features and known bugs
 
 control the number of request/response stored by the mock
 see http://www.soapui.org/forum/viewtopic.php?t=5936
@@ -77,7 +77,7 @@ Content:
   <packaging>pom</packaging>
   
   <properties>
-    <soapui.version>4.0.1</soapui.version>
+    <soapui.version>4.5.1</soapui.version>
   
     <soapui.output.dir>${project.basedir}/target/soapui</soapui.output.dir>
     <soapui.home.fake>${soapui.output.dir}/home/bin</soapui.home.fake>
