@@ -194,6 +194,9 @@ Note: if the conversion type is the same of the orginal project, the project is 
 
 ### <a id="mock-as-war-goal"></a>mock-as-war
 
+**IMPORTANT NOTE:** this goal is currently in beta. Thanks for trying it and providing feedbacks.
+New features and improvements are [already planned](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?labels=goal%3A%3Amock-as-war&milestone=&page=1&state=open).
+
 Documentation in progress.
 
 Usage: see the [dedicated page](MockAsWarGoal)  
