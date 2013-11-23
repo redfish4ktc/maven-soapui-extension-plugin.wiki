@@ -11,7 +11,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 * [Development](#development)
 
 <!--
-  * [4.5.1.5](#4515-in-progress)
+  * [4.5.1.5](#4515-23-november-2013)
   * [4.0.1.0](#4010-30-july-2013)
   * [4.5.1.4](#4514-24-april-2013)
   * [4.5.1.3](#4513-11-march-2013)
@@ -50,7 +50,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.5.1.4</version>
+        <version>4.5.1.5</version>
         ...
       </plugin>
       ...
