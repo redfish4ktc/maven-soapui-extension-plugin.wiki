@@ -120,9 +120,14 @@ Settings.xml configuration example
 - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
  -->
 
-### [4.5.1.5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=13&page=1&state=closed) (in-progress)
+### [4.5.1.5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=13&page=1&state=closed) (23-November-2013)
 
-This is the last version that supports SoapUI 4.5.1. Next version will use SoapUI 4.6.1.
+This release contains a major feature: the new [`mock-as-war`](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/MockAsWarGoal) goal. It is currently in beta. Thanks for trying it and providing feedbacks.
+
+This is also the last release with new features for the SoapUI 4.5.1 support. Next version will use SoapUI 4.6.1.
+
+**FEATURE**
+- [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4) Add a mock-as-war goal
 
 **BUG**
 - [#76](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/76) Plugin version not correctly displayed on Ubuntu when using openjdk 
