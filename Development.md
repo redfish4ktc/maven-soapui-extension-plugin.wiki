@@ -15,7 +15,7 @@
 * check specific dependencies declared in our plugin
   * extra dependencies: still needed?
   * version of dependencies that are declared in our plugin with regular maven coordinates (see pom.xml for more details about why we need to do this). Update them if they have changed in SmartBear implementation
-
+* tests: skip integration test that check fixing dependencies in the old version
 
 
 ## <a id="deploy_configuration"></a>Deploy configuration
