@@ -8,14 +8,17 @@
 ## <a id="tasks_upgrade_soapui_version"></a>Tasks to do when upgrading soapui version
 
 * check what is the minimum java version supported by soapui (for example, soapui 3.6.1 needs java 5+, soapui 4.0.0 needs java 6+)
-* migrate the plugin.xml file:
-  * take the file from the soapui pro plugin
-  * add all customization previously done (they are marked as comments in our file)
 * check if the SmartBear implementation of Mojos have changed. If so, update the corresponding class in our plugin accordingly
 * check specific dependencies declared in our plugin
   * extra dependencies: still needed?
   * version of dependencies that are declared in our plugin with regular maven coordinates (see pom.xml for more details about why we need to do this). Update them if they have changed in SmartBear implementation
 * tests: skip integration test that check fixing dependencies in the old version
+* files taken from the soapui distribution. Check if the following files have been modified and act accordingly (see in the src/main/resources directory)
+  * META-INF/maven/plugin.xml:
+    * take the file from the soapui pro plugin
+    * add all customization previously done (they are marked as comments in our file)
+  * com/eviware/soapui/resources/conf/soapui-log4j.xml
+  * com/eviware/soapui/resources/mockaswar/web.xml
 
 
 ## <a id="deploy_configuration"></a>Deploy configuration
