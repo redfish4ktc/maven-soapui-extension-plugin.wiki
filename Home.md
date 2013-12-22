@@ -1,6 +1,7 @@
 # maven-soapui-extension-plugin
 
-maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear maven-soapui-pro-plugin/maven-soapui-plugin](http://soapui.org/Test-Automation/maven-2x.html).
+maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soapui-pro-maven-plugin/soapui-maven-plugin](http://soapui.org/Test-Automation/maven-2x.html).
+
 
 * [Usage](#usage)
 * [Maven configuration](#maven-configuration)
@@ -11,6 +12,8 @@ maven-soapui-extension-plugin adds new features and bug fixes to the [SmartBear 
 * [Development](#development)
 
 <!--
+  * [4.6.3.0](#4630-in-progress)
+  * [4.6.2.0](#4620-in-progress)
   * [4.6.1.0](#4610-in-progress)
   * [4.5.1.5](#4515-23-november-2013)
   * [4.0.1.0](#4010-30-july-2013)
@@ -37,9 +40,9 @@ In your pom replace
 ``` xml
     <plugins>
       <plugin>
-        <groupId>eviware</groupId>
-        <artifactId>maven-soapui-pro-plugin/maven-soapui-plugin</artifactId>
-        <version>4.5.1</version>
+        <groupId>com.smartbear.soapui</groupId>
+        <artifactId>soapui-pro-maven-plugin/soapui-maven-plugin</artifactId>
+        <version>4.6.3</version>
         ...
       </plugin>
       ...
@@ -56,6 +59,8 @@ with
       </plugin>
       ...
 ```
+
+**Note**: for versions prior to 4.5.2, SmartBear plugin maven coordinates are eviware:maven-soapui-pro-plugin/maven-soapui-plugin
 
 ### <a id="detailled-configuration"></a>Detailled configuration
 
