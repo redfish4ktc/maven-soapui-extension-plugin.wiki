@@ -126,6 +126,14 @@ Settings.xml configuration example
 
 First version that supports SoapUI 4.6.1.0.
 
+**BUG**
+- [#87](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/87) [mock-as-war goal] generation fails in soapui 4.6.1
+
+**TASK**
+- [#74](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/74) Add support for 4.6.1 version
+- [#97](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/94) Upgrade to redfish4ktc-maven-oss-parent 6
+
+
 ### [4.5.1.5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=13&page=1&state=closed) (23-November-2013)
 
 This release contains a major feature: the new [`mock-as-war`](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/MockAsWarGoal) goal. It is currently in beta. Thanks for trying it and providing feedbacks.
@@ -136,8 +144,8 @@ This is also the last release with new features for the SoapUI 4.5.1 support. Ne
 - [#4](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/4) Add a mock-as-war goal
 
 **BUG**
-- [#76](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/76) Plugin version not correctly displayed on Ubuntu when using openjdk 
 - [#67](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/67) Plugin dependencies can't be resolved, when Eviware repository is cached/mirrored with Artifactory
+- [#76](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/76) Plugin version not correctly displayed on Ubuntu when using openjdk 
 
 **TASK**
 - [#66](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/66) Remove or skip integration tests using old versions of the smartbear plugin
