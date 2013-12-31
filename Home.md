@@ -12,6 +12,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
 * [Development](#development)
 
 <!--
+  * [4.6.3.1](#4631-in-progress)
   * [4.6.3.0](#4630-in-progress)
   * [4.6.2.0](#4620-in-progress)
   * [4.6.1.0](#4610-22-december-2013)
@@ -125,6 +126,19 @@ Settings.xml configuration example
 **TASK**
 - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
  -->
+
+
+### [4.6.3.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=20&page=1&state=closed) (in-progress)
+
+Mainly improvements for the ```mock-as-war``` goal
+
+**TASK**
+- [#99](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/99) [mock-as-war goal] Create custom SoapUIMockAsWarGenerator for OSS
+
+
+### [4.6.3.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=22&page=1&state=closed) (in-progress)
+
+First version that supports SoapUI 4.6.3.0.
 
 
 ### [4.6.2.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=21&page=1&state=closed) (in-progress)
