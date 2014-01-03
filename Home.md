@@ -145,6 +145,12 @@ First version that supports SoapUI 4.6.3.0.
 
 First version that supports SoapUI 4.6.2.0.
 
+**BUG**
+- [#95](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/95) [mock-as-war goal] generation fails in soapui 4.6.2 for PRO runner
+
+**TASK**
+- [#93](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/93) Add support for 4.6.2 version
+
 
 ### [4.6.1.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=19&page=1&state=closed) (22-December-2013)
 
