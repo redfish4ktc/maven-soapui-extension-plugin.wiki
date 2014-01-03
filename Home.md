@@ -140,6 +140,9 @@ Mainly improvements for the ```mock-as-war``` goal
 
 First version that supports SoapUI 4.6.3.0.
 
+**TASK**
+- [#96](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/96) Add support for 4.6.3 version
+
 
 ### [4.6.2.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=21&page=1&state=closed) (in-progress)
 
