@@ -210,6 +210,7 @@ Current limitation: only works with maven 3.0.x
 | -------------------- | ------- | ------- | -------------------- |
 | explodedWarDirectory |  -      | File    | Required (todo: add a default value). Path to the directory where the exploded war is generated. |
 | projectFile          |  -      | File    | Default to `${project.artifactId}-soapui-project.xml`. |
+| runnerType           | String  | 4.6.3.1 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 | warFile              |  -      | File    | Path to the directory where the war file.If not set, no war file is generated. |
 
 
