@@ -55,7 +55,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.6.1.0</version>
+        <version>4.6.3.0</version>
         ...
       </plugin>
       ...
@@ -132,11 +132,14 @@ Settings.xml configuration example
 
 Mainly improvements for the ```mock-as-war``` goal
 
+**FEATURE**
+- [#77](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/77) [mock-as-war goal] add a runnerType parameter to choose the OSS generator
+
 **TASK**
 - [#99](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/99) [mock-as-war goal] Create custom SoapUIMockAsWarGenerator for OSS
 
 
-### [4.6.3.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=22&page=1&state=closed) (in-progress)
+### [4.6.3.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=22&page=1&state=closed) (03-January-2014)
 
 First version that supports SoapUI 4.6.3.0.
 
@@ -144,7 +147,7 @@ First version that supports SoapUI 4.6.3.0.
 - [#96](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/96) Add support for 4.6.3 version
 
 
-### [4.6.2.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=21&page=1&state=closed) (in-progress)
+### [4.6.2.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=21&page=1&state=closed) (03-January-2014)
 
 First version that supports SoapUI 4.6.2.0.
 
