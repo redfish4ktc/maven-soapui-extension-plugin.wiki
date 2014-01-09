@@ -185,8 +185,10 @@ Also add your action jar dependency to the soapui external libraries folder or a
 
 ###<a id="ext-lib"></a> External libraries
 
-Even if it is possible to configure a path to let soapui use external jars (see the [previous tip](#wiki-avoid-warnings-startup), don't use them, add maven dependencies to plugin declaration instead.
-This is documented (see http://www.soapui.org/Test-Automation/maven-2x.html#6-full-example to know how to add mysql jdbc driver) but the documentation does not instead on it.
+Even if it is possible to configure a path to let soapui use external jars (see the [previous tip](#wiki-avoid-warnings-startup)), there is a better way.
+
+You should add maven dependencies to the plugin declaration instead. That way, you let maven manage dependencies resolution and avoid extra tasks to copy dependencies in the ext directory.
+The SmartBear documentation provide an example which shows how to [add the mysql jdbc driver](http://www.soapui.org/Test-Automation/maven-2x.html#6-full-example).
 
 
 ### <a id="log-config"></a>Log configuration
