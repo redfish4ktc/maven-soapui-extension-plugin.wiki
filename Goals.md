@@ -272,10 +272,15 @@ Notes:
 * in the previous example, you can replace the scan node by whatever name
 * be carrefull with composite projects, only include the root directory of the project and no xml files, otherwise the plugin will try to run the sub xml files as regular SoapUI project and then will fail to load them 
 
+
+
 ### <a id="test-verify-goal"></a>test-verify
-This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
+This goal checks if previous call of the ```test``` or ```test-multi``` goal has detected SoapUI failures. If so, it fails the build.  
 This goal has no parameters.  
 Since: 4.0.0.2
+
+**Important note**: it only detects failures if you run the test goals with this plugin. This means that failures are not detected when running the ```test``` goal of the SmartBear plugins
+
 
 **Use cases**
 
