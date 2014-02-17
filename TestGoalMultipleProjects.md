@@ -1,6 +1,6 @@
 # How to run multiple projects with the test goals
 
-**TODO documentatino to be improved**
+**TODO documentation to be improved**
 
 
 ## With SmartBear plugin implementation
@@ -14,8 +14,11 @@ In both cases, you need to set the `testFailIgnore` parameter to true to be sure
 
 ## With maven-soapui-extension
 
-Use multiple executions and set the `testFailIgnore` parameter to true.  
-Also configure the `test-verify` goal provided by the maven-soapui-extension-plugin. This let you run all projects and fail the build if one project failed.
+Use 
+* multiple executions of the `test` goal
+* run the `test-multi` goal and configure the all the projects you want to test
+
+In all cases, set the `testFailIgnore` parameter to true and also configure the `test-verify` goal provided by the maven-soapui-extension-plugin. This let you run all projects and fail the build if one project failed.
 
 For instance, see this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test-verify_goal/sucessfull_and_failing_projects/pom.xml)
 
