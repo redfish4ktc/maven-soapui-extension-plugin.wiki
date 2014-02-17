@@ -8,6 +8,7 @@ This page provides information about plugin goals (please also have a look on th
 * [Additional goals](#extra-goals)
   * [convert-project](#convert-project-goal)
   * [mock-as-war](#mock-as-war-goal)
+  * [test-multi](#test-multi-goal)
   * [test-verify](#test-verify-goal)
 
 
@@ -214,6 +215,62 @@ Current limitation: only works with maven 3.0.x
 | runnerType           |  4.6.3.1 | String  | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 | warFile              |  -       | File    | Path to the directory where the war file.If not set, no war file is generated. |
 
+
+
+### <a id="test-multi-goal"></a>test-multi
+
+**IMPORTANT NOTE:** this goal is currently in beta. Thanks for trying it and providing feedbacks.
+New features and improvements are [already planned](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?labels=goal%3A%3Atest-multi&milestone=&page=1&state=open).
+
+Documentation in progress.
+
+Usage: see the [dedicated page](TestGoalMultipleProjects)  
+Since: 4.6.3.1
+
+This goal let you run tests of several projects. It has almost the same parameters than the `test` goal.
+To see live examples, see the [integration tests of this plugin](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/d4d37c268b0165e2c1c7956c70827d2a31ba6a25/src/it/test-multi_goal)
+
+
+
+**Ignored parameters**
+
+| Name                 | Since    | Rationale          |
+| -------------------- | -------- | ------------------ |
+| projectFile          |  -       | The purpose of this goal is to run several SoapUI projects and this parameter let only set one project, so it is ignored (you can configure it, the goal will run without any error) |
+
+**Specific parameters**
+
+| Name                 | Since    | Type    | Description          |
+| -------------------- | -------- | ------- | -------------------- |
+| projectFiles         |  -       | -       | SoapUI project files to run (support both regular and composite projects). See below.<br>Default to `empty`. |
+
+
+To configure the SoapUI projects you want to run, you declare a set of directories you want to scan and for each directory, what projects you want to include and/or exclude
+
+```xml
+<projectFiles>
+  <scan>
+    <baseDirectory>/soapui/project/service1</baseDirectory>
+    <includes>
+      <include>**/*.xml</include>
+    </includes>
+    <excludes>
+      <exclude>**/*fail-*-soapui-project.xml</exclude>
+      <exclude>**/composite-projects/**</exclude>
+    </excludes>
+  </scan>
+  <scan>
+    <baseDirectory>/soapui/project/service2</baseDirectory>
+    <includes>
+      <!-- here we only include composite projects -->
+      <include>**/composite-*-soapui-project</include>
+    </includes>
+  </scan>
+</projectFiles>
+```
+Notes:
+* in the previous example, you can replace the scan node by whatever name
+* be carrefull with composite projects, only include the root directory of the project and no xml files, otherwise the plugin will try to run the sub xml files as regular SoapUI project and then will fail to load them 
 
 ### <a id="test-verify-goal"></a>test-verify
 This goal checks if previous call of the "test" goal has detected soapui failures. If so, it fails the build.  
