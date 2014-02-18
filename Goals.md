@@ -240,9 +240,10 @@ To see live examples, see the [integration tests of this plugin](https://github.
 
 **Specific parameters**
 
-| Name                 | Since    | Type    | Description          |
-| -------------------- | -------- | ------- | -------------------- |
-| projectFiles         |  -       | -       | SoapUI project files to run (support both regular and composite projects). See below.<br>Default to `empty`. |
+| Name                       | Since    | Type    | Description          |
+| -------------------------- | -------- | ------- | -------------------- |
+| projectFiles               |  -       | -       | SoapUI project files to run (support both regular and composite projects). See below.<br>Default to `empty`. |
+| useOutputFolderPerProject  |  -       | boolean | If set to `true`, the actual output folder for each project is set to a subdirectory of the configured `ouputFolder` (the subdirectory is based on the project name). <br>Default to `false`. |
 
 
 To configure the SoapUI projects you want to run, you declare a set of directories you want to scan and for each directory, what projects you want to include and/or exclude
