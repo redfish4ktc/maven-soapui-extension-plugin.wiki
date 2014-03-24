@@ -16,7 +16,7 @@ In both cases, you need to set the `testFailIgnore` parameter to true to be sure
 
 Use 
 * multiple executions of the `test` goal
-* run the `test-multi` goal and configure the all the projects you want to test
+* run the [`test-multi` goal#test-multi) and configure the all the projects you want to test
 
 In all cases, set the `testFailIgnore` parameter to true and also configure the `test-verify` goal provided by the maven-soapui-extension-plugin. This let you run all projects and fail the build if one project failed.
 
