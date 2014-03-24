@@ -203,7 +203,7 @@ Documentation in progress.
 Usage: see the [dedicated page](MockAsWarGoal)  
 Since: 4.5.1.5
 
-Current limitation: only works with maven 3.0.x
+Current limitation: only works with maven 3.0.x  (see [improvement #70](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/70))
 
 **Parameters**
 
@@ -230,7 +230,7 @@ Since: 4.6.3.1
 This goal let you run tests of several projects. It has almost the same parameters than the `test` goal.
 To see live examples, see the [integration tests of this plugin](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/d4d37c268b0165e2c1c7956c70827d2a31ba6a25/src/it/test-multi_goal)
 
-
+Current limitation: does not work with maven 2.2.1 (see [improvement #108](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/108))
 
 **Ignored parameters**
 
