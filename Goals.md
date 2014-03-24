@@ -1,15 +1,15 @@
 This page provides information about plugin goals (please also have a look on the [[Tips]] page)
-* [Standard goals](#std-goals)
+* [Standard goals](#standard-goals)
   * [loadtest](#loadtest)
   * [mock](#mock)
   * [security-test](#security-test)
   * [test](#test)
   * [tool](#tool)
-* [Additional goals](#extra-goals)
-  * [convert-project](#convert-project-goal)
-  * [mock-as-war](#mock-as-war-goal)
-  * [test-multi](#test-multi-goal)
-  * [test-verify](#test-verify-goal)
+* [Additional goals](#additional-goals)
+  * [convert-project](#convert-project)
+  * [mock-as-war](#mock-as-war)
+  * [test-multi](#test-multi)
+  * [test-verify](#test-verify)
 
 
 **Note on soapui logs**  
