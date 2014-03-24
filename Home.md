@@ -130,10 +130,17 @@ Settings.xml configuration example
 
 ### [4.6.3.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=20&page=1&state=closed) (in-progress)
 
-Mainly improvements for the ```mock-as-war``` goal
+New `test-multi` goal and improvements for the `mock-as-war` goal
 
 **FEATURE**
 - [#77](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/77) [mock-as-war goal] add a runnerType parameter to choose the OSS generator
+- [#88](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/88) Add a test-multi goal: test multiple soapui projects easily 
+
+
+**IMPROVEMENT**
+- [#78](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/78) [mock-as-war goal] add a 'enableWebUI' parameter
+- [#104](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/104) [test-multi goal] add a parameter to have distinct output directory for each project execution
+
 
 **TASK**
 - [#99](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/99) [mock-as-war goal] Create custom SoapUIMockAsWarGenerator for OSS
