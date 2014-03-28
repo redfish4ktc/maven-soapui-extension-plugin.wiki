@@ -12,7 +12,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
 * [Development](#development)
 
 <!--
-  * [4.6.3.1](#4631-in-progress)
+  * [4.6.3.1](#4631-27-march-2014)
   * [4.6.3.0](#4630-in-progress)
   * [4.6.2.0](#4620-in-progress)
   * [4.6.1.0](#4610-22-december-2013)
@@ -55,7 +55,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.6.3.0</version>
+        <version>4.6.3.1</version>
         ...
       </plugin>
       ...
@@ -128,7 +128,7 @@ Settings.xml configuration example
  -->
 
 
-### [4.6.3.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=20&page=1&state=closed) (in-progress)
+### [4.6.3.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=20&page=1&state=closed) (27-March-2014)
 
 New `test-multi` goal and improvements for the `mock-as-war` goal
 
