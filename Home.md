@@ -7,7 +7,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
   * [Basic configuration](#basic-configuration)
   * [Detailled configuration](#detailled-configuration)
 * [Maven configuration](#maven-configuration)
-  * [SoapUI repository access](#snapshot-access)
+  * [SoapUI repository access](#soapui-repository-access)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
   * [4.6.3.1](#4631-27-march-2014)
@@ -74,10 +74,11 @@ For more information about plugin configuration, see
 ## Maven configuration
 
 ### SoapUI repository access
-maven-soapui-extension-plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on soapui jars (that are not in Central).  
-So you must be able to access dependencies from soapui repository.
+maven-soapui-extension-plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on SoapUI jars (that are not in Central). So you must be able to access dependencies from the SoapUI repository.
 
-This means you need to add the soapui repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
+This means you need to add the soapui repository (or a proxy of it via your repository manager) to your plugin repository settings the same way it is required to use the SmartBear plugin implementation
+
+See the official SoapUI maven plugins documentation about the [repository configuration](http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration).
 
 
 ### Snapshot access
