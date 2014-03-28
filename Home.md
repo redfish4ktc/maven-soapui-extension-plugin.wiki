@@ -4,17 +4,15 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
 
 
 * [Usage](#usage)
-* [Maven configuration](#maven-configuration)
   * [Basic configuration](#basic-configuration)
   * [Detailled configuration](#detailled-configuration)
+* [Maven configuration](#maven-configuration)
+  * [SoapUI repository access](#snapshot-access)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
-* [Development](#development)
-
-<!--
   * [4.6.3.1](#4631-27-march-2014)
-  * [4.6.3.0](#4630-in-progress)
-  * [4.6.2.0](#4620-in-progress)
+  * [4.6.3.0](#4630-03-january-2014)
+  * [4.6.2.0](#4620-03-january-2014)
   * [4.6.1.0](#4610-22-december-2013)
   * [4.5.1.5](#4515-23-november-2013)
   * [4.0.1.0](#4010-30-july-2013)
@@ -23,19 +21,21 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
   * [4.5.1.2](#4512-12-december-2012)
   * [4.5.1.1](#4511-28-november-2012)
   * [4.5.1.0](#4510-13-october-2012)
-  * [4.5.0.0](##4500-12-october-2012)
+  * [4.5.0.0](#4500-12-october-2012)
   * [4.0.0.2](#4002-14-september-2012)
   * [4.0.0.1](#4001-30-may-2012)
   * [4.0.0.0](#4000-21-may-2012)
+* [Development](#development)
 
+<!--
   * [](#)
 * [](#)
   * [](#)
 -->
 
-##<a id="usage"></a>Usage
+## Usage
 
-###<a id="basic-configuration"></a>Basic configuration
+### Basic configuration
 
 In your pom replace
 ``` xml
@@ -63,7 +63,7 @@ with
 
 **Note**: for versions prior to 4.5.2, SmartBear plugin maven coordinates are eviware:maven-soapui-pro-plugin/maven-soapui-plugin
 
-### <a id="detailled-configuration"></a>Detailled configuration
+### Detailled configuration
 
 For more information about plugin configuration, see
 * the [Goals page](wiki/Goals)
@@ -71,16 +71,16 @@ For more information about plugin configuration, see
 
 
 
-##<a id="maven-configuration"></a>Maven configuration
+## Maven configuration
 
-**Important note**  
+### SoapUI repository access
 maven-soapui-extension-plugin is deployed to Maven Central Repository thanks to [Sonatype OSS Repository Hosting Service](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) but depends on soapui jars (that are not in Central).  
 So you must be able to access dependencies from soapui repository.
 
 This means you need to add the soapui repository (or a proxy of it via your repository manager) to your plugin repository settings (see http://www.soapui.org/Test-Automation/maven-2x.html#1-basic-configuration)
 
 
-<a id="snapshot-access"></a>**Snapshot access**
+### Snapshot access
 
 If you want to use development version of maven-soapui-extension-plugin (why? see [Maven documentation](http://maven.apache.org/guides/development/guide-testing-development-plugins.html)), you need to declare the `sonatype snapshot repository` as plugin repository.  
 You can also browse https://oss.sonatype.org/content/repositories/snapshots/com/github/redfish4ktc/ and download plugins manually
@@ -111,7 +111,7 @@ Settings.xml configuration example
 ```
 
 
-##<a id="changelog"></a>Changelog
+## Changelog
 
 <!-- 
 **FEATURE**
@@ -290,6 +290,6 @@ This a the first release based on soapui 4.0.1. See [the page dedicated to 4.0.1
 - [#7](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7) add missing dependencies to maven-soapui-plugin 4.0.0
 
 
-##<a id="development"></a>Development
+## Development
 
 See the [Development](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/Development)
