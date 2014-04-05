@@ -133,7 +133,11 @@ Settings.xml configuration example
 
 First version that supports SoapUI 4.6.4.0.
 
+**BUG**
+- [#85](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85) Issue with fetching dependencies
+
 **TASK**
+- [#106](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/106) Add support for SoapUI 4.6.4
 - [#111](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/111) Upgrade commons-lang to 3.3.1
 
 
