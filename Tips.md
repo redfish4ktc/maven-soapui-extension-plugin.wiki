@@ -6,7 +6,7 @@ In this page, you will find undocumented features or information only available 
   * [global properties](#global-properties)
   * [project properties](#project-properties)
   * [testsuite properties](#test-suite-properties)
-  * [Configuring properties from external file](#properties-from-external-file)
+  * [Configuring properties from external file](#configuring-properties-from-external-file)
 * [Avoid log warnings at startup](#avoid-warnings-startup)
 * [Configuring custom listeners](#config-custom-listeners)
 * [Configuring custom actions](#config-custom-actions)
@@ -101,11 +101,11 @@ If the property does not exist in the suite, it is created
 
 
 
-**<a id="properties-from-external-file"></a>Configuring properties from external file**
+#### Configuring properties from external file
 
-_TO BE CONFIRMED + IMPROVE DOC_  
+**TODO**: IMPROVE DOC (provide example directly instead of just providing a link to SoapUI forums)
 
-This should be possible to configure properties from external file for
+It is possible to configure properties from external file for
 * project
 * testsuite
 * testcase
@@ -114,20 +114,33 @@ This should be possible to configure properties from external file for
 Source: Soapui documentation about [setting properties from the command-line](http://www.soapui.org/Scripting-Properties/working-with-properties.html#2-setting-properties-from-the-command-line)
 
 
-_**Example for global properties**_  
-This should be possible to provide a file to define global properties (see [my post about this](http://www.soapui.org/forum/viewtopic.php?f=5&t=13091&p=39950#p39950))
+_**Global properties**_  
+
+See example in the SoapUI forums
+* March 2012: http://forum.soapui.org/viewtopic.php?f=5&t=13091
 
 
-_**Example for project**_  
-A user ask a question about this in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=17522)
+_**Project properties**_  
 
+See example in the SoapUI forums
+* April 2014: http://forum.soapui.org/viewtopic.php?f=2&t=23795
+* February 2013: http://forum.soapui.org/viewtopic.php?f=5&t=17522
 
-_**Example for test suite**_  
-Currently, no parameter exists. Someone request for this in the [Soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=16921).  
-It seems to be possible to configured test suite for a given suite name by providing an external file through the `soapui.properties.<TestSuiteName>` system properties ie using the globalProperites parameter (see Soapui documentation about [setting properties from the command-line](http://www.soapui.org/Scripting-Properties/working-with-properties.html#2-setting-properties-from-the-command-line))
+_**Testsuite properties**_  
 
---> confirmed by this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/feature-38-test-goal-suite-properties/src/it/test_goal_testsuite_properties/one-suite-systemProperties-soapui-pro-4.5.1/pom.xml#L42). Work with both SmartBear and maven-soapui-extension implementations (TODO update link to master when feature branch will be merged)
+It is possible to configure test suite properties for a given suite name by providing an external file through the `soapui.properties.<TestSuiteName>` system properties ie using the soapuiProperties parameter
 
+This is confirmed by this [integration test](https://github.com/redfish4ktc/maven-soapui-extension-plugin/blob/master/src/it/test_goal/testsuite_properties/one-suite-systemProperties-soapui-extension-oss/pom.xml#L43). It works with both SmartBear and maven-soapui-extension implementations (TODO update link to master when feature branch will be merged)
+
+Example: setting properties of the testsuite `TestSuite2`
+```xml
+              <soapuiProperties>
+                <property>
+                  <name>soapui.properties.TestSuite2</name>
+                  <value>${basedir}/testsuite2.properties</value>
+                </property>
+              </soapuiProperties>
+```
 
 
 ###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
