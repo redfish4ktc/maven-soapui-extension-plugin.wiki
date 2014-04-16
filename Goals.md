@@ -37,6 +37,8 @@ see http://www.soapui.org/Test-Automation/maven-2x.html#5-2-eviwaresoapuiloadtes
 
 | Name           | Type    | Since   | Description                              |
 | -------------- | ------- | ------- | ---------------------------------------- |
+| coverageReport | boolean | 4.6.4.1 | Pro Only feature. Turns on creation of Html coverage reports. Default value: `false` |
+| outputFolder   | String  | 4.6.4.1 | Pro Only feature. Set which folder coverage reports are saved to. |
 | runnerType     | String  | 4.5.1.3 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 
 
