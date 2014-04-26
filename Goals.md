@@ -41,11 +41,19 @@ see http://www.soapui.org/Test-Automation/maven-2x.html#5-2-eviwaresoapuiloadtes
 | outputFolder   | String  | 4.6.4.1 | Pro Only feature. Set which folder coverage reports are saved to. |
 | runnerType     | String  | 4.5.1.3 | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 
+**IMPORTANT NOTE ON COVERAGE**
+
+Due to the way the mock runner works, the coverage feature is currently only accurate when runnng with the `noBlock` parameter set to `false`. Otherwise, the mock runner processing ends, the coverage report generation is performed, but the mock is still available as the Jetty server is still running.
+So then, if you run tests against the mock, no additional coverage information is stored nor other coverage report generation is performed.
+
+See [#119](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/119) to follow the improvement status.
 
 #### Mock standard parameters
 
-TODO: update content using http://www.soapui.org/Test-Automation/mock-services.html
-TODO: missing "properties" parameters (also add links to the Tips page) 
+TODO:
+* update content using http://www.soapui.org/Test-Automation/mock-services.html
+* add missing "properties" parameters (also add links to the Tips page) 
+
 
 | Name           | Description                              |
 | -------------- | ---------------------------------------- |
