@@ -10,6 +10,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
   * [SoapUI repository access](#soapui-repository-access)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
+  * [4.6.4.1](#4641-in-progress)
   * [4.6.4.0](#4640-06-april-2014)
   * [4.6.3.1](#4631-27-march-2014)
   * [4.6.3.0](#4630-03-january-2014)
@@ -128,6 +129,18 @@ Settings.xml configuration example
 **TASK**
 - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
  -->
+
+
+### [4.6.4.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=14&page=1&state=closed) (In Progress)
+
+**FEATURE**
+- [#50](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/50) [mock goal] add a parameter to generate Coverage HTML reports (PRO runner)
+- [#51](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/51) [mock goal] add a parameter to configure where Coverage HTML reports are generated (PRO runner)
+
+**TASK**
+- [#91](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/91) Consider using assertj instead of fest-assert
+- [#118](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/118) Remove extra null checks in mojo implementation
+
 
 ### [4.6.4.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=23&page=1&state=closed) (06-April-2014)
 
