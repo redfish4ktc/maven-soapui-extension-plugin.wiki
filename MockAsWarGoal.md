@@ -16,7 +16,7 @@ This can be usefull to
 
 See the [goal page](Goals#mock-as-war) for more details about the available parameters
 
-### Example 1: generate a war from the command line
+### Example 1: generate a war from direct command line invokation
 
 In this case, the war generation is not bound to a build phase and is performed with specific command line
 
