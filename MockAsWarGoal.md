@@ -16,8 +16,11 @@ This can be usefull to
 
 See the [goal page](Goals#mock-as-war) for more details about the available parameters
 
-Example
+### Example 1: generate a war from the command line
 
+In this case, the war generation is not bound to a build phase and is performed with specific command line
+
+Pom configuration
 ```xml
 <plugin>
   <groupId>com.github.redfish4ktc.soapui</groupId>
@@ -28,9 +31,54 @@ Example
     <explodedWarDirectory>${project.build.directory}/soapui/warFolder</explodedWarDirectory>
     <warFile>${project.build.directory}/soapui/warFile.war</warFile>
   </configuration>
- </plugin>
+</plugin>
 ```
 
+Then run   
+`mvn com.github.redfish4ktc.soapui:maven-soapui-extension-plugin:4.6.4.0:mock-as-war`
+
+
+### Example 2: generate 2 wars during a maven build phase
+
+In this case, the war generation is bound to a build phase and is performed when running the regular build
+
+Pom configuration
+```xml
+<plugin>
+  <groupId>com.github.redfish4ktc.soapui</groupId>
+  <artifactId>maven-soapui-extension-plugin</artifactId>
+  <version>4.6.4.0</version>
+  <executions>
+    <execution>
+      <id>mock-as-war-project-1</id>
+      <phase>generate-resources</phase>
+      <configuration>
+        <projectFile>${project.basedir}/src/soapui/my-soapui-project-1.xml</projectFile>
+        <explodedWarDirectory>${project.build.directory}/soapui/warFolder1</explodedWarDirectory>
+        <warFile>${project.build.directory}/soapui/warFile1.war</warFile>
+      </configuration>
+      <goals>
+        <goal>mock-as-war</goal>
+      </goals>
+    </execution>
+    <execution>
+      <id>mock-as-war-project-2</id>
+      <phase>generate-resources</phase>
+      <configuration>
+        <projectFile>${project.basedir}/src/soapui/my-soapui-project-2.xml</projectFile>
+        <explodedWarDirectory>${project.build.directory}/soapui/warFolder2</explodedWarDirectory>
+        <warFile>${project.build.directory}/soapui/warFile2.war</warFile>
+      </configuration>
+      <goals>
+        <goal>mock-as-war</goal>
+      </goals>
+    </execution>  
+  </executions>
+</plugin>
+```
+
+Then run   
+`mvn clean generate-resources`
 
 ## Undocumented features and known bugs
 
