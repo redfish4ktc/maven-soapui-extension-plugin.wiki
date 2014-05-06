@@ -25,8 +25,8 @@ Example
   <version>4.6.4.0</version>
   <configuration>
     <projectFile>${project.basedir}/src/soapui/my-soapui-project.xml</projectFile>
-    <explodedWarDirectory>${project.basedir}/target/soapui/warFolder</explodedWarDirectory>
-    <warFile>${project.basedir}/target/soapui/warFile.war</warFile>
+    <explodedWarDirectory>${project.build.directory}/soapui/warFolder</explodedWarDirectory>
+    <warFile>${project.build.directory}/soapui/warFile.war</warFile>
   </configuration>
  </plugin>
 ```
