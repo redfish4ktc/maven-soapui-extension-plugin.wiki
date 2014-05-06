@@ -15,7 +15,9 @@ This page provides information about plugin goals (please also have a look on th
 **Note on soapui logs**  
 Please have a look on the [Tips page](Tips#wiki-log-config) as maven-soapui-extension-plugin fix some soapui logs bugs
 
-
+**Important note**  
+By default, SoapUI goals are not bound to any lifecycle phase, so configure appropriate executions if you want to have these goals executed as part of the maven build.   
+See the [maven plugin configuration guide](http://maven.apache.org/guides/mini/guide-configuring-plugins.html#Configuring_Build_Plugins) for general information.
 
 
 ## Standard goals
