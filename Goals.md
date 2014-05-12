@@ -227,7 +227,7 @@ Since: 4.5.1.5
 | Name                 | Since    | Type    | Description          |
 | -------------------- | -------- | ------- | -------------------- |
 | enableWebUI          |  4.6.3.1 | String  | If `true`, enable a Web UI to let you see the details of the mock service activity. See the [SoapUI Mock As War documentation](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html) for more information.<br>Default value is: `false`. |
-| explodedWarDirectory |  -       | File    | Required (todo: add a default value). Path to the directory where the exploded war is generated. |
+| explodedWarDirectory |  -       | File    | Required (todo: add a default value). Path to the directory where the exploded war is generated.<br>Default value is: `${project.build.directory}/soapui/mock-as-war/explodedWar` (since 4.6.4.1).|
 | projectFile          |  -       | File    | Default to `${project.artifactId}-soapui-project.xml`. |
 | runnerType           |  4.6.3.1 | String  | The type of runner. `OSS` for the open source runner, `PRO` for the soapui-pro runner.<br>Default value is: `PRO`. |
 | warFile              |  -       | File    | Path to the directory where the war file.If not set, no war file is generated. |
