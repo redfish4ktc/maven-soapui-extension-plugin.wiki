@@ -137,7 +137,15 @@ Settings.xml configuration example
 - [#50](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/50) [mock goal] add a parameter to generate Coverage HTML reports (PRO runner)
 - [#51](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/51) [mock goal] add a parameter to configure where Coverage HTML reports are generated (PRO runner)
 
+**IMPROVEMENT**
+- [#123](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/123) [mock-as-war goal] add default value for the explodedWarDirectory parameter
+
+**BUG**
+<!-- do not forget to add a ref to #69 and thanks the pr author-->
+- [#122](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/122) [mock-as-war goal] NullPointerException when explodedWarDirectory or warFile is not set
+
 **TASK**
+- [#47](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/47) Create custom SoapUIMockServiceRunner for OSS and PRO
 - [#91](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/91) Consider using assertj instead of fest-assert
 - [#118](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/118) Remove extra null checks in mojo implementation
 
