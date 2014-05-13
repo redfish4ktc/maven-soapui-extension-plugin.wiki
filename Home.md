@@ -133,6 +133,8 @@ Settings.xml configuration example
 
 ### [4.6.4.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=14&page=1&state=closed) (In Progress)
 
+Various fixes and improvements. This is the first time a release contains external contribution thanks to [thchittenden](https://github.com/thchittenden)
+
 **FEATURE**
 - [#50](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/50) [mock goal] add a parameter to generate Coverage HTML reports (PRO runner)
 - [#51](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/51) [mock goal] add a parameter to configure where Coverage HTML reports are generated (PRO runner)
@@ -141,7 +143,7 @@ Settings.xml configuration example
 - [#123](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/123) [mock-as-war goal] add default value for the explodedWarDirectory parameter
 
 **BUG**
-<!-- do not forget to add a ref to #69 and thanks the pr author-->
+- [#68](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/68) "groovy.log" appender created once for every execution. This fix is based on contribution of [thchittenden](https://github.com/thchittenden), see [#69](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/69)
 - [#122](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/122) [mock-as-war goal] NullPointerException when explodedWarDirectory or warFile is not set
 
 **TASK**
