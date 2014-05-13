@@ -11,7 +11,7 @@ In this page, you will find undocumented features or information only available 
 * [Configuring custom listeners](#config-custom-listeners)
 * [Configuring custom actions](#config-custom-actions)
 * [External libraries](#ext-lib)
-* [Log configuration](#log-config)
+* [Log configuration](#log-configuration)
 * [Configuring Junit Reports](#config-junit-reports)
 
 
@@ -204,14 +204,14 @@ You should add maven dependencies to the plugin declaration instead. That way, y
 The SmartBear documentation provide an example which shows how to [add the mysql jdbc driver](http://www.soapui.org/Test-Automation/maven-2x.html#6-full-example).
 
 
-### <a id="log-config"></a>Log configuration
+### Log configuration
 
 Soapui uses log4j 1.x to produce logs.
 
 #### Using the default configuration
 
 Soapui ships a default log4j configuration which produces by default several files in the project base directory and it is also possible to configure the log destination directory.   
-**Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
+**Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs from at least 3.6.1 to 4.6.4.1 (this is fixed in 5.0.0) but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
 
 **Default log directory**
 
@@ -223,6 +223,7 @@ Logs are generated in ```${project.build.directory}/soapui/logs/``` for the foll
   * 'convert-project' since 4.5.1.1 (see [#25](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/25))
   * 'mock' since 4.5.1.2 (see [#19](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/19))
   * 'test' since 4.0.0.1 (see [#5](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/5))
+  * 'test-multi' since 4.6.3.1 (inherited from the 'test' goal)
   * 'test-verify' only produces maven logs
 
 For other goals, logs are generated in the same directory as the Smartbear implementation does.
@@ -236,7 +237,7 @@ Do the following (the trailing / character is a mandatory in the log output dire
 <plugin>
   <groupId>com.github.redfish4ktc.soapui</groupId>
   <artifactId>maven-soapui-extension-plugin</artifactId>
-  <version>4.5.1.2</version>
+  <version>4.6.4.0</version>
   <configuration>
     <soapuiProperties>
       <property>
@@ -279,6 +280,8 @@ In this case, configure the maven-clean-plugin to clean those logs file
 
 You can also override the default log configuration by providing a 'soapui-log4j.xml' file in the project base directory. This works both with smartbear plugins (open source and pro) and maven-soapui-extension-plugin.
 See an integration test for instance [this one with maven-soapui-pro 4.5.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_log_configuration/custom_log4j_file/soapui-pro-4.5.1)
+
+**TODO** explain how to provide a log4j configuration file that is not stored in the basedir by setting the right java system property `soapui.log4j.config` (see [soapui surefire config](https://github.com/SmartBear/soapui/blob/41542c897f44a84543f97dcc3de4f3595c359d65/soapui/pom.xml#L89))
 
 
 ### <a id="config-junit-reports"></a>Configuring Junit Reports
