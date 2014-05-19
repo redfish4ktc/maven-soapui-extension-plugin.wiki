@@ -57,7 +57,7 @@ with
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.6.4.0</version>
+        <version>4.6.4.1</version>
         ...
       </plugin>
       ...
