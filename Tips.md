@@ -211,7 +211,7 @@ Soapui uses log4j 1.x to produce logs.
 #### Using the default configuration
 
 Soapui ships a default log4j configuration which produces by default several files in the project base directory and it is also possible to configure the log destination directory.   
-**Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs from at least 3.6.1 to 4.6.4.1 (this is fixed in 5.0.0) but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
+**Warnings**: the smartbear soapui plugin (both open source and pro versions) does not honor this configuration for groovy logs from at least 3.6.1 to 4.6.4 (this is fixed in 5.0.0) but the maven-soapui-extension-plugin does (see [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6)).
 
 **Default log directory**
 
