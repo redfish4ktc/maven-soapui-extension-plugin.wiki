@@ -21,6 +21,9 @@ TODO: use h2 instead of h3
 * [](#)
 -->
 
+**NOTE:** in the following, except when mentionned, tips apply to both SmartBear implementations and maven-soapui-extension-plugin
+
+
 ###<a id="using-pro"></a>Using the PRO plugin
 
 No license is needed to run the SmartBear pro plugin or the maven-soapui-extension-plugin goals (with PRO runner type) as the [SmartBear support states](http://www.soapui.org/forum/viewtopic.php?f=2&t=13922) at least twice [in the Soapui forums](http://www.soapui.org/forum/viewtopic.php?f=2&t=8669).
@@ -134,12 +137,12 @@ This is confirmed by this [integration test](https://github.com/redfish4ktc/mave
 
 Example: setting properties of the testsuite `TestSuite2`
 ```xml
-              <soapuiProperties>
-                <property>
-                  <name>soapui.properties.TestSuite2</name>
-                  <value>${basedir}/testsuite2.properties</value>
-                </property>
-              </soapuiProperties>
+  <soapuiProperties>
+    <property>
+      <name>soapui.properties.TestSuite2</name>
+      <value>${basedir}/testsuite2.properties</value>
+    </property>
+  </soapuiProperties>
 ```
 
 
@@ -234,19 +237,12 @@ To configure the log destination directory, you have to set the "soapui.logroot"
 Do the following (the trailing / character is a mandatory in the log output directory path)
 
 ```xml
-<plugin>
-  <groupId>com.github.redfish4ktc.soapui</groupId>
-  <artifactId>maven-soapui-extension-plugin</artifactId>
-  <version>4.6.4.0</version>
-  <configuration>
     <soapuiProperties>
       <property>
         <name>soapui.logroot</name>
         <value>${project.build.directory}/soapui/my_custon_logs/</value>
       </property>
     </soapuiProperties>
-  </configuration>
-</plugin>
 ```
 
 **Cleaning log generated in project base directory**
