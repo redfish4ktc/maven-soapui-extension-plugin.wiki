@@ -1,6 +1,6 @@
 In this page, you will find undocumented features or information only available in [Soapui forums](http://www.soapui.org/forum/)
 
-* [Using the PRO plugin](#using-pro)
+* [Using the PRO plugin](#using-the-pro-plugin)
 * [Properties parameters of the "test" goal](#properties-parameters)
   * [soapui properties](#soapui-properties)
   * [global properties](#global-properties)
@@ -26,11 +26,19 @@ TODO: use h2 instead of h3
 
 ###<a id="using-pro"></a>Using the PRO plugin
 
-No license is needed to run the SmartBear pro plugin or the maven-soapui-extension-plugin goals (with PRO runner type) as the [SmartBear support states](http://www.soapui.org/forum/viewtopic.php?f=2&t=13922) at least twice [in the Soapui forums](http://www.soapui.org/forum/viewtopic.php?f=2&t=8669).
+Legally, you need a dedicated license to run the SmartBear pro plugin (the EULA has changed as it was not needed in the past, modification occurs around Summer 2013)
+Sources:
+* [License terms special cases](http://www.soapui.org/About-SoapUI/soapui-faq.html#4-4-license-terms-special-cases=)
+* Forum posts (others may exist)
+  * http://www.soapui.org/forum/viewtopic.php?f=2&t=8669
+  * http://www.soapui.org/forum/viewtopic.php?f=2&t=13922
+  * http://forum.soapui.org/viewtopic.php?f=1&t=19204
+  * http://forum.soapui.org/viewtopic.php?f=5&t=22293
 
-http://www.soapui.org/forum/viewtopic.php?f=2&t=8669
+When using maven-soapui-extension-plugin with runner type `PRO`, it seems that you also need a license (because the plugin relies on SoapUI PRO)
 
-So enjoy the pro features when running the maven plugin :-)
+
+From a technical point of view, no license check is performed, so it is up to you to verify that you are allowed to run the plugin.
 
 
 
