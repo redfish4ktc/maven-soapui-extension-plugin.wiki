@@ -14,6 +14,10 @@ This page tries to summarize missing dependencies by version.
   * 4.5.0 to 4.6.0: add the 2 missing dependencies
   * 4.6.1 to 4.6.4: add only jgoodies forms dependency
 
+All known versions
+* jasperreports coordinates in the soapui repo does not match coordinates of the pom stores in the jar (prevent Artifactory mirroring), see #67
+
+
 ## SoapUI Java FX dependency
 
 Soapui 5.0.0-beta introduces dependency to javaFX but this dependency
