@@ -1,6 +1,8 @@
 **NOTE: DOCUMENTATION IN PROGRESS**
 
-Almost all Smartbear SoapUI maven plugin artifacts have missing dependencies. Generally this is fixed in maven-soapui-extension-plugin
+Almost all Smartbear SoapUI maven plugin artifacts have dependencies issues (mainly missing dependencies). Generally this is fixed in maven-soapui-extension-plugin
+
+## Dependency issues in SoapUI versions
 
 This page tries to summarize missing dependencies by version.
 
@@ -11,3 +13,13 @@ This page tries to summarize missing dependencies by version.
 * Issue #85 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85#issuecomment-39042946
   * 4.5.0 to 4.6.0: add the 2 missing dependencies
   * 4.6.1 to 4.6.4: add only jgoodies forms dependency
+
+## SoapUI Java FX dependency
+
+Soapui 5.0.0-beta introduces dependency to javaFX but this dependency
+* is declared or not regarding of the java version
+* has a system scope and path to jar is in the java.home
+
+As a result, it is not possible to run the plugin out of the box with Sun/Oracle JDK 6, Open JDK 6 and 7 because JavaFX is not installed along with these jdk
+
+in progress: find and document a workaround (see #125)
