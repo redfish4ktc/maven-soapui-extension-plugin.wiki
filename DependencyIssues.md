@@ -13,6 +13,9 @@ This page tries to summarize missing dependencies by version.
 * Issue #85 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85#issuecomment-39042946
   * 4.5.0 to 4.6.0: add the 2 missing dependencies
   * 4.6.1 to 4.6.4: add only jgoodies forms dependency
+* 5.0.0-beta
+  * missing license4j, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/109
+
 
 All known versions
 * jasperreports coordinates in the soapui repo does not match coordinates of the pom stores in the jar (prevent Artifactory mirroring), see #67
