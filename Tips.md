@@ -13,6 +13,7 @@ In this page, you will find undocumented features or information only available 
 * [External libraries](#ext-lib)
 * [Log configuration](#log-configuration)
 * [Configuring Junit Reports](#config-junit-reports)
+* [Jenkins usage](#jenkins)
 
 
 <!--
@@ -346,3 +347,20 @@ Outside the plugin
 
 * http://www.soapui.org/forum/viewtopic.php?f=2&t=20827
 
+### Jenkins
+
+**DOC IN PROGRESS**
+
+Here are some tips when running the `test` goal and the `test-multi` goal (maven-soapui-extension-plugin only) 
+
+Note: this may also apply to hudson (feedback appreciated)
+
+Main idea is to configure SoapUI to ignore failures and let Jenkins detect them (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72#issuecomment-25577410)
+
+links
+* https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72#issuecomment-25577410
+* running several projects (test with several executions or test-multi
+  * https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/41#issuecomment-25584651
+* maven job with the pro implementation
+  * use the `junitHtmlReport`, see  [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45) (maven-soapui-extension-plugin only)
+* error detections and `test-verify` goal, see [#72](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72)
