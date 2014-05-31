@@ -351,18 +351,20 @@ Outside the plugin
 
 **DOC IN PROGRESS**
 
-Here are some tips when running the `test` goal and the `test-multi` goal (maven-soapui-extension-plugin only) 
+Here are some tips when running the `test` goal and the `test-multi` goal (maven-soapui-extension-plugin only) and you want to get test results displayed in Jenkins and that Jenkins detect test failures
 
 Note: this may also apply to hudson (feedback appreciated)
 
 Main idea is to configure SoapUI to ignore failures and let Jenkins detect them (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72#issuecomment-25577410)
+You also have to set the `junitReport` to `true` to let the SoapUI plugin generate junit xml files (which are then used by jenkins for report and failures detection)
+
 
 links
 * running several projects (test with several executions or test-multi
   * https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/41#issuecomment-25584651
 * maven job with the pro implementation
   * use the `junitHtmlReport`, see  [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45) (maven-soapui-extension-plugin only)
-* error detections and `test-verify` goal, see [#72](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72)
+* error detections and `test-verify` goal, see [#72](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72). When using this goal, the maven build failed so the job execution is marked as 'error' in Jenkis
 * from SoapUI forums
   * http://forum.soapui.org/viewtopic.php?f=2&t=23369
   * http://forum.soapui.org/viewtopic.php?f=2&t=23390
