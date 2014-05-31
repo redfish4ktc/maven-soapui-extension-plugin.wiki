@@ -358,9 +358,12 @@ Note: this may also apply to hudson (feedback appreciated)
 Main idea is to configure SoapUI to ignore failures and let Jenkins detect them (see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72#issuecomment-25577410)
 
 links
-* https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72#issuecomment-25577410
 * running several projects (test with several executions or test-multi
   * https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/41#issuecomment-25584651
 * maven job with the pro implementation
   * use the `junitHtmlReport`, see  [#45](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/45) (maven-soapui-extension-plugin only)
 * error detections and `test-verify` goal, see [#72](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/72)
+* from SoapUI forums
+  * http://forum.soapui.org/viewtopic.php?f=2&t=23369
+  * http://forum.soapui.org/viewtopic.php?f=2&t=23390
+  * http://forum.soapui.org/viewtopic.php?f=13&t=17698
