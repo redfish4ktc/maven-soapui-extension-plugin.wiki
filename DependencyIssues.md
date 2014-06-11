@@ -38,9 +38,12 @@ Soapui 5.0.0-beta introduces dependency to javaFX but this dependency
 * is declared or not regarding of the java version
 * has a system scope and path to jar is in the java.home
 
-As a result, it is not possible to run the plugin out of the box with Sun/Oracle JDK 6, Open JDK 6 and 7 because JavaFX is not installed along with these jdk
+As a result, it is not possible to run the SmartBear plugins out of the box with Sun/Oracle JDK 6, Open JDK 6 and 7 (TODO check openjdk 8) because JavaFX is not installed along with these jdk
 
 in progress: find and document a workaround (see #125)
+
+
+###
 
 Drawback: internal browser is automatically disabled and a warning is logged
 `[main] WARN  com.eviware.soapui.SoapUI - Could not find jfxrt.jar. Internal browser will be disabled.`
