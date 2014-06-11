@@ -6,25 +6,26 @@ Almost all Smartbear SoapUI maven plugin artifacts have dependencies issues (mai
 
 This page tries to summarize missing dependencies by version.
 
-* 3.6.1
+* 3.6.1 (no support in msep)
   * https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/37
 * 4.0.0
-  * Issue 7 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7
+  * Issue 7 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7 (Fixed in msep 4.0.0.0)
 * 4.0.1
-  * SmartBear pro plugin cannot be used at all (see [Releases-4.0.1.x](../Releases-4.0.1.x))
+  * PRO: SmartBear pro plugin cannot be used at all (see [Releases-4.0.1.x](../Releases-4.0.1.x)) (Fixed in msep 4.0.1.0)
+  * OSS and PRO: junit https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/17 (Fixed in msep 4.0.1.0)
 * 4.5.0
-  * OSS only: Issue 65 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/65 (we should add an integration test showing the issue and closing the issue)
+  * OSS only: Issue 65 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/65 (we should add an integration test showing the issue and closing the issue)  (Fixed in msep 4.0.6.0)
 * 4.5.1
-  * OSS and PRO: https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/62
-* Issue #85 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85#issuecomment-39042946
+  * OSS and PRO: https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/62  (Fixed in msep 4.5.1.4)
+* Issue #85 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85#issuecomment-39042946  (Fixed in msep 4.6.4.0)
   * 4.5.0 to 4.6.0: add the 2 missing dependencies
   * 4.6.1 to 4.6.4: add only jgoodies forms dependency
-* 5.0.0-beta
+* 5.0.0-beta (no support in msep)
   * missing license4j, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/109
 
 
 All known versions
-* jasperreports coordinates in the soapui repo does not match coordinates of the pom stores in the jar (prevent Artifactory mirroring), see #67
+* jasperreports coordinates in the soapui repo does not match coordinates of the pom stores in the jar (prevent Artifactory mirroring), see #67 (Fixed in msep 4.5.1.5)
 
 
 ## SoapUI Java FX dependency
