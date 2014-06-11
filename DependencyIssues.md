@@ -12,8 +12,10 @@ This page tries to summarize missing dependencies by version.
   * Issue 7 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/7
 * 4.0.1
   * SmartBear pro plugin cannot be used at all (see [Releases-4.0.1.x](../Releases-4.0.1.x))
-* Issue 65 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/65
-  * only for smartbear oss 4.5.0, we should add an integration test showing the issue and closing the issue
+* 4.5.0
+  * OSS only: Issue 65 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/65 (we should add an integration test showing the issue and closing the issue)
+* 4.5.1
+  * OSS and PRO: https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/62
 * Issue #85 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85#issuecomment-39042946
   * 4.5.0 to 4.6.0: add the 2 missing dependencies
   * 4.6.1 to 4.6.4: add only jgoodies forms dependency
