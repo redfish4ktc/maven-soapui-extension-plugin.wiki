@@ -286,7 +286,7 @@ In this case, configure the maven-clean-plugin to clean those logs file
 You can also override the default log configuration by providing a 'soapui-log4j.xml' file in the project base directory. This works both with smartbear plugins (open source and pro) and maven-soapui-extension-plugin.
 See an integration test for instance [this one with maven-soapui-pro 4.5.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/tree/master/src/it/test_goal_log_configuration/custom_log4j_file/soapui-pro-4.5.1)
 
-**TODO** explain how to provide a log4j configuration file that is not stored in the basedir by setting the right java system property `soapui.log4j.config` (see [soapui surefire config](https://github.com/SmartBear/soapui/blob/41542c897f44a84543f97dcc3de4f3595c359d65/soapui/pom.xml#L89))
+**TODO** explain how to provide a log4j configuration file that is not stored in the basedir by setting the right java system property `soapui.log4j.config` (see [soapui surefire config](https://github.com/SmartBear/soapui/blob/41542c897f44a84543f97dcc3de4f3595c359d65/soapui/pom.xml#L89) or the [SoapUI forum](http://forum.soapui.org/viewtopic.php?f=13&t=17250&hilit=SoapUI+overwrites+and+closes+log4j+settings))
 
 
 ### <a id="config-junit-reports"></a>Configuring Junit Reports
