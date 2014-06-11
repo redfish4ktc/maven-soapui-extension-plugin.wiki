@@ -2,6 +2,10 @@
 
 Almost all Smartbear SoapUI maven plugin artifacts have dependencies issues (mainly missing dependencies). Generally this is fixed in maven-soapui-extension-plugin
 
+Summary
+* [Dependency issues in SoapUI versions](#dependency-issues-in-soapui-versions)
+* [SoapUI Java FX dependency](#soapui-java-fx-dependency)
+
 ## Dependency issues in SoapUI versions
 
 This page tries to summarize missing dependencies by version.
