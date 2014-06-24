@@ -7,7 +7,7 @@ In this page, you will find undocumented features or information only available 
   * [project properties](#project-properties)
   * [testsuite properties](#test-suite-properties)
   * [Configuring properties from external file](#configuring-properties-from-external-file)
-* [Avoid log warnings at startup](#avoid-warnings-startup)
+* [Avoid log warnings on startup](#avoid-log-warnings-on-startup)
 * [Configuring custom listeners](#config-custom-listeners)
 * [Configuring custom actions](#config-custom-actions)
 * [External libraries](#ext-lib)
@@ -155,7 +155,7 @@ Example: setting properties of the testsuite `TestSuite2`
 ```
 
 
-###<a id="avoid-warnings-startup"></a>Avoid log warnings at startup
+### Avoid log warnings on startup
 
 If no additional configuration is done, soapui complains about 2 missing folders: ext (for external libraries) and scripts (for externals groovy scripts)
 Example
@@ -178,6 +178,8 @@ Alternatively, create the folders elsewhere (optionaly with another name) and ad
     </property>
   </soapuiProperties>
 ```
+
+Note that `soapui.scripting.library` is only releavant when using a PRO runner as external scripting is only a PRO feautre.
 
 ###<a id="config-custom-listeners"></a> Configuring custom listeners
 Solution found in the [soapui forum](http://www.soapui.org/forum/viewtopic.php?f=5&t=8051&p=33088#p23337)
