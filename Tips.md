@@ -25,9 +25,11 @@ TODO: use h2 instead of h3
 **NOTE:** in the following, except when mentionned, tips apply to both SmartBear implementations and maven-soapui-extension-plugin
 
 
-###<a id="using-pro"></a>Using the PRO plugin
+### Using the PRO plugin
 
-Legally, you need a dedicated license to run the SmartBear pro plugin (the EULA has changed as it was not needed in the past, modification occurs around Summer 2013)
+#### SoapUI PRO Legal Concerns
+
+Legally, you need a dedicated license to run the SmartBear pro plugin (the EULA has changed as it was not needed in the past, modification occurs around Summer 2013).  
 Sources:
 * [License terms special cases](http://www.soapui.org/About-SoapUI/soapui-faq.html#4-4-license-terms-special-cases=)
 * Forum posts (others may exist)
@@ -39,7 +41,9 @@ Sources:
 When using maven-soapui-extension-plugin with runner type `PRO`, it seems that you also need a license (because the plugin relies on SoapUI PRO)
 
 
-From a technical point of view, no license check is performed, so it is up to you to verify that you are allowed to run the plugin.
+#### SoapUI PRO Technical Concerns
+
+From a technical point of view, no license check is performed, so it is up to you to verify that you are allowed to run the plugin (currently, apply to both SmartBear implementation and maven-soapui-extension-plugin).
 
 
 
