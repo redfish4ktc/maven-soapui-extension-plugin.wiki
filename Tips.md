@@ -27,11 +27,14 @@ TODO: use h2 instead of h3
 
 ### Using the PRO plugin
 
+**Note**: using the SmarBear OSS plugin (soapui-maven-plugin) or maven-soapui-extension-plugin with runner type `OSS` does not require any SmartBear license as these plugins do not rely on SoapUI Pro features
+
+
 #### SoapUI PRO Legal Concerns
 
 Legally, you need a dedicated license to run the SmartBear pro plugin (the EULA has changed as it was not needed in the past, modification occurs around Summer 2013).  
 Sources:
-* [License terms special cases](http://www.soapui.org/About-SoapUI/soapui-faq.html#4-4-license-terms-special-cases=)
+* [License terms special cases](http://www.soapui.org/About-SoapUI/soapui-faq.html#4-4-license-terms-special-cases)
 * Forum posts (others may exist)
   * http://www.soapui.org/forum/viewtopic.php?f=2&t=8669
   * http://www.soapui.org/forum/viewtopic.php?f=2&t=13922
