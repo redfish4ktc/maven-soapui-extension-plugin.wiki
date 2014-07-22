@@ -41,7 +41,7 @@ Sources:
   * http://forum.soapui.org/viewtopic.php?f=1&t=19204
   * http://forum.soapui.org/viewtopic.php?f=5&t=22293
 
-When using maven-soapui-extension-plugin with runner type `PRO`, it seems that you also need a license (because the plugin relies on SoapUI PRO)
+When using maven-soapui-extension-plugin with runner type `PRO` (remember that default runner type is `PRO`), it seems that you also need a license (because the plugin relies on SoapUI PRO)
 
 
 #### SoapUI PRO Technical Concerns
