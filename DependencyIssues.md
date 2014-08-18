@@ -24,8 +24,12 @@ This page tries to summarize missing dependencies by version.
 * Issue #85 https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/85#issuecomment-39042946  (Fixed in msep 4.6.4.0)
   * 4.5.0 to 4.6.0: add the 2 missing dependencies
   * 4.6.1 to 4.6.4: add only jgoodies forms dependency
-* 5.0.0-beta (no support in msep)
+* 5.0.0-beta pro only (no support in msep)
   * missing license4j, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/109
+* 5.1.0 (pro only)
+  * missing reflections, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/129
+* 5.1.1 (pro only)
+  * missing reflections
 
 
 All known versions
