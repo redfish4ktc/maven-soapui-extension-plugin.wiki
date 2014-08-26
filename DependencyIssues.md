@@ -28,9 +28,10 @@ This page tries to summarize missing dependencies by version.
   * missing license4j, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/109
 * 5.1.0 (pro only)
   * missing reflections, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/129
+  * missing poi, see https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/130
 * 5.1.1 (pro only)
   * missing reflections
-
+  * missing poi
 
 All known versions
 * jasperreports coordinates in the soapui repo does not match coordinates of the pom stores in the jar (prevent Artifactory mirroring), see #67 (Fixed in msep 4.5.1.5)
