@@ -5,6 +5,20 @@ New features and improvements are [already planned](https://github.com/redfish4k
 
 **Current limitation**: only works with maven 3.0.x  (see [improvement #70](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/70))
 
+
+***
+
+
+Summary
+* [Use Cases](#use-cases)
+* [Usage](#goal-usage)
+* Examples
+  * [Command line invokation](#example-1-generate-a-war-from-direct-command-line-invokation)
+  * [Multi wars generation](#example-2-generate-2-wars-during-a-maven-build-phase)
+* [Undocumented Features and known bugs](#undocumented-features-and-known-bugs)
+* [Workaround for SmartBear Plugins]( #workaround-for-the-smartbear-plugins)
+
+
 ## Use cases
 
 ["Mock As War or Deploy as War"](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html) is a feature that let us run the mock services in a servlet container.  
@@ -81,6 +95,7 @@ Pom configuration
 
 Then run   
 `mvn clean generate-resources`
+
 
 ## Undocumented features and known bugs
 
