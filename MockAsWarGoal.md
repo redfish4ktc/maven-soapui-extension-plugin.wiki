@@ -3,6 +3,8 @@ The ```mock-as-war``` goal does not exist in SmartBear plugins. It is available 
 **IMPORTANT NOTE:** this goal is currently in beta. Thanks for trying it and providing feedbacks.
 New features and improvements are [already planned](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?labels=goal%3A%3Amock-as-war&milestone=&page=1&state=open).
 
+**Current limitation**: only works with maven 3.0.x  (see [improvement #70](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/70))
+
 ## Use cases
 
 ["Mock As War or Deploy as War"](http://www.soapui.org/Service-Mocking/deploying-mock-services-as-war-files.html) is a feature that let us run the mock services in a servlet container.  
