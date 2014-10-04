@@ -142,6 +142,9 @@ Parameters
 * reportName :  Sets which report to create.
 
 
+
+**Reporting parameters** (TODO: create a dedicated page)
+
 Details for reports from: http://www.soapui.org/Test-Automation/functional-tests.html
 
 R : Selects which report to generate for the test objects executed, for example if running the entire project, this could specify the name of a test-suite-level report that would be generated for each TestSuite. The report is saved as specified with the -F option to the folder specified with the -f option. (SoapUI Pro only)
