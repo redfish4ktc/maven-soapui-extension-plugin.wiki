@@ -15,6 +15,7 @@ Summary
 * Examples
   * [Command line invokation](#example-1-generate-a-war-from-direct-command-line-invokation)
   * [Multi wars generation](#example-2-generate-2-wars-during-a-maven-build-phase)
+  * [Attach the generated war to the build](#example-3-attach-the-generated-war-as-maven-artifact-of-the-project)
 * [Undocumented Features and known bugs](#undocumented-features-and-known-bugs)
 * [Workaround for SmartBear Plugins]( #workaround-for-the-smartbear-plugins)
 
@@ -34,14 +35,14 @@ See the [goal page](Goals#mock-as-war) for more details about the available para
 
 ### Example 1: generate a war from direct command line invokation
 
-In this case, the war generation is not bound to a build phase and is performed with specific command line
+In this case, the war generation is not bound to a build phase and is performed with specific command line `mvn com.github.redfish4ktc.soapui:maven-soapui-extension-plugin:mock-as-war` (TODO: check if soapui:mock-as-war is enough)
 
-Pom configuration
+_**Pom configuration**_
 ```xml
 <plugin>
   <groupId>com.github.redfish4ktc.soapui</groupId>
   <artifactId>maven-soapui-extension-plugin</artifactId>
-  <version>4.6.4.0</version>
+  <version>4.6.4.1</version>
   <configuration>
     <projectFile>${project.basedir}/src/soapui/my-soapui-project.xml</projectFile>
     <explodedWarDirectory>${project.build.directory}/soapui/warFolder</explodedWarDirectory>
@@ -50,20 +51,18 @@ Pom configuration
 </plugin>
 ```
 
-Then run   
-`mvn com.github.redfish4ktc.soapui:maven-soapui-extension-plugin:4.6.4.0:mock-as-war`
 
 
 ### Example 2: generate 2 wars during a maven build phase
 
-In this case, the war generation is bound to a build phase and is performed when running the regular build
+In this case, the war generation is bound to a build phase and is performed when running the regular build by running `mvn generate-resources`
 
-Pom configuration
+_**Pom configuration**_
 ```xml
 <plugin>
   <groupId>com.github.redfish4ktc.soapui</groupId>
   <artifactId>maven-soapui-extension-plugin</artifactId>
-  <version>4.6.4.0</version>
+  <version>4.6.4.1</version>
   <executions>
     <execution>
       <id>mock-as-war-project-1</id>
@@ -93,8 +92,60 @@ Pom configuration
 </plugin>
 ```
 
-Then run   
-`mvn clean generate-resources`
+
+### Example 3: attach the generated war as maven artifact of the project
+
+In this case, the war is generated and considered as a project artifact by running `mvn package`
+
+**Important note**: in the pom.xml file, the war generation must be declared prior to artifact attachment if the 2 executions are bound to the same Maven phase.
+
+_**Pom configuration**_
+```
+<plugins>
+  <plugin>
+    <groupId>com.github.redfish4ktc.soapui</groupId>
+    <artifactId>maven-soapui-extension-plugin</artifactId>
+    <version>4.6.4.1</version>
+    <executions>
+      <execution>
+        <id>mock-as-war-generation</id>
+        <phase>generate-resources</phase>
+        <configuration>
+          <projectFile>${project.basedir}/src/soapui/my-soapui-project-1.xml</projectFile>
+          <explodedWarDirectory>${project.build.directory}/soapui/warFolder1</explodedWarDirectory>
+          <warFile>${project.build.directory}/soapui/warFile1.war</warFile>
+        </configuration>
+        <goals>
+          <goal>mock-as-war</goal>
+        </goals>
+      </execution>
+    </executions>
+  </plugin>
+  <plugin>
+    <groupId>org.codehaus.mojo</groupId>
+    <artifactId>build-helper-maven-plugin</artifactId>
+    <version>1.9.1</version>
+    <executions>
+      <execution>
+        <id>attach-war-artifact</id>
+        <phase>package</phase>
+        <goals>
+          <goal>attach-artifact</goal>
+        </goals>
+        <configuration>
+          <artifacts>
+            <artifact>
+              <file>${project.build.directory}/soapui/warFile1.war</file>
+              <type>war</type>
+            </artifact>
+          </artifacts>
+        </configuration>
+      </execution>
+    </executions>
+  </plugin>
+</plugins>
+```
+
 
 
 ## Undocumented features and known bugs
@@ -147,5 +198,3 @@ Content of this integration test:
 * export the "mock as war"
 * deploy the war in a jetty embedded instance (run with maven)
 * run soapui test against the mock
-
-
