@@ -44,7 +44,8 @@ In your pom replace
     <plugins>
       <plugin>
         <groupId>com.smartbear.soapui</groupId>
-        <artifactId>soapui-pro-maven-plugin/soapui-maven-plugin</artifactId>
+        <!-- If you want to use the pro version, put soapui-pro-maven-plugin -->
+        <artifactId>soapui-maven-plugin</artifactId>
         <version>4.6.4</version>
         ...
       </plugin>
@@ -56,6 +57,7 @@ with
     <plugins>
       <plugin>
         <groupId>com.github.redfish4ktc.soapui</groupId>
+        <!-- the plugin supports both OSS and PRO versions of SoapUI -->
         <artifactId>maven-soapui-extension-plugin</artifactId>
         <version>4.6.4.1</version>
         ...
@@ -63,7 +65,7 @@ with
       ...
 ```
 
-**Note**: for versions prior to 4.5.2, SmartBear plugin maven coordinates are eviware:maven-soapui-pro-plugin/maven-soapui-plugin
+**Note**: for versions prior to 4.5.2, SmartBear plugin maven coordinates are eviware:maven-soapui-plugin (for pro, it was maven-soapui-pro-plugin)
 
 ### Detailled configuration
 
@@ -320,6 +322,8 @@ This a the first release based on soapui 4.0.1. See [the page dedicated to 4.0.1
 
 
 ### [4.0.0.0](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=1&page=1&state=closed) (21-May-2012)
+
+This is the first public version of the plugin (private versions were supporting SoapUI 3.6.1)
 
 - [#1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/1) [test goal] skip running the tests should log a message
 - [#6](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/6) groovy.log destination directory should be configurable
