@@ -10,6 +10,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
   * [SoapUI repository access](#soapui-repository-access)
   * [Snapshot access](#snapshot-access)
 * [Changelog](#changelog)
+  * [4.6.4.2](#4642-in-progress)
   * [4.6.4.1](#4641-16-may-2014)
   * [4.6.4.0](#4640-06-april-2014)
   * [4.6.3.1](#4631-27-march-2014)
@@ -131,6 +132,15 @@ Settings.xml configuration example
 **TASK**
 - [#](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/)
  -->
+
+
+### [4.6.4.2](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=14&page=1&state=closed) (In Progress)
+
+**IMPROVEMENT**
+- [#133](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/133) [build] Upgrade parent pom to version 7
+
+**TASK**
+- [#108](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/108) [test-multi goal] add support for maven 2.2.1
 
 
 ### [4.6.4.1](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?milestone=14&page=1&state=closed) (16-May-2014)
