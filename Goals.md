@@ -242,7 +242,6 @@ Since: 4.5.1.5
 **IMPORTANT NOTE:** this goal is currently in beta. Thanks for trying it and providing feedbacks.
 New features and improvements are [already planned](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?labels=goal%3A%3Atest-multi&milestone=&page=1&state=open).
 
-**Current limitation**: does not work with maven 2.2.1 (see [improvement #108](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/108))
 
 Documentation in progress.
 
