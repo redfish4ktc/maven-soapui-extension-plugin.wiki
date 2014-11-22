@@ -9,6 +9,7 @@ maven-soapui-extension-plugin adds new features and bug fixes to [SmartBear soap
 * [Maven configuration](#maven-configuration)
   * [SoapUI repository access](#soapui-repository-access)
   * [Snapshot access](#snapshot-access)
+* [News Archives](#news-archives)
 * [Changelog](#changelog)
   * [4.6.4.2](#4642-22-november-2014)
   * [4.6.4.1](#4641-16-may-2014)
@@ -115,6 +116,22 @@ Settings.xml configuration example
   </profile>
 </profiles>
 ```
+
+## News Archives
+
+Latest news are available on the project home page.
+
+### News (2014-10-07)
+
+Latest version is now quite old. For the summer, I have been working to implement 5.x support but work is currently paused because of [dependency issues](https://github.com/redfish4ktc/maven-soapui-extension-plugin/wiki/DependencyIssues) (javafx, missing dependencies in 5.1.x)
+
+So, I am currently focusing on a new version on the [4.6.4 line](https://github.com/redfish4ktc/maven-soapui-extension-plugin/milestones/4.6.4.2). As major new features, it will contain
+
+* new custom junit report for both OSS and PRO (see [#42](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/42) and [#56](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/56))
+* mock-as-war support for all maven 2.2.1+ versions (see [#70](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/70) and [#121](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/121)) 
+
+Hope you will enjoy
+
 
 
 ## Changelog
