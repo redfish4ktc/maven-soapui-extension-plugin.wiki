@@ -61,7 +61,7 @@ with
         <groupId>com.github.redfish4ktc.soapui</groupId>
         <!-- the plugin supports both OSS and PRO versions of SoapUI -->
         <artifactId>maven-soapui-extension-plugin</artifactId>
-        <version>4.6.4.1</version>
+        <version>4.6.4.2</version>
         ...
       </plugin>
       ...
