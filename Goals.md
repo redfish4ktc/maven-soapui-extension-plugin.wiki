@@ -147,6 +147,8 @@ Parameters
 
 Details for reports from: http://www.soapui.org/Test-Automation/functional-tests.html
 
+Important: the report generation is only performed if the soapui.home property is set, see http://community.smartbear.com/t5/SoapUI-NG/How-to-generate-Single-Page-report-when-running-TestCaseRunner/m-p/103872
+
 R : Selects which report to generate for the test objects executed, for example if running the entire project, this could specify the name of a test-suite-level report that would be generated for each TestSuite. The report is saved as specified with the -F option to the folder specified with the -f option. (SoapUI Pro only)
 
 F : Sets the format of the report specified with the -R option, for Printable reports this is one of PDF, XLS, HTML, RTF, CSV, TXT, and XML. For Data Export this is either XML or CSV (SoapUI Pro only)
