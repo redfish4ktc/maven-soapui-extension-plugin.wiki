@@ -219,7 +219,7 @@ Note: if the conversion type is the same of the orginal project, the project is 
 **IMPORTANT NOTE:** this goal is currently in beta. Thanks for trying it and providing feedbacks.
 New features and improvements are [already planned](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues?labels=goal%3A%3Amock-as-war&milestone=&page=1&state=open).
 
-**Current limitation**: only works with maven 3.0.x  (see [improvement #70](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/70))
+**Current limitation**: only works with maven 3.0.x  (see [improvement #70](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/70)). Some users have reported issue with Maven 3.0.2 (see [#120](https://github.com/redfish4ktc/maven-soapui-extension-plugin/issues/120)), use Maven 3.0.5 instead.
 
 
 Documentation in progress.
